@@ -46,6 +46,13 @@ body.hq-interface :is(.application, .app.window-app):not(.hq-fiche, .hq-fenetre)
   border: 4px solid var(--hi-encre); border-radius: 0; box-shadow: 8px 8px 0 var(--hi-encre);
 }
 body.hq-interface .sheet.journal-entry .journal-entry-content { background: transparent; }
+/* Journaux : le sommaire des pages s'écrit à l'encre sur le papier (Foundry le prévoit clair, pour un volet sombre) */
+body.hq-interface .sheet.journal-entry .journal-sidebar { color: var(--hi-encre); }
+body.hq-interface .sheet.journal-entry.application .journal-sidebar .toc li:is(.page, .category) { border-top: 0; border-bottom: 1px solid rgba(17, 17, 17, .22); }
+body.hq-interface .sheet.journal-entry.application .journal-sidebar .toc .page-heading :is(.page-number, .page-index) { color: var(--hi-gris); }
+body.hq-interface .sheet.journal-entry.application .journal-sidebar .toc li.page.active > .page-heading { background: var(--hi-encre); }
+body.hq-interface .sheet.journal-entry.application .journal-sidebar .toc li.page.active > .page-heading :is(.page-title, .page-number, .page-index) { color: var(--hi-jaune); }
+body.hq-interface .sheet.journal-entry.application .journal-sidebar .toc .headings :is(li, a, .heading-link) { color: var(--hi-encre); }
 body.hq-interface .application:not(.hq-fiche, .hq-fenetre) .window-header { background: var(--hi-encre); color: var(--hi-jaune); border: 0; border-radius: 0; }
 body.hq-interface .application:not(.hq-fiche, .hq-fenetre) .window-header .window-title {
   font: 700 14px var(--hi-etiquette); letter-spacing: .12em; text-transform: uppercase; color: var(--hi-jaune);

@@ -2,6 +2,10 @@
 
 Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est en français.
 
+## Version 0.15.1
+
+- **Sommaire des journaux lisible** : dans tous les journaux (livre de règles, aides de jeu), les titres des pages s'écrivaient en clair sur le papier clair et ne se voyaient pas. Ils sont maintenant à l'encre, et la page ouverte est en jaune sur noir.
+
 ## Version 0.15.0
 
 **Le livre de règles est dans le système.** Nouveau compendium « Livre de règles », ouvert aux joueurs comme au MJ : un journal par chapitre (I. Les Règles, II. Options de Personnage, III. Les Combats, IV. Créer un héros, V. L'Expérience et l'Évolution, Annexe), une page par section, et dans chaque page le plan du livre (1_, a)…) dans la marge du journal.

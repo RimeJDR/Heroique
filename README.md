@@ -14,7 +14,7 @@ Foundry VTT version 14 est nécessaire (vérifié sur la 14.371).
 
 ## Ce qu'il contient
 
-Les fiches, les jets, le combat en Initiative Transmise, le plateau d'Énergie, les compendiums (pouvoirs, équipements, origines, troubles, prétirés…) et **le livre de règles complet**, lisible en jeu dans le compendium « Livre de règles ».
+Les fiches, les jets, le combat en Initiative Transmise, le plateau d'Énergie, les compendiums (pouvoirs, équipements, origines, troubles, prétirés…) **le livre de règles complet** (compendium « Livre de règles ») et **l'univers** : le monde de 2050, le Journal d'un Jumper et un atlas de neuf cartes (compendium « Univers »).
 
 ## Contenu du dépôt
 

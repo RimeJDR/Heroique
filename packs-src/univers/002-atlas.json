@@ -1,0 +1,229 @@
+{
+ "_id": "CPi3PzQRLozeZyr1",
+ "_key": "!journal!CPi3PzQRLozeZyr1",
+ "name": "Atlas",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "dZjXFjPJD3qWgEBl",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.dZjXFjPJD3qWgEBl",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Planète Terre, 2050",
+   "type": "image",
+   "src": "systems/heroique/images/univers/planete-terre-2050.webp"
+  },
+  {
+   "_id": "xgzQAx6EkwxIxkOo",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.xgzQAx6EkwxIxkOo",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Concordia, capitale d'Eurasia",
+   "type": "image",
+   "src": "systems/heroique/images/univers/concordia.webp"
+  },
+  {
+   "_id": "7yzw72tq4X4g5eWG",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.7yzw72tq4X4g5eWG",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Havre-Neuf, grand port d'Eurasia",
+   "type": "image",
+   "src": "systems/heroique/images/univers/havre-neuf.webp"
+  },
+  {
+   "_id": "6FWdQcSfffqUIaB9",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.6FWdQcSfffqUIaB9",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Stalgorod, capitale de Soskov",
+   "type": "image",
+   "src": "systems/heroique/images/univers/stalgorod.webp"
+  },
+  {
+   "_id": "Y4lub06nQv3OQBgM",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.Y4lub06nQv3OQBgM",
+   "sort": 5000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Port Liberty, capitale des États unifiés",
+   "type": "image",
+   "src": "systems/heroique/images/univers/port-liberty.webp"
+  },
+  {
+   "_id": "0FcKmXDoICBfI1bk",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.0FcKmXDoICBfI1bk",
+   "sort": 6000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Pindroma, capitale de Britzia",
+   "type": "image",
+   "src": "systems/heroique/images/univers/pindroma.webp"
+  },
+  {
+   "_id": "mDAKvYvLk8yHxwMU",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.mDAKvYvLk8yHxwMU",
+   "sort": 7000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Euphorialis, capitale de Britannia",
+   "type": "image",
+   "src": "systems/heroique/images/univers/euphorialis.webp"
+  },
+  {
+   "_id": "ZHzZ3K8LQLCt4IYM",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.ZHzZ3K8LQLCt4IYM",
+   "sort": 8000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Koush, cœur de Kemet",
+   "type": "image",
+   "src": "systems/heroique/images/univers/koush.webp"
+  },
+  {
+   "_id": "gmMmhanp4HQSEJao",
+   "_key": "!journal.pages!CPi3PzQRLozeZyr1.gmMmhanp4HQSEJao",
+   "sort": 9000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "Remnant, capitale d'Australis",
+   "type": "image",
+   "src": "systems/heroique/images/univers/remnant.webp"
+  }
+ ]
+}

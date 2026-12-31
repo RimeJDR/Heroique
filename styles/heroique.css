@@ -553,3 +553,13 @@
 .journal-page-content .hq-regle-intertitre { margin: 14px 0 6px; text-align: center; font-weight: 700; border: 0; }
 .journal-page-content .hq-regle-centre { text-align: center; }
 .journal-page-content img.hq-regle-image { display: block; max-width: min(100%, 560px); height: auto; margin: 8px auto; border: 0; }
+
+/* ---------- Univers (compendium « univers ») : cartes en pleine largeur, et le Journal d'un Jumper tapé à la machine ---------- */
+.journal-page-content figure.hq-carte-univers { margin: 6px 0 14px; padding: 0; text-align: center; }
+.journal-page-content figure.hq-carte-univers img { display: block; width: 100%; height: auto; margin: 0; border: 3px solid #111111; box-shadow: 5px 5px 0 #111111; }
+.journal-page-content figure.hq-carte-univers figcaption { margin-top: 9px; font-family: var(--etiquette, "Barlow Condensed", sans-serif); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #111111; }
+.journal-page-content .hq-jumper { padding: 4px 6px; font-family: "Courier Prime", "Courier New", Courier, monospace; font-size: 14.5px; line-height: 1.6; color: #1B1B1B; }
+.journal-page-content .hq-jumper p { margin: 0 0 14px; }
+.journal-page-content .hq-jumper h2 { margin: 22px 0 10px; font-family: inherit; font-size: 17px; font-weight: 700; border: 0; border-bottom: 2px solid #1B1B1B; }
+.journal-page-content .hq-jumper ul { margin: 0 0 14px; padding-left: 22px; list-style: "– "; }
+.journal-page-content .hq-jumper li { margin-bottom: 8px; }

@@ -2,6 +2,16 @@
 
 Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est en français.
 
+## Version 0.16.0
+
+**L'univers est dans le système.** Nouveau compendium « Univers », ouvert aux joueurs comme au MJ, avec trois journaux :
+
+- **Univers** : le monde de 2050 en huit pages (En bref, Chronologie, Le monde en 2050, Les surhumains, Les grandes organisations, La loi en Eurasia, Havre-Neuf, Le Journal d'un Jumper), avec la carte du monde et celle de Havre-Neuf.
+- **Journal d'un Jumper** : le cahier complet, onze pages, de « Première page » à « Dernière page », présenté comme un texte tapé à la machine.
+- **Atlas** : les neuf cartes en pleine page (Planète Terre, Concordia, Havre-Neuf, Stalgorod, Port Liberty, Pindroma, Euphorialis, Koush, Remnant). Le MJ peut montrer chacune aux joueurs depuis le journal.
+
+Le texte est celui des livres, mot pour mot.
+
 ## Version 0.15.1
 
 - **Sommaire des journaux lisible** : dans tous les journaux (livre de règles, aides de jeu), les titres des pages s'écrivaient en clair sur le papier clair et ne se voyaient pas. Ils sont maintenant à l'encre, et la page ouverte est en jaune sur noir.

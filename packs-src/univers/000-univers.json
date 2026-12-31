@@ -1,0 +1,189 @@
+{
+ "_id": "Um7bcTXmyg7FSMPa",
+ "_key": "!journal!Um7bcTXmyg7FSMPa",
+ "name": "Univers",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "7PKol3EM2WI1vz24",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.7PKol3EM2WI1vz24",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Nous sommes en 2050, cinquante ans après le premier surhumain répertorié. Le monde s’est regroupé en grandes puissances, les guerres ouvertes ont cessé avec le traité de 2021, et les pouvoirs sont devenus une affaire de loi, de permis et d’argent.</p><p>Le lecteur découvre cet univers par un simple cahier : le Journal d’un Jumper, écrit par un voyageur anonyme venu d’un futur détruit, qui a fait le tour du monde de saut en saut.</p><p><strong class=\"hq-cle\">Le ton.</strong> De la BD américaine classique avec une touche française : costumes, vilains hauts en couleur et sauvetages spectaculaires, mais aussi préfecture, paperasse, bistrots, toits de zinc et grèves. L’aventure reste pulp, avec des zones d’ombre : le masque pèse, l’espoir reste possible.</p><p><strong class=\"hq-cle\">Un monde fictif.</strong> Seules la géographie des pays et des continents et une sorte de passé commun sont empruntées au monde réel ; les noms changent. Les anciens pays ne sont cités ici (« ancienne Suisse », « ancienne France ») que pour situer les lieux.</p>"
+   },
+   "system": {},
+   "name": "1 - En bref",
+   "type": "text"
+  },
+  {
+   "_id": "UWER9U5spG9ho6Jb",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.UWER9U5spG9ho6Jb",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Du secret d’État au monde de 2050.</p><ul><li><strong class=\"hq-cle\">1er janvier 2000 : l’An Zéro.</strong> Premier surhumain répertorié par un gouvernement, toutes sources de pouvoir confondues. Le dossier s’appelle le Cas Zéro. Personne ne sait publiquement qui c’était, ni ce qu’il est devenu.</li><li><strong class=\"hq-cle\">2000-2010 : les Années Muettes.</strong> Les gouvernements gardent le secret. Il en reste des archives classées et des laboratoires jamais fermés.</li><li><strong class=\"hq-cle\">2010 : la Révélation.</strong> Les surhumains apparaissent au grand jour, contre l’avis des gouvernements : ils sont trop nombreux pour être cachés.</li><li><strong class=\"hq-cle\">2011-2015 : la montée de Soskov.</strong> Le bloc soviétique renaît et englobe l’ancienne Chine, l’ancienne Inde et l’est du continent.</li><li><strong class=\"hq-cle\">2014-2018 : la Grande Traque.</strong> Certains États veulent des armes, d’autres promettent un paradis surhumain ; même sincères, ces refuges finissent mal. Il en reste des rescapés, des sites d’accueil murés et une méfiance durable envers l’État.</li><li><strong class=\"hq-cle\">2016 : la naissance d’Eurasia.</strong> Face à l’extension de Soskov, l’Europe scelle son pacte avec l’ancien Japon et l’ancien Taïwan et devient un seul pays.</li><li><strong class=\"hq-cle\">2017 : les autres blocs.</strong> Britannia refuse d’entrer dans Eurasia et se referme sur elle-même. Le nord du continent américain devient les États unifiés.</li><li><strong class=\"hq-cle\">2018 : les Années d’Uniforme.</strong> Les États recrutent des surhumains dans la police et l’armée. Débordements, puis premières unités mutantes envoyées au front.</li><li><strong class=\"hq-cle\">2019 : la fin d’Australis.</strong> Guerre entre Australis et Soskov. Premier continent à périr : explosion de Solace, puis l’est rasé par des unités mutantes incontrôlables.</li><li><strong class=\"hq-cle\">2020 : la découverte du cahier.</strong> Le Journal d’un Jumper est trouvé. Australis vient de prouver qu’il dit vrai.</li><li><strong class=\"hq-cle\">2021 : le traité.</strong> Signé par tous les pays du monde. Fin des guerres ouvertes.</li><li><strong class=\"hq-cle\">2023 : Britzia.</strong> Le sud du continent américain s’unifie à son tour.</li><li><strong class=\"hq-cle\">2025 : le permis.</strong> Tout surhumain déclaré peut utiliser légalement ses capacités. Sans lui, tout usage est illégal, avec de lourdes peines.</li><li><strong class=\"hq-cle\">2030 : les agences.</strong> Après de forts débats, la première entreprise privée de surhumains est légalisée en Eurasia : interventions sur demande, pour l’État ou des particuliers.</li><li><strong class=\"hq-cle\">2050 : aujourd’hui.</strong> Le présent de l’univers.</li></ul>"
+   },
+   "system": {},
+   "name": "2 - Chronologie",
+   "type": "text"
+  },
+  {
+   "_id": "VWpyXfk3XGwDpnit",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.VWpyXfk3XGwDpnit",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<figure class=\"hq-carte-univers\"><img src=\"systems/heroique/images/univers/planete-terre-2050.webp\" alt=\"Planète Terre, 2050\"><figcaption>Planète Terre, 2050</figcaption></figure><p>Cinq puissances connues dominent le monde, et chacune a tranché autrement la question des surhumains. Autour d’elles, deux continents à part, Australis, détruit, et Kemet, livré aux Grands Prêtres, ainsi qu’un no man’s land au carrefour de trois d’entre eux.</p><h2>3.1 Eurasia</h2><ul><li><strong class=\"hq-cle\">Capitale.</strong> Concordia, métropole qui occupe à peu près la place de l’ancienne Suisse.</li><li><strong class=\"hq-cle\">Ce qu’elle est.</strong> Un seul pays né de l’union de l’Europe avec l’ancien Japon, l’ancien Taïwan et les petites îles, par un pacte conclu à sa formation. Les anciens pays sont de simples États ; les cultures se sont mélangées.</li><li><strong class=\"hq-cle\">Les surhumains.</strong> Légaux sous permis, agences privées depuis 2030, petites sections d’État très encadrées.</li></ul><h2>3.2 Soskov</h2><ul><li><strong class=\"hq-cle\">Capitale.</strong> Stalgorod, « la ville d’acier ».</li><li><strong class=\"hq-cle\">Ce qu’il est.</strong> Le bloc soviétique rené de ses cendres sur un autre modèle que celui du passé. Il a englobé l’ancienne Chine, l’ancienne Inde et les autres pays de l’est du continent. Sa monnaie est le Skyr : 15 Skyr représentent environ un mois de salaire d’ouvrier.</li><li><strong class=\"hq-cle\">Les surhumains.</strong> Illégaux. Seules des unités secrètes en emploient ; le gouvernement nie leur existence et les traite mal. Les enfants qui développent un pouvoir disparaissent ; leurs parents sont dédommagés de 15 Skyr, « récompense de la Mère-Nation », et incités à ne plus poser de questions.</li></ul><h2>3.3 Les États unifiés</h2><ul><li><strong class=\"hq-cle\">Capitale.</strong> Port Liberty.</li><li><strong class=\"hq-cle\">Ce qu’ils sont.</strong> Le nord du continent américain ; le sud appartient à Britzia. C’est la puissance de l’apparence : tant que le système semble fonctionner et fait bonne figure à l’étranger, il est conservé.</li><li><strong class=\"hq-cle\">Les surhumains.</strong> À fond super-héros. N’importe qui peut ouvrir une agence, ce qui mène à bien des dérives. Le nombre de surhumains visibles dissuade toute tentative d’invasion.</li></ul><h2>3.4 Britzia</h2><ul><li><strong class=\"hq-cle\">Capitale.</strong> Pindroma.</li><li><strong class=\"hq-cle\">Ce qu’elle est.</strong> Le sud du continent américain. Un monde de mafia, de trafics, de police corrompue et de guerres de gangs, où le crime se pratique à visage découvert. Les grandes famillias y contrôlent les ports, les routes et une bonne partie de la justice.</li><li><strong class=\"hq-cle\">Sa rivale.</strong> Britzia déteste la Régence, qui lui fait concurrence sur les drogues et les armes. Dernièrement, elle tente de reproduire l’happy hour, avec des résultats plus que mitigés.</li></ul><h2>3.5 Britannia</h2><ul><li><strong class=\"hq-cle\">Capitale.</strong> Euphorialis.</li><li><strong class=\"hq-cle\">Ce qu’elle est.</strong> L’ancienne Grande-Bretagne, l’ancienne Écosse et l’ancienne Irlande, devenues un tout petit acteur replié sur lui-même, isolé du reste du monde. Très peu de nouvelles en sortent. L’île entière est entre les mains de la Régence.</li><li><strong class=\"hq-cle\">Les surhumains.</strong> Inconnu. C’est de là que vient l’happy hour.</li></ul><h2>3.6 Le traité de 2021</h2><p>Tous les pays du monde l’ont signé, grandes puissances en tête. Elles promettent d’attaquer ensemble, quel que soit leur camp, quiconque utiliserait des armes de destruction massive, des armes biologiques ou des surhumains, quelle que soit la source de leur pouvoir, pour attaquer un autre pays, aussi petit soit-il.</p><p>Depuis, il n’y a plus de guerre ouverte, ni de guerre franche entre Eurasia et Soskov. Les États n’ont gardé que de petites sections de surhumains, limitées à leur propre territoire, et des unités clandestines qu’ils nient.</p><h2>3.7 Australis, le continent perdu</h2><p>Australis a été le premier continent à périr, en 2019, pendant sa guerre contre Soskov, un an avant la découverte du cahier. Sa destruction a servi de preuve : elle a donné au cahier tout son poids auprès des gouvernements et du monde.</p><ul><li><strong class=\"hq-cle\">L’est.</strong> Totalement détruit. Un cratère géant, centré sur l’ancienne ville de Solace, couvre un quart du continent. Le reste de l’est a été rasé par les premières unités mutantes envoyées au front, très peu entraînées, aux pouvoirs déchaînés et incontrôlables.</li><li><strong class=\"hq-cle\">Le centre.</strong> Un no man’s land entre les ruines de l’est et les survivants.</li><li><strong class=\"hq-cle\">L’ouest.</strong> Des baraquements d’irréductibles, étalés sur un tiers du continent autour de leur petite capitale, Remnant. Ils refusent de partir et vivent en autarcie. Sans puissance militaire, ils n’intéressent plus aucune grande puissance : on les laisse faire ce qu’ils veulent.</li></ul><p><strong class=\"hq-cle\">Le cratère de Solace.</strong> On raconte qu’un mutant y avait été envoyé pour la guerre, avant la ratification du traité. Selon la version officielle, il s’est injecté lui-même une dose d’happy hour ; son pouvoir a dégénéré jusqu’à faire exploser ce morceau de continent. Les unités mutantes ont ravagé le reste de l’est pendant la même guerre, presque au même moment.</p><p><strong class=\"hq-cle\">Le reste de l’Océanie.</strong> Il est à l’abandon, au même titre qu’Australis.</p><h2>3.8 Kemet, les terres des Grands Prêtres</h2><p>Kemet est le nom du continent africain. Il a connu un renouveau de l’Égypte ancienne : pyramides, pharaons et tout ce qui va avec.</p><ul><li><strong class=\"hq-cle\">Les Grands Prêtres.</strong> Différents mutants ou sorciers se font appeler Grands Prêtres. Chacun contrôle l’équivalent d’un petit pays.</li><li><strong class=\"hq-cle\">Koush.</strong> Le pays principal du continent, qui fait office de capitale. C’est le pays du Grand Roi Sorcier Ramgna, aux grands pouvoirs magiques.</li><li><strong class=\"hq-cle\">La garde royale.</strong> Ramgna est protégé par une garde de trois individus. On ne sait rien d’eux, et le jumper ne les a pas vus.</li><li><strong class=\"hq-cle\">Une guerre permanente.</strong> Les territoires des Grands Prêtres se font la guerre les uns aux autres.</li><li><strong class=\"hq-cle\">L’indifférence des puissances.</strong> Les grandes puissances ne les regardent même pas : elles sont trop occupées à se toiser, et savent que les Grands Prêtres ne représentent aucun danger pour elles.</li><li><strong class=\"hq-cle\">Les invasions manquées.</strong> Certains Grands Prêtres ont tenté d’envahir une grande puissance. Eux et leurs territoires ont été exterminés.</li><li><strong class=\"hq-cle\">Les terres vides.</strong> D’autres Grands Prêtres se sont empressés d’aller récupérer ces terres désormais inhabitées.</li></ul><h2>3.9 Le no man's land</h2><p>L’espace situé entre Kemet, Eurasia et Soskov, à l’emplacement de l’ancien Moyen-Orient, n’appartient à personne.</p><ul><li><strong class=\"hq-cle\">Son origine.</strong> C’était le champ de bataille privilégié des grandes puissances, qui ont rendu l’endroit inhabitable.</li><li><strong class=\"hq-cle\">Son abandon.</strong> Depuis le traité, personne n’a pu ou voulu reprendre ces terres.</li></ul>"
+   },
+   "system": {},
+   "name": "3 - Le monde en 2050",
+   "type": "text"
+  },
+  {
+   "_id": "XES5JQd9ypSrOkvq",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.XES5JQd9ypSrOkvq",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Les surhumains sont surtout des mutants ; les autres sources de pouvoir sont des exceptions.</p><table class=\"hq-regle-table\"><thead><tr><th>Source</th><th>Place</th><th>Ce que c’est</th></tr></thead><tbody><tr><th scope=\"row\">Mutants</th><td>La très grande majorité</td><td>Des humains nés avec un pouvoir.</td></tr><tr><th scope=\"row\">Accidentés</th><td>Exception</td><td>Accident bactériologique, chimique ou radioactif, dans la tradition des BD des années 90.</td></tr><tr><th scope=\"row\">Aliens</th><td>Exception</td><td>Des êtres venus d’ailleurs, de plusieurs types différents, très discrets.</td></tr><tr><th scope=\"row\">Inventeurs</th><td>Exception</td><td>Des génies capables de créer des technologies révolutionnaires, armures comprises. Certains doivent leur super cerveau à une mutation, d’autres sont de simples humains brillants.</td></tr><tr><th scope=\"row\">Magiciens</th><td>Exception</td><td>Ceux qui pratiquent la magie, par l’une de ses trois voies.</td></tr><tr><th scope=\"row\">Dopés</th><td>Temporaire</td><td>Des humains normaux sous happy hour, pour une heure. Ce ne sont pas des surhumains.</td></tr></tbody></table><p><strong class=\"hq-cle\">Des pouvoirs souvent modestes.</strong> Tout le monde ne remonte pas le temps et ne lance pas de gigantesques boules de feu. Beaucoup de surhumains ont une capacité mineure : faire léviter de petits objets, voir un peu plus loin que la moyenne.</p><p><strong class=\"hq-cle\">L’éveil des pouvoirs.</strong> Un pouvoir mutant se déclare en général à partir de l’adolescence, parfois plus tôt, à la fin de l’enfance, parfois plus tard, vers la trentaine. La fenêtre va du début des transformations hormonales jusqu’à la fin de la formation du corps et du cerveau adultes.</p><h2>4.1 La magie</h2><p>La magie existe depuis bien plus longtemps que les mutations déclarées, et elle est beaucoup moins répandue. Elle se pratique par trois voies.</p><ul><li><strong class=\"hq-cle\">L’apprentissage.</strong> La magie s’apprend auprès d’un maître, de sa famille ou d’un autre enseignant.</li><li><strong class=\"hq-cle\">L’artefact.</strong> Un objet magique offre sa magie à celui qui l’utilise.</li><li><strong class=\"hq-cle\">Le don hérité.</strong> Un don unique qui se transmet, souvent dans une famille. Une fois transmis, l’ancien porteur ne peut plus s’en servir : il n’y a jamais qu’un seul détenteur à la fois. Il peut aussi être volé, ou transmis hors de la famille, sous certaines conditions propres à chaque don.</li></ul><h2>4.2 Les aliens</h2><p>Leur existence est connue dans le monde entier, mais la population ne sait pas tout d’eux, à commencer par leurs capacités.</p><ul><li><strong class=\"hq-cle\">Leurs origines.</strong> Il en existe plusieurs types différents. Certains viennent d’au-delà même du système, mais ceux-là sont extrêmement rares.</li><li><strong class=\"hq-cle\">Leur discrétion.</strong> Ils sont très discrets et se fondent en général parmi les humains. Ils n’ont aucune organisation.</li><li><strong class=\"hq-cle\">Dans le journal.</strong> Le jumper n’en a rencontré que très peu.</li></ul><h2>4.3 L'happy hour</h2><p>L’happy hour est une substance illégale qui donne des pouvoirs à un humain normal pendant environ une heure.</p><ul><li><strong class=\"hq-cle\">Origine.</strong> Elle est produite en masse en Britannia, par l’Officine, un domaine de la Régence. Personne ne sait comment elle est fabriquée.</li><li><strong class=\"hq-cle\">Forme.</strong> De petites doses à s’injecter.</li><li><strong class=\"hq-cle\">Effet.</strong> Le pouvoir dépend de la personne : il est aléatoire d’un individu à l’autre, mais une même personne obtient toujours le même. Ce pouvoir est boosté, donc sans aucun contrôle.</li><li><strong class=\"hq-cle\">Danger.</strong> L’utilisateur peut en mourir, et un pouvoir sans maîtrise cause des dégâts autour de lui.</li><li><strong class=\"hq-cle\">Circulation.</strong> Elle sort de l’île camouflée par des envois massifs de cargaisons bidon.</li><li><strong class=\"hq-cle\">Statut.</strong> Tout le monde la condamne officiellement.</li></ul>"
+   },
+   "system": {},
+   "name": "4 - Les surhumains",
+   "type": "text"
+  },
+  {
+   "_id": "DBTlmpgQOEuiy2E5",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.DBTlmpgQOEuiy2E5",
+   "sort": 5000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Les forces qui pèsent à l’échelle du monde.</p><h2>5.1 Humanity</h2><p>Les gardiens du traité de 2021. L’organisme est officiellement dirigé par un conglomérat des grands États.</p><ul><li><strong class=\"hq-cle\">Aucun siège.</strong> Humanity ne siège nulle part. Ses membres se réunissent en hologrammes, grâce à un satellite privé commun aux nations.</li><li><strong class=\"hq-cle\">Les réunions.</strong> Le dirigeant ou le représentant de chaque grande puissance y participe, au moins une fois par an.</li><li><strong class=\"hq-cle\">La garde du journal.</strong> C’est Humanity qui détient le Journal d’un Jumper.</li></ul><h2>5.2 Les trois grandes agences des États unifiés</h2><p>Le sommet d’un marché ouvert à tous et sans règles. Chacune a sa spécialité.</p><p>Ce qui distingue les États unifiés de Britzia, c’est le cadre légal et les apparences : au nord, les dérives passent par des entreprises déclarées et une image soignée ; au sud, le crime ne se cache pas.</p><ul><li><strong class=\"hq-cle\">Zenith.</strong> La plus grande : l’apparence de la compagnie parfaite, des héros assez classiques et une image très soignée.</li><li><strong class=\"hq-cle\">Bulwark.</strong> La deuxième. Son petit côté militaire la rend moins appréciée du grand public que Zenith.</li><li><strong class=\"hq-cle\">Starline.</strong> La troisième, plus tournée vers la technologie : elle équipe davantage ses héros.</li></ul><h2>5.3 Stalprom</h2><p>L’organisation unique de Soskov, derrière sa production massive de machines, d’armures et d’armes. Elle fabrique notamment les AMP, des exosquelettes de combat produits par centaines pour remplacer les surhumains que le pays s’interdit.</p><h2>5.4 La Régence</h2><p>La grande organisation criminelle. Elle tient Britannia tout entière entre ses mains et y a son quartier général. Elle a racheté l’île à ses anciens dirigeants et s’est blindée légalement contre toute intervention extérieure. Personne ne sait qui la dirige. Britzia est sa grande rivale sur les drogues et les armes. Elle compte cinq grands domaines.</p><table class=\"hq-regle-table\"><thead><tr><th>Domaine</th><th>Nom</th><th>Ce qu’il gère</th></tr></thead><tbody><tr><th scope=\"row\">Drogues et produits illicites</th><td>L’Officine</td><td>L’happy hour avant tout, et le reste des substances.</td></tr><tr><th scope=\"row\">Mercenariat privé illégal</th><td>La Milice</td><td>Des surhumains contraints de travailler pour elle sous peine de mort.</td></tr><tr><th scope=\"row\">Fausse monnaie</th><td>La Pièce</td><td>Le faux argent et le blanchiment.</td></tr><tr><th scope=\"row\">Contrebande et transport</th><td>Le Sac</td><td>Les cargaisons bidon, les routes maritimes, le passage clandestin des frontières.</td></tr><tr><th scope=\"row\">Armes et technologies</th><td>Le Labo</td><td>Le trafic d’armes et de technologies.</td></tr></tbody></table><h2>5.5 L'Ordre Yaoyorozu</h2><p>Le seul ordre de magie officiel et répertorié. C’est un ordre de magie shintoïste qui, devant l’extension du bloc de l’Est, a choisi de s’installer en Eurasia.</p><h2>5.6 Les deux mouvements d'Eurasia</h2><p>Ils s’opposent à la manière de courants politiques.</p><ul><li><strong class=\"hq-cle\">Le Rempart.</strong> Contre les surhumains. Il veut interdire les pouvoirs et cloîtrer tous les surhumains dans de grands « parcs », en réalité des prisons où ils seraient contrôlés en permanence.</li><li><strong class=\"hq-cle\">Plein Jour.</strong> Le mouvement des surhumains. Il manifeste pour qu’ils puissent utiliser leurs capacités au quotidien, sans fichage. Son argument : la plupart ne sont pas plus dangereux qu’un humain normal.</li></ul>"
+   },
+   "system": {},
+   "name": "5 - Les grandes organisations",
+   "type": "text"
+  },
+  {
+   "_id": "kxekhB1T6fDsCi3F",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.kxekhB1T6fDsCi3F",
+   "sort": 6000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong class=\"hq-cle\">Qui doit avoir le permis.</strong> Tous ceux qui pratiquent un pouvoir, quelle qu’en soit la source : mutants, magiciens et les autres. D’après les gouvernements, même les aliens devraient se faire enregistrer. Un inventeur en a besoin pour utiliser ses inventions, dès qu’elles sortent de l’ordinaire.</p><p>Un surhumain a quatre statuts possibles.</p><ul><li><strong class=\"hq-cle\">Déclaré</strong> (depuis 2025). Titulaire du permis : il peut utiliser ses pouvoirs légalement. Le permis est une carte pucée, fichée, renouvelable, qui peut être suspendue après des dégâts. Les contrôles en civil ne sont pas rares. La préfecture sait qui il est, même si le public l’ignore.</li><li><strong class=\"hq-cle\">Sans-permis.</strong> Tout usage d’un pouvoir est illégal, avec de lourdes peines. Le masque protège de la police autant que des vilains.</li><li><strong class=\"hq-cle\">Agent d’État</strong> (depuis 2021). Membre d’une section spéciale, très encadrée, limitée au territoire d’Eurasia. Interdiction à vie de franchir une frontière, même en civil. On appelle cette unité la Section.</li><li><strong class=\"hq-cle\">Agent privé</strong> (depuis 2030). Salarié d’une agence agréée qui intervient sur contrat, pour l’État ou des particuliers. Matériel, assurance et avocats, mais le client décide, et certains clients sont sales.</li></ul><p><strong class=\"hq-cle\">Hors la loi par nature.</strong> Les unités clandestines que les gouvernements nient, surnommées les Fantômes, n’existent sur aucun registre. Elles font ce que le traité interdit.</p><p><strong class=\"hq-cle\">Trois tensions.</strong></p><ul><li>Le traité interdit la guerre, pas le maintien de l’ordre, la sécurité privée ni les « incidents » à l’étranger sous-traités à une agence.</li><li>Le permis protège, mais c’est aussi un fichier. Les rescapés de la Grande Traque savent à quoi sert un fichier.</li><li>L’interdiction de frontière fabrique des ex-agents amers, compétents et sans avenir.</li></ul>"
+   },
+   "system": {},
+   "name": "6 - La loi en Eurasia",
+   "type": "text"
+  },
+  {
+   "_id": "RY5GGDohEANOdy5r",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.RY5GGDohEANOdy5r",
+   "sort": 7000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<figure class=\"hq-carte-univers\"><img src=\"systems/heroique/images/univers/havre-neuf.webp\" alt=\"Havre-Neuf, grand port d'Eurasia\"><figcaption>Havre-Neuf, grand port d'Eurasia</figcaption></figure><p>Havre-Neuf est un grand port d’Eurasia, sur la façade atlantique de l’ancienne France : six millions d’habitants, des tours de verre plantées derrière des toits de zinc, des néons au-dessus des bistrots, des dirigeables publicitaires d’agences au-dessus des marchés.</p><p>La ville a tout connu : un site d’accueil pendant la Grande Traque, une caserne de la Section, le siège de la première agence légalisée en 2030. C’est la vitrine du modèle eurasien des surhumains, et l’endroit où ses fissures se voient le mieux.</p><h2>7.1 Les quartiers</h2><ul><li><strong class=\"hq-cle\">Les Hauts-Quais.</strong> Quartier d’affaires, tours, passerelles vitrées, héliports. On y trouve les sièges des agences privées, les galas, les cabinets d’avocats spécialisés en dégâts surhumains.</li><li><strong class=\"hq-cle\">Le Vieux-Bassin.</strong> Centre historique : pavés, zinc, passages couverts, anciennes carrières sous les rues. Antiquaires, sociétés discrètes, reliques, choses qui dormaient là avant l’An Zéro.</li><li><strong class=\"hq-cle\">Port-Franc.</strong> Docks, grues, entrepôts, conteneurs à perte de vue. Contrebande, combats clandestins, recel de technologie.</li><li><strong class=\"hq-cle\">La Ceinture.</strong> Grands ensembles et pavillons au-delà du périphérique. Les quartiers les plus frappés par la Traque. Beaucoup de sans-permis, des héros de rue, une solidarité méfiante.</li><li><strong class=\"hq-cle\">Le Plateau.</strong> Technopôle sur la falaise : campus, hôpitaux, laboratoires. Recherche sur l’origine des pouvoirs, essais cliniques, anciens programmes jamais vraiment clos.</li><li><strong class=\"hq-cle\">Fort-Sainte-Barbe.</strong> Ancienne citadelle à l’entrée de la rade. Caserne de la Section, Office du Permis, cellules pour surhumains.</li><li><strong class=\"hq-cle\">Bel-Horizon.</strong> Ancien « paradis surhumain » ouvert en 2015, fermé et muré en 2018. Une friche de vingt hectares que la ville évite. Squatteurs, marginaux, fantômes au sens propre, et la vérité sur ce qui s’y est passé.</li></ul><h2>7.2 Les forces de la ville</h2><p>Aucune n’est entièrement bonne ni entièrement pourrie.</p><ul><li><strong class=\"hq-cle\">La Section.</strong> L’unité surhumaine d’État de la ville, une douzaine d’agents à Fort-Sainte-Barbe. Elle veut tenir l’ordre sans jamais refaire 2018-2021. Son visage : la commandante Irène Vasseur, sans pouvoir, vétérane des Années d’Uniforme.</li><li><strong class=\"hq-cle\">L’Office du Permis.</strong> L’administration qui délivre, contrôle et suspend les permis. Elle veut que tout le monde soit fiché, par sécurité, dit-elle. Ses inspecteurs en civil sont polis et tenaces.</li><li><strong class=\"hq-cle\">Égide.</strong> La première agence légalisée en 2030. Prestigieuse, médiatique, chère. Elle veut rester la référence et garder ses contrats publics. Son visage : Solal, héros vedette, affiches dans tout le métro.</li><li><strong class=\"hq-cle\">Kessler-Maroni.</strong> Agence concurrente, efficace et discrète. Elle prend tout contrat qui paie, y compris ceux qu’Égide refuse. Sa directrice des opérations ne se montre jamais sur le terrain.</li><li><strong class=\"hq-cle\">Les petites agences.</strong> Des dizaines de structures de trois ou quatre héros, souvent au bord de la faillite, qui cherchent à survivre jusqu’au prochain contrat.</li><li><strong class=\"hq-cle\">La Marée.</strong> Le syndicat du crime de Port-Franc, relais local de la Régence. Il emploie des sans-permis qui n’ont pas d’autre patron possible. Il veut le port, le recel, l’happy hour, et la paix avec la police. Son visage : « Madame », que personne n’a vue utiliser un pouvoir.</li><li><strong class=\"hq-cle\">Les Démobilisés.</strong> Anciens soldats et agents surhumains, interdits de frontière à vie. Selon les cellules, ils veulent une pension, des excuses, ou une revanche.</li><li><strong class=\"hq-cle\">Plein Jour.</strong> La section locale du mouvement des surhumains : des collectifs de la Ceinture, entre entraide et action directe.</li><li><strong class=\"hq-cle\">Le Rempart.</strong> Il milite pour interdire les pouvoirs et enfermer les surhumains dans des « parcs ». Il n’a aucun pouvoir, beaucoup d’élus et de vrais arguments : les morts de 2018-2021.</li><li><strong class=\"hq-cle\">Le Cercle du Bassin.</strong> Société occulte du Vieux-Bassin, plus ancienne que l’An Zéro, sans existence officielle. Elle veut garder fermé ce qui dort sous la ville. Ses visages : une libraire, un notaire, un bedeau.</li><li><strong class=\"hq-cle\">Les Fantômes.</strong> L’unité clandestine que le gouvernement nie. On les croise quand une affaire touche à ce que l’État a enterré.</li></ul>"
+   },
+   "system": {},
+   "name": "7 - Havre-Neuf",
+   "type": "text"
+  },
+  {
+   "_id": "LWzIBDOc8oiBQYVG",
+   "_key": "!journal.pages!Um7bcTXmyg7FSMPa.LWzIBDOc8oiBQYVG",
+   "sort": 8000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Ce n’est pas un artefact surhumain, c’est juste un cahier, mais il est connu de tous. Découvert en 2020, un an après la fin d’Australis, il est à l’origine du traité de 2021. C’est aussi la voix qui raconte l’univers au lecteur.</p><ul><li><strong class=\"hq-cle\">L’auteur.</strong> Un jumper : un téléporteur doté d’un certain contrôle du temps, qui a passé sa vie à voyager. Dans le temps, ce pouvoir ne va que vers le futur, jamais vers le passé.</li><li><strong class=\"hq-cle\">Son monde d’origine.</strong> Les grandes puissances y ont fait n’importe quoi et tout a vite sombré dans le chaos. Le cahier ne donne ni la date ni le récit de ce qui s’est passé.</li><li><strong class=\"hq-cle\">Son message.</strong> Toute guerre finit par dégénérer. Si les nouvelles puissances ne cessent pas de faire du zèle, elles seront toutes détruites.</li><li><strong class=\"hq-cle\">Son anonymat.</strong> Ni nom, ni date, ni origine, ni aucun détail qui permettrait à un gouvernement de retrouver l’auteur. Le journal est tapé à la machine à écrire, pour que même son écriture reste anonyme. Personne ne sait ce qui arriverait si on y parvenait.</li><li><strong class=\"hq-cle\">Un journal intime.</strong> C’est avant tout un journal de voyage personnel, qui n’avait pas vocation à être lu par le grand nombre. Le jumper s’y adresse à son cahier : « Mon cher journal ». Il le laisse derrière lui avant un dernier grand saut vers une époque encore plus lointaine.</li><li><strong class=\"hq-cle\">Sa datation.</strong> On estime qu’il a été écrit, ou du moins finalisé, vers 2080, mais cette estimation repose sur des suppositions à propos du futur. On ignore de quelle période parle chaque page.</li><li><strong class=\"hq-cle\">Sa remontée dans le temps.</strong> Un cahier finalisé vers 2080 a été découvert en 2020, alors que son auteur ne peut pas revenir en arrière. C’est un mystère complet : personne n’en a la moindre idée.</li><li><strong class=\"hq-cle\">Son gardien.</strong> Humanity le détient. En gage de paix, le journal est confié chaque année à une nation différente, à l’occasion de la réunion annuelle.</li><li><strong class=\"hq-cle\">Son accès.</strong> Il a été numérisé : on peut le consulter de partout, librement et gratuitement, traduit dans toutes les langues.</li><li><strong class=\"hq-cle\">Ce qu’il ne connaît pas.</strong> Le jumper vient d’une ligne de temps où le cahier n’a jamais été découvert. Il ne parle donc ni du traité de 2021, ni de Humanity. Le permis et les agences privées d’Eurasia, eux, y ont existé.</li></ul>"
+   },
+   "system": {},
+   "name": "8 - Le Journal d'un Jumper",
+   "type": "text"
+  }
+ ]
+}

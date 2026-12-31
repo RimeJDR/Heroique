@@ -1,0 +1,21 @@
+{
+ "_id": "IgCnyEpZtj9NYx7S",
+ "_key": "!items!IgCnyEpZtj9NYx7S",
+ "name": "Patron · Contrepartie",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 7000,
+ "folder": null
+}

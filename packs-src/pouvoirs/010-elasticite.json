@@ -1,0 +1,48 @@
+{
+ "_id": "uUH1hwEKCITwvPeY",
+ "_key": "!items!uUH1hwEKCITwvPeY",
+ "name": "Élasticité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre corps s'étire, se tord et se plie comme du caoutchouc. Vos bras atteignent ce qui est hors de portée, vos jambes enjambent les obstacles, et vous vous glissez par les ouvertures les plus étroites. Vous frappez et saisissez à distance, mais ce que vous faites au bout d'un bras étiré reste moins précis que de près. Votre souplesse amortit les chocs et les chutes.",
+  "niveaux": {
+   "n1": "Vos bras s'allongent de quelques mètres.",
+   "n2": "Vous vous glissez sous une porte.",
+   "n3": "Vous enlacez un groupe entier.",
+   "n4": "Vous traversez une rue d'une enjambée.",
+   "n5": "Un corps sans limites de forme ni de portée."
+  },
+  "portee": "Proche",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

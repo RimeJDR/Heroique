@@ -1,0 +1,18 @@
+{
+ "_id": "9NbmJc0ESDuI5QgV",
+ "_key": "!items!9NbmJc0ESDuI5QgV",
+ "name": "Venant de la rue",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Système D et Réseau clandestin",
+  "description": "Table 2D6 : 2. Ceux qui ont forgé leur survie dans l'asphalte et la marge. +2D6 aux tests sociaux ou d'investigation menés dans les bas-fonds et les zones marginales. Une fois par Séance, vous contactez un indicateur local pour obtenir un abri temporaire, une rumeur fraîche ou du matériel de contrebande, sans payer."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

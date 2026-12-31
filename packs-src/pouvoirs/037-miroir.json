@@ -1,0 +1,52 @@
+{
+ "_id": "jzTlulXx7jNKlHfZ",
+ "_key": "!items!jzTlulXx7jNKlHfZ",
+ "name": "Miroir",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "defense",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous renvoyez les attaques qui vous visent. Une fois par Tour de Groupe, au moment où le coup part, vous le retournez contre celui qui l'a lancé : il reçoit jusqu'à autant de dégâts que le niveau de cette Carte, et vous ne subissez que le reste. Sans aucune réussite à votre test, vous le prenez de plein fouet. Votre miroir se recharge au début de votre tour.",
+  "niveaux": {
+   "n1": "Des projectiles légers, des coups simples.",
+   "n2": "Les balles et les rayons d'énergie.",
+   "n3": "Les décharges des pouvoirs ordinaires.",
+   "n4": "Les attaques des super-vilains.",
+   "n5": "Même les assauts les plus dévastateurs."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "En Réaction",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "miroir"
+  }
+ },
+ "sort": 0,
+ "folder": "7krunhhYU8Dc53tZ"
+}

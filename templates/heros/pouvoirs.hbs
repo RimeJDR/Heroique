@@ -1,0 +1,49 @@
+<section class="tab hq-onglet {{tabs.pouvoirs.cssClass}}" data-group="fiche" data-tab="pouvoirs">
+  {{#each cartes}}
+  <div class="hq-colonnes large-gauche" data-objet="{{id}}">
+    <div class="hq-carte-pouvoir" style="--c:{{couleur}};--e:{{encre}}">
+      <div class="hq-carte-pouvoir-tete">
+        <button type="button" class="hq-carte-pouvoir-nom" data-action="objetOuvrir" data-tooltip="Ouvrir la Carte">{{nom}}</button>
+        <span class="hq-etiquette noire">{{type}}</span>{{#if double}}<span class="hq-etiquette blanche">Pouvoir double</span>{{/if}}{{#if skin}}<span class="hq-etiquette jaune">Skin</span>{{/if}}
+        {{#if emprunt}}<button type="button" class="hq-etiquette jaune" data-action="rendre" data-tooltip="Carte empruntée{{#if emprunt.de}} à {{emprunt.de}}{{/if}} : la rendre">Rendre</button>{{/if}}
+        <button type="button" class="hq-etiquette blanche" data-action="objetTchat" data-tooltip="Envoyer le texte de la Carte dans le tchat"><i class="fa-solid fa-comment"></i> Au tchat</button>
+        <button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer la Carte {{nom}}">×</button>
+      </div>
+      <div class="hq-carte-pouvoir-corps">
+        <div class="hq-niveau" data-champ="system.niveau" data-min="1"><span class="hq-label">Niveau</span>
+          <span class="hq-pastilles grandes">{{#each pastilles}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="Niveau {{n}}"></button>{{/each}}</span>
+          <span class="hq-niveau-bonus">+{{niveau}}D6</span></div>
+        {{#if manifestation}}<p class="hq-paragraphe fort">{{manifestation}}</p>{{/if}}
+        {{#if description}}<p class="hq-paragraphe">{{description}}</p>{{/if}}
+        {{#if permet}}<div class="hq-encart"><span class="hq-label">Ce que permet le niveau {{niveau}}</span>{{permet}}</div>{{/if}}
+        <div class="hq-etiquettes"><span class="hq-etiquette blanche">Portée : {{portee}}</span><span class="hq-etiquette blanche">{{cibles}}</span><span class="hq-etiquette blanche">{{duree}}</span>{{#if degats}}<span class="hq-etiquette blanche">Dégâts : {{degats}}</span>{{/if}}</div>
+        {{#if reduit}}<div class="hq-encart alerte"><span class="hq-label">{{#if reduit.eteinte}}Carte éteinte{{else}}Niveau réduit à {{reduit.niveau}}{{/if}}</span>{{#if vole}}Volée par {{vole.par}} : {{vole.niveaux}} de ses niveaux lui manquent tant que dure le vol.{{#if @root.mj}} <button type="button" class="hq-etiquette jaune" data-action="restituer" data-tooltip="Fin du vol : la Carte retrouve ses niveaux, et la copie quitte la fiche du voleur">Lui rendre</button>{{/if}}{{else}}Un effet retire des niveaux à vos Cartes de Pouvoir.{{/if}}</div>{{/if}}
+        <button type="button" class="hq-bouton rouge geant" data-action="pouvoir">Utiliser le pouvoir</button>
+        {{#if mecanisme}}<div class="hq-encart hq-mecanisme"><span class="hq-label">{{mecanisme.nom}}, joué par le système</span><span class="hq-paragraphe">{{mecanisme.note}}</span>{{#if mecanisme.bouton}}<button type="button" class="hq-bouton orange" data-action="mecanisme">{{mecanisme.bouton}}</button>{{/if}}</div>{{/if}}
+        {{#if passifs.length}}<div class="hq-encart"><span class="hq-label">Passif, appliqué seul</span>{{#each passifs}}<span class="hq-paragraphe">{{this}}</span>{{/each}}</div>{{/if}}
+        {{#if effets.length}}<div class="hq-poser"><span class="hq-label">Poser un effet</span>{{#each effets}}<button type="button" class="hq-bouton orange" data-action="effet" data-i="{{i}}">{{libelle}}</button>{{/each}}</div>{{/if}}
+        {{#if maintient.length}}<div class="hq-maintient"><span class="hq-label">Maintenu en ce moment</span>{{#each maintient}}<span class="hq-etat">{{qui}} : {{libelle}}<button type="button" data-action="revoquerLoin" data-ref="{{reference}}" data-sorte="{{sorte}}" data-id="{{id}}" data-tooltip="Révoquer" aria-label="Révoquer {{libelle}} sur {{qui}}">×</button></span>{{/each}}</div>{{/if}}
+        {{#if coup}}
+        <div class="hq-coup {{#if coup.utilise}}utilise{{/if}}"><span><span class="hq-label">Coup spécial</span><span class="hq-coup-nom">{{coup.nom}}</span><span class="hq-paragraphe">{{coup.texte}}</span></span>
+          <button type="button" class="hq-etiquette noire" data-action="bascule" data-champ="system.coupSpecial.utilise" data-tooltip="Un seul Coup spécial par Séance">{{#if coup.utilise}}Utilisé{{else}}Prêt{{/if}}</button></div>
+        {{/if}}
+      </div>
+    </div>
+    <div class="hq-panneau" style="--c:#8E44AD">
+      <div class="hq-panneau-tete"><i class="fa-solid fa-lock"></i><h3>Sur {{nom}}</h3></div>
+      <div class="hq-panneau-corps">
+        {{#if aRestriction}}
+        {{#if restriction.nom}}<span class="hq-label">Restriction</span><span class="hq-sous-titre">{{restriction.nom}}</span><p class="hq-paragraphe">{{restriction.texte}}</p>{{/if}}
+        {{#if contrepartie.nom}}<span class="hq-label">Contrepartie</span><span class="hq-sous-titre">{{contrepartie.nom}}</span><p class="hq-paragraphe">{{contrepartie.texte}}</p>{{/if}}
+        {{else}}
+        <p class="hq-vide">Ni Restriction ni Contrepartie sur cette Carte. Une seule paire par héros.</p>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+  {{/each}}
+  {{#if places}}
+  <button type="button" class="hq-pointille geant" data-action="objetCreer" data-type="pouvoir">Glisser ici une Carte de Pouvoir, ou cliquer pour en créer une</button>
+  {{/if}}
+  <p class="hq-aide">3 Cartes au plus, jamais deux du même Type. Un pouvoir double compte pour deux.</p>
+</section>

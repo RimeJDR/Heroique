@@ -1,0 +1,12 @@
+{
+ "_id": "NhAGgnYeQCMrA6ZY",
+ "_key": "!folders!NhAGgnYeQCMrA6ZY",
+ "name": "Consommable",
+ "type": "Item",
+ "sorting": "a",
+ "color": "#687028",
+ "sort": 5000,
+ "folder": null,
+ "description": "",
+ "flags": {}
+}

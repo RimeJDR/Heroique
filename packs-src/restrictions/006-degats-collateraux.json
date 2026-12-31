@@ -1,0 +1,17 @@
+{
+ "_id": "ETQiaHG9OKJXXuvH",
+ "_key": "!items!ETQiaHG9OKJXXuvH",
+ "name": "Dégâts collatéraux",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 8. Chaque utilisation de la Carte révèle le héros (son, lumière, odeur), et le MJ peut détruire un élément du décor à chaque usage."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 6000,
+ "folder": null
+}

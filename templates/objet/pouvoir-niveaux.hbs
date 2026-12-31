@@ -1,0 +1,9 @@
+<section class="tab hq-onglet {{tabs.niveaux.cssClass}}" data-group="fiche" data-tab="niveaux" style="--c:{{couleur}}">
+  <div class="hq-panneau-corps plein">
+    <span class="hq-label">Les cinq niveaux de puissance</span>
+    <p class="hq-aide">Une phrase par niveau : ce que le pouvoir permet. Chaque niveau ajoute 1D6.</p>
+    {{#each niveaux}}
+    <label class="hq-ligne-niveau"><span class="hq-rond {{#if atteint}}jaune{{/if}}">{{n}}</span><input type="text" name="{{champ}}" value="{{texte}}" placeholder="{{aide}}" aria-label="Niveau {{n}}"></label>
+    {{/each}}
+  </div>
+</section>

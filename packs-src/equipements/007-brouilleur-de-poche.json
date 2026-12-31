@@ -1,0 +1,45 @@
+{
+ "_id": "OewOGuOdfxq3VhN8",
+ "_key": "!items!OewOGuOdfxq3VhN8",
+ "name": "Brouilleur de poche",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "gadget",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Les caméras et les micros vous enregistrent mal. +1D6 pour ne pas être localisé.",
+  "niveaux": {
+   "n1": "Écho. Action Tierce : Il rejoue une voix ou un signal qu'il a capté.",
+   "n2": "Silence radio. Action Tierce : Les communications sont brouillées à portée Proche, toute la Scène.",
+   "n3": "Panne. Surcharge. Action Tierce : Un appareil électronique Proche s'éteint, Tour (1).",
+   "n4": "Prise en main. Action Tierce : Vous pilotez un appareil Proche à la place de son propriétaire.",
+   "n5": "Black-out. Antenne longue. Action Physique : Les appareils à portée Moyenne s'éteignent, Tour (1)."
+  },
+  "base": "Proche · Technologie + Savoir · illimité",
+  "effet": "",
+  "description": "Un boîtier noir de la taille d'un briquet, hérissé de trois antennes.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour ne pas être localisé",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "58RjIyCKvPuUUFao"
+}

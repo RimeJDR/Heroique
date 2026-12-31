@@ -1,0 +1,38 @@
+<section class="tab hq-onglet {{tabs.pouvoirs.cssClass}}" data-group="fiche" data-tab="pouvoirs">
+  <div class="hq-colonnes">
+    <div class="hq-panneau" style="--c:#3DB54A">
+      <div class="hq-panneau-tete"><i class="fa-solid fa-thumbs-up"></i><h3>Point fort</h3><span class="hq-note">+1 ou +2D6</span></div>
+      <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.fort" rows="3" placeholder="Là où il excelle.">{{source.fort}}</textarea></div>
+    </div>
+    <div class="hq-panneau" style="--c:#E4202D">
+      <div class="hq-panneau-tete"><i class="fa-solid fa-thumbs-down"></i><h3>Point faible</h3><span class="hq-note">−1 ou −2D6</span></div>
+      <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.faible" rows="3" placeholder="Là où il flanche.">{{source.faible}}</textarea></div>
+    </div>
+  </div>
+  {{#each cartes}}
+  <div class="hq-carte-pouvoir" style="--c:{{couleur}};--e:{{encre}}" data-objet="{{id}}">
+    <div class="hq-carte-pouvoir-tete">
+      <button type="button" class="hq-carte-pouvoir-nom" data-action="objetOuvrir" data-tooltip="Ouvrir la Carte">{{nom}}</button>
+      <span class="hq-etiquette noire">{{type}}</span>{{#if double}}<span class="hq-etiquette blanche">Pouvoir double</span>{{/if}}
+      <button type="button" class="hq-etiquette blanche" data-action="objetTchat" data-tooltip="Envoyer le texte de la Carte dans le tchat (au MJ seul si le jeton est caché)"><i class="fa-solid fa-comment"></i> Au tchat</button>
+      <button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer la Carte {{nom}}">×</button>
+    </div>
+    <div class="hq-carte-pouvoir-corps">
+      <div class="hq-niveau" data-champ="system.niveau" data-min="1"><span class="hq-label">Niveau</span>
+        <span class="hq-pastilles grandes">{{#each pastilles}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="Niveau {{n}}"></button>{{/each}}</span></div>
+      {{#if manifestation}}<p class="hq-paragraphe fort">{{manifestation}}</p>{{/if}}
+      {{#if permet}}<div class="hq-encart"><span class="hq-label">Ce que permet le niveau {{niveau}}</span>{{permet}}</div>{{/if}}
+      {{#if reduit}}<div class="hq-encart alerte"><span class="hq-label">{{#if reduit.eteinte}}Carte éteinte{{else}}Niveau réduit à {{reduit.niveau}}{{/if}}</span>{{#if vole}}Volée par {{vole.par}} : {{vole.niveaux}} de ses niveaux lui manquent tant que dure le vol.{{#if @root.mj}} <button type="button" class="hq-etiquette jaune" data-action="restituer" data-tooltip="Fin du vol : la Carte retrouve ses niveaux, et la copie quitte la fiche du voleur">Lui rendre</button>{{/if}}{{else}}Un effet retire des niveaux à ses Cartes de Pouvoir.{{/if}}</div>{{/if}}
+      {{#if mecanisme}}<div class="hq-encart hq-mecanisme"><span class="hq-label">{{mecanisme.nom}}, joué par le système</span><span class="hq-paragraphe">{{mecanisme.note}}</span>{{#if mecanisme.bouton}}<button type="button" class="hq-bouton orange" data-action="mecanisme">{{mecanisme.bouton}}</button>{{/if}}</div>{{/if}}
+      <p class="hq-aide">Pour un adversaire, le niveau dit ce que le pouvoir permet : ses dés sont déjà dans la réserve moyenne.</p>
+    </div>
+  </div>
+  {{/each}}
+  <button type="button" class="hq-pointille geant" data-action="objetCreer" data-type="pouvoir">Glisser ici une Carte de Pouvoir, ou cliquer pour en créer une</button>
+  {{#each speciales}}
+  <div class="hq-equipement encadre" data-objet="{{id}}"><span class="hq-etiquette rouge">Action spéciale</span><span class="hq-equipement-texte"><button type="button" class="hq-titre-objet petit" data-action="objetOuvrir">{{nom}}</button><span class="hq-paragraphe">{{#if moment}}<b>{{moment}}.</b> {{/if}}{{description}}</span></span><button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer {{nom}}">×</button></div>
+  {{/each}}
+  {{#each equipements}}
+  <div class="hq-equipement encadre" data-objet="{{id}}"><span class="hq-etiquette noire">Équipement</span><span class="hq-equipement-texte"><button type="button" class="hq-titre-objet petit" data-action="objetOuvrir">{{nom}}</button>{{#if effet}}<span class="hq-paragraphe">{{effet}}</span>{{/if}}</span><span class="hq-rond petit">{{niveau}}</span><button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer {{nom}}">×</button></div>
+  {{/each}}
+</section>

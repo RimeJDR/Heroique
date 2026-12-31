@@ -1,0 +1,48 @@
+{
+ "_id": "GYteDSHB2j23mJyb",
+ "_key": "!items!GYteDSHB2j23mJyb",
+ "name": "Postcognition",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous percevez le passé d'un objet ou d'un lieu en le touchant ou en vous y tenant. Vous ressentez d'abord des impressions fortes et les émotions de l'instant ; avec un vrai succès, vous assistez à la scène comme si vous y étiez. Plus le passé est lointain, plus il est difficile à atteindre. Parfois, une vision vous saisit sans prévenir.",
+  "niveaux": {
+   "n1": "La journée qui vient de s'écouler.",
+   "n2": "Une semaine en arrière.",
+   "n3": "Quelques mois en arrière.",
+   "n4": "Une année ou plus.",
+   "n5": "Des siècles, comme si c'était hier."
+  },
+  "portee": "Contact",
+  "cibles": "Un objet ou un lieu",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

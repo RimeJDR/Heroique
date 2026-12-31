@@ -1,0 +1,22 @@
+{
+ "_id": "EUtEfIBk4MMFYccb",
+ "_key": "!items!EUtEfIBk4MMFYccb",
+ "name": "Patron · Action spéciale",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 9000,
+ "folder": null
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "dKxRMsWPlCLhL12w",
+ "_key": "!items!dKxRMsWPlCLhL12w",
+ "name": "Densité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous augmentez la densité de votre corps à volonté. Vous devenez plus lourd, plus fort et plus résistant : les coups glissent sur vous et vos poings frappent comme des masses. En échange, vous perdez en vitesse et en souplesse, et à pleine densité, chaque pas devient un effort de volonté. Ancré au sol, vous ne reculez devant rien ni personne.",
+  "niveaux": {
+   "n1": "Lourd comme un lutteur, solide comme un roc.",
+   "n2": "Les balles de petit calibre s'écrasent sur vous.",
+   "n3": "Vous enfoncez le bitume à chaque pas.",
+   "n4": "Un tank vivant, que rien ne fait reculer.",
+   "n5": "Inébranlable, au point de ne plus bouger."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

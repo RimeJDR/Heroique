@@ -1,0 +1,123 @@
+{
+ "_id": "KxgCSmYHQ2L4vKdQ",
+ "_key": "!journal!KxgCSmYHQ2L4vKdQ",
+ "name": "Les vingt États",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "MuyzkFHjcYASBKGE",
+   "_key": "!journal.pages!KxgCSmYHQ2L4vKdQ.MuyzkFHjcYASBKGE",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Aveuglé.</strong> −2D6 à tout test qui demande la vue, attaques à distance et Esquive comprises. <em>Durée par défaut : Tour (1).</em></p><p><strong>Assourdi.</strong> −2D6 aux tests d'écoute et de parole. Insensible aux effets purement sonores. <em>Durée par défaut : Tour (1).</em></p>"
+   },
+   "system": {},
+   "name": "Sensoriels",
+   "type": "text"
+  },
+  {
+   "_id": "nI3PtsrQZmU2U1Zr",
+   "_key": "!journal.pages!KxgCSmYHQ2L4vKdQ.nI3PtsrQZmU2U1Zr",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>À terre.</strong> +1D6 aux attaques au Contact contre lui, −1D6 à ses attaques à distance. Il se relève avec son Déplacement. <em>Durée par défaut : Tant qu'il n'est pas relevé.</em></p><p><strong>Agrippé.</strong> Ni Déplacement ni Esquive. Fin : test en opposition (Bagarre ou Athlétisme) en Action Physique. <em>Durée par défaut : Tant que la prise est tenue.</em></p><p><strong>Entravé.</strong> Ni Déplacement, ni Sprint, ni Esquive. <em>Durée par défaut : Tour (1).</em></p><p><strong>Paralysé.</strong> Aucune action ni Réaction. 0 réussite défensive. <em>Durée par défaut : Tour (1).</em></p><p><strong>Étourdi.</strong> Ni Action de Pouvoir ni Action Physique. Les Réactions restent possibles. <em>Durée par défaut : Tour (1).</em></p><p><strong>Gelé.</strong> Comme Entravé, avec Protection 2. Chaleur ou impact lourd l'abrègent. <em>Durée par défaut : Tour (1).</em></p><p><strong>Chute.</strong> Blessures potentielles Physiques selon la hauteur : Proche 1, Moyenne 3, Lointaine 5. La Protection s'applique. Puis À terre. Réception possible. <em>Durée par défaut : Instantané.</em></p>"
+   },
+   "system": {},
+   "name": "Mouvement",
+   "type": "text"
+  },
+  {
+   "_id": "WUBgX7mZBnwG1Tb3",
+   "_key": "!journal.pages!KxgCSmYHQ2L4vKdQ.WUBgX7mZBnwG1Tb3",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Charmé.</strong> Ne peut ni attaquer la source ni lui nuire. Cesse si elle l'attaque. <em>Durée par défaut : Tour (1).</em></p><p><strong>Terrorisé.</strong> −2D6 contre la source, et s'en éloigne avec son Déplacement. <em>Durée par défaut : Tour (1).</em></p><p><strong>Dominé.</strong> La source dicte son action, sauf si elle est suicidaire. <em>Durée par défaut : Tour (1).</em></p><p><strong>Désorienté.</strong> −2D6 aux tests de Sens et de Savoir. Reçoit le relais en dernier dans son camp. <em>Durée par défaut : Tour (1).</em></p><p><strong>Endormi.</strong> Comme Paralysé. Se réveille à la première Blessure. <em>Durée par défaut : Tour (1).</em></p>"
+   },
+   "system": {},
+   "name": "Mentaux",
+   "type": "text"
+  },
+  {
+   "_id": "ELEvjdJqdflxKJSB",
+   "_key": "!journal.pages!KxgCSmYHQ2L4vKdQ.ELEvjdJqdflxKJSB",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Malade.</strong> −1D6 aux tests physiques, au plus jusqu'à la fin de la Scène. <em>Durée par défaut : Scène.</em></p><p><strong>Invisible.</strong> −2D6 aux attaques contre lui. Discrétion même observé. <em>Durée par défaut : Scène.</em></p><p><strong>Vulnérable.</strong> +1 Blessure potentielle de la famille indiquée, avant Résistance. <em>Durée par défaut : Tour (1).</em></p>"
+   },
+   "system": {},
+   "name": "Autres",
+   "type": "text"
+  },
+  {
+   "_id": "peWql3EfZGNmWkTO",
+   "_key": "!journal.pages!KxgCSmYHQ2L4vKdQ.peWql3EfZGNmWkTO",
+   "sort": 5000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Enflammé.</strong> 1 Blessure potentielle Énergétique au début de chacun de ses tours. Fin : se rouler au sol (Action Physique) ou immersion. <em>Durée par défaut : Jusqu'à extinction.</em></p><p><strong>Noyade.</strong> Souffle pendant autant de Tours de Groupe que sa Constitution, puis 2 Blessures potentielles Physiques par tour, sans Protection. <em>Durée par défaut : Tant qu'il est immergé.</em></p><p><strong>Empoisonné.</strong> 1 Blessure potentielle Physique au début de chacun de ses tours. Fin : antidote ou soin. <em>Durée par défaut : Tour (1).</em></p>"
+   },
+   "system": {},
+   "name": "Dégâts continus",
+   "type": "text"
+  }
+ ]
+}

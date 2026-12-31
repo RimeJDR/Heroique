@@ -1,0 +1,48 @@
+{
+ "_id": "WlBOfi3nw1IQoc2h",
+ "_key": "!items!WlBOfi3nw1IQoc2h",
+ "name": "Précognition",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous avez des visions de l'avenir. Parfois elles viennent seules ; parfois vous les cherchez, sans savoir à quel point elles seront claires : une image floue, un nom, un visage, une scène entière. Plus rare encore, vous pouvez déclarer qu'un désastre qui vient d'arriver n'était qu'une vision, et revenir juste avant, en dépensant un Point d'Audace.",
+  "niveaux": {
+   "n1": "Des rêves troubles, des pressentiments.",
+   "n2": "Des indices cryptiques sur demain.",
+   "n3": "Un nom, un visage, un lieu précis.",
+   "n4": "Des scènes claires des jours à venir.",
+   "n5": "Vous réécrivez l'instant qui vient de passer."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

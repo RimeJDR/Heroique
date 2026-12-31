@@ -1,0 +1,18 @@
+{
+ "_id": "Fb84OCNaW142UhqF",
+ "_key": "!items!Fb84OCNaW142UhqF",
+ "name": "Produit de la pègre",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Code des Voleurs",
+  "description": "Table 2D6 : 11. Enfants des syndicats du crime, bagnards, parias des réseaux mafieux. Vous repérez les planques, passages secrets, circuits de recel et embuscades criminelles de n'importe quelle ville. Vous négociez avec les mafias sans déclencher de vendetta et obtenez des informations de première main sur le marché noir."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 9000,
+ "folder": null
+}

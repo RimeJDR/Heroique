@@ -1,0 +1,18 @@
+{
+ "_id": "GWK0a0fjvZD6RQOb",
+ "_key": "!items!GWK0a0fjvZD6RQOb",
+ "name": "Générateur de Blindage Structurel",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Les installations du QG ne peuvent pas être détruites ni désactivées par un assaut, un sabotage ou une catastrophe, sauf si le MJ en fait l'enjeu d'un scénario.",
+  "description": "Table 2D6 : 12. Murs renforcés, portes blindées, champs de protection."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 10000,
+ "folder": null
+}

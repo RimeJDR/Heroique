@@ -1,0 +1,73 @@
+/* ===== Héroïque : Écran de connexion, début ===== */
+@font-face { font-family: "Bangers"; font-weight: 400; font-style: normal; src: url("../systems/heroique/fonts/bangers-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-style: normal; src: url("../systems/heroique/fonts/barlow-condensed-latin-700-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Barlow"; font-weight: 500; font-style: normal; src: url("../systems/heroique/fonts/barlow-latin-500-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Barlow"; font-weight: 700; font-style: normal; src: url("../systems/heroique/fonts/barlow-latin-700-normal.woff2") format("woff2"); font-display: swap; }
+body.join:is([style*="systems/heroique/"], html[style*="systems/heroique/"] *, :has(#main-background[style*="systems/heroique/"]), :has(#world-description [src*="systems/heroique/"])) {
+  #main-background { background-size: cover !important; background-position: center !important; opacity: 1 !important; }
+  #main-header { background-image: none !important; min-height: 0 !important; padding: 18px 0 6px !important; }
+  #main-header h1 { font: 400 76px/1 "Bangers", "Impact", sans-serif !important; letter-spacing: 3px !important; text-transform: uppercase !important; color: #E4202D !important; -webkit-text-stroke: 5px #111111 !important; paint-order: stroke fill !important; text-shadow: 6px 6px 0 #111111 !important; transform: rotate(-2deg) !important; border: 0 !important; margin: 0 !important; }
+  #join-game { gap: 22px 26px !important; }
+  #join-game .application.framed { --c: #E6007E !important; border: 4px solid #111111 !important; border-image: none !important; border-radius: 0 !important; padding: 0 0 16px !important; background: color-mix(in srgb, var(--c) 10%, #FFFDF6) !important; box-shadow: 8px 8px 0 #111111 !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; color: #111111 !important; overflow: visible !important; }
+  #join-game h2.divider { display: flex !important; justify-content: flex-start !important; align-items: center !important; margin: 0 0 16px !important; padding: 7px 16px 4px !important; border: 0 !important; border-bottom: 4px solid #111111 !important; background: radial-gradient(circle, rgba(17, 17, 17, .22) 1.5px, transparent 1.9px) 0 0 / 8px 8px, var(--c) !important; font-size: 0 !important; line-height: 0 !important; opacity: 1 !important; text-shadow: none !important; gap: 0 !important; }
+  #join-game h2.divider::before { flex: none !important; width: auto !important; height: auto !important; margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; font: 400 27px/1.1 "Bangers", "Impact", sans-serif !important; letter-spacing: 1px !important; text-transform: uppercase !important; color: #ffffff !important; -webkit-text-stroke: 3px #111111 !important; paint-order: stroke fill !important; opacity: 1 !important; -webkit-mask-image: none !important; mask-image: none !important; }
+  #join-game h2.divider::after { display: none !important; }
+  #join-game #join-game-form { --c: #E6007E !important; }
+  #join-game #join-game-form > h2.divider::before { content: "Rejoindre la partie" !important; }
+  #join-game #join-game-details { --c: #19B5E8 !important; }
+  #join-game #join-game-details > h2.divider::before { content: "La partie" !important; }
+  #join-game #join-game-setup { --c: #FF9F1C !important; }
+  #join-game #join-game-setup > h2.divider::before { content: "Retour à la configuration" !important; }
+  #join-game #join-game-world { --c: #3DB54A !important; }
+  #join-game #join-game-world > h2.divider::before { content: "Le monde" !important; }
+  #join-game .form-group { align-items: center !important; gap: 12px !important; margin: 0 18px 12px !important; }
+  #join-game .form-group label { color: #111111 !important; font: 700 15px/1.2 "Barlow Condensed", "Arial Narrow", sans-serif !important; letter-spacing: .08em !important; text-transform: uppercase !important; }
+  #join-game .form-group label.icon { flex: none !important; width: 34px !important; height: 34px !important; display: flex !important; align-items: center !important; justify-content: center !important; border-radius: 50% !important; background: #111111 !important; color: #FFD21F !important; font-size: 14px !important; }
+  #join-game .form-fields { position: relative !important; }
+  #join-game :is(select, input[type="password"]) { height: 40px !important; padding: 0 14px !important; border: 3px solid #111111 !important; border-radius: 0 !important; background: #ffffff !important; color: #111111 !important; font: 700 16px/1 "Barlow", "Signika", sans-serif !important; box-shadow: 3px 3px 0 #111111 !important; outline: none !important; }
+  #join-game :is(select, input[type="password"]):focus { box-shadow: 3px 3px 0 #111111, 0 0 0 3px #E6007E !important; }
+  #join-game input[type="password"]::placeholder { color: transparent !important; }
+  #join-game .form-fields:is(:has(> input:placeholder-shown), :has(> select option[value=""]:checked))::after { position: absolute !important; left: 16px !important; top: 50% !important; transform: translateY(-50%) !important; color: #6B6B6B !important; font: 500 15px/1 "Barlow", "Signika", sans-serif !important; pointer-events: none !important; }
+  #join-game .form-fields:has(> #join-password:placeholder-shown)::after { content: "Mot de passe" !important; }
+  #join-game .form-fields:has(> #auth-password:placeholder-shown)::after { content: "Mot de passe administrateur" !important; }
+  #join-game .form-fields:has(> select option[value=""]:checked)::after { content: "Choisir son compte" !important; }
+  #join-game select option[value=""] { display: none !important; }
+  #join-game select option { background-color: #ffffff !important; color: #111111 !important; font: 700 15px/1.3 "Barlow", "Signika", sans-serif !important; }
+  #join-game select option:disabled { color: #8A8A8A !important; }
+  @supports (appearance: base-select) {
+    #join-game select, #join-game select::picker(select) { appearance: base-select !important; }
+    #join-game select { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 8px !important; cursor: pointer !important; }
+    #join-game select::picker-icon { color: #111111 !important; font-size: 12px !important; }
+    #join-game select::picker(select) { margin: 6px 0 0 !important; padding: 4px !important; border: 3px solid #111111 !important; border-radius: 0 !important; background: #FFFDF6 !important; box-shadow: 5px 5px 0 #111111 !important; }
+    #join-game select option { display: flex !important; align-items: center !important; gap: 8px !important; min-height: 34px !important; margin: 0 !important; padding: 0 12px !important; border: 0 !important; border-radius: 0 !important; background: transparent !important; color: #111111 !important; font: 700 15px/1 "Barlow", "Signika", sans-serif !important; cursor: pointer !important; outline: none !important; }
+    #join-game select option + option { margin-top: 2px !important; }
+    #join-game select option[value=""] { display: none !important; }
+    #join-game select option::checkmark { display: none !important; }
+    #join-game select option:checked { background: #FFD21F !important; font-weight: 700 !important; }
+    #join-game select option:is(:hover, :focus-visible):not(:disabled) { background: #111111 !important; color: #FFD21F !important; }
+    #join-game select option:disabled { color: #8A8A8A !important; background: transparent !important; cursor: default !important; }
+    #join-game select option:disabled::after { content: "Déjà en jeu" !important; margin-left: auto !important; padding: 2px 8px 1px !important; border-radius: 0 !important; background: #111111 !important; color: #ffffff !important; font: 700 11px/1.2 "Barlow Condensed", "Arial Narrow", sans-serif !important; letter-spacing: .1em !important; text-transform: uppercase !important; }
+  }
+  #join-game .form-footer { margin: 6px 18px 0 !important; }
+  #join-game .form-footer button { display: flex !important; align-items: center !important; justify-content: center !important; gap: 10px !important; width: 100% !important; height: 48px !important; border: 3px solid #111111 !important; border-radius: 0 !important; background: #E4202D !important; color: #ffffff !important; font-size: 0 !important; box-shadow: 5px 5px 0 #111111 !important; cursor: pointer !important; filter: none !important; text-shadow: none !important; }
+  #join-game .form-footer button:hover { transform: translate(-1px, -1px) !important; box-shadow: 6px 6px 0 #111111 !important; filter: none !important; }
+  #join-game .form-footer button i { font-size: 16px !important; color: #ffffff !important; }
+  #join-game .form-footer button label { display: none !important; }
+  #join-game .form-footer button::after { font: 400 24px/1 "Bangers", "Impact", sans-serif !important; letter-spacing: 1.5px !important; text-transform: uppercase !important; color: #ffffff !important; -webkit-text-stroke: 2.5px #111111 !important; paint-order: stroke fill !important; padding-top: 3px !important; }
+  #join-game #join-game-form .form-footer button::after { content: "Rejoindre la partie" !important; }
+  #join-game #join-game-setup .form-footer button { background: #FFD21F !important; }
+  #join-game #join-game-setup .form-footer button i { color: #111111 !important; }
+  #join-game #join-game-setup .form-footer button::after { content: "Retour à la configuration" !important; color: #111111 !important; -webkit-text-stroke: 0 !important; font-size: 21px !important; }
+  #join-game #join-game-details .form-group label { display: flex !important; align-items: center !important; gap: 9px !important; font-size: 0 !important; }
+  #join-game #join-game-details .form-group label i { font-size: 15px !important; color: #111111 !important; }
+  #join-game #join-game-details .form-group label::after { order: 1 !important; font: 700 15px/1.2 "Barlow Condensed", "Arial Narrow", sans-serif !important; letter-spacing: .08em !important; text-transform: uppercase !important; }
+  #join-game #join-game-details .form-group label #next-tz { order: 2 !important; font: 500 12px/1.2 "Barlow", "Signika", sans-serif !important; text-transform: none !important; letter-spacing: 0 !important; }
+  #join-game #join-game-details .form-group:nth-of-type(1) label::after { content: "Prochaine séance" !important; }
+  #join-game #join-game-details .form-group:nth-of-type(2) label::after { content: "Joueurs connectés" !important; }
+  #join-game #join-game-details .form-fields { color: #111111 !important; font: 400 24px/1 "Bangers", "Impact", sans-serif !important; letter-spacing: 1px !important; }
+  #join-game #join-game-world { color: #111111 !important; font: 500 15px/1.5 "Barlow", "Signika", sans-serif !important; }
+  #join-game #world-description { padding: 0 18px !important; color: #111111 !important; }
+  #join-game #world-description img[src$="marque.png"] { display: none !important; }
+  #watermark p { font: 700 13px/1 "Barlow Condensed", "Arial Narrow", sans-serif !important; letter-spacing: .12em !important; text-transform: uppercase !important; color: #111111 !important; text-shadow: none !important; background: #FFD21F !important; border: 2px solid #111111 !important; padding: 3px 10px 1px !important; display: inline-block !important; }
+}
+/* ===== Héroïque : Écran de connexion, fin ===== */

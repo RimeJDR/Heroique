@@ -1,0 +1,17 @@
+<section class="tab hq-onglet {{tabs.modules.cssClass}}" data-group="fiche" data-tab="modules">
+  <div class="hq-panneau" style="--c:#3DB54A">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-building-shield"></i><h3>Modules</h3><span class="hq-note">10 XP chacun</span></div>
+    <div class="hq-panneau-corps sans-marge">
+      {{#each modules}}
+      <div class="hq-equipement" data-objet="{{id}}"><span class="hq-equipement-texte"><button type="button" class="hq-titre-objet petit" data-action="objetOuvrir">{{nom}}</button>{{#if effet}}<span class="hq-paragraphe">{{effet}}</span>{{/if}}</span><button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer {{nom}}">×</button></div>
+      {{else}}
+      <p class="hq-vide marge">Aucun Module. Glisser ici un Module du compendium.</p>
+      {{/each}}
+      <div class="hq-ligne-actions marge"><button type="button" class="hq-pointille" data-action="module">+ Acheter un Module (10 XP)</button><span class="hq-aide">Un Module glissé du compendium arrive sans rien retirer à la réserve.</span></div>
+    </div>
+  </div>
+  <div class="hq-panneau" style="--c:#19B5E8">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-map-location-dot"></i><h3>Le lieu</h3></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.description" rows="6" placeholder="À quoi ressemble le Quartier Général, qui le connaît, comment on y entre.">{{source.description}}</textarea></div>
+  </div>
+</section>

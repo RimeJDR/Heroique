@@ -1,0 +1,16 @@
+{
+ "_id": "jkIGqavPz5pMDaMT",
+ "_key": "!macros!jkIGqavPz5pMDaMT",
+ "name": "Parade",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/shield.svg",
+ "command": "game.heroique.macros.reaction(\"parade\");",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

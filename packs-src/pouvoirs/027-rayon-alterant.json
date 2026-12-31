@@ -1,0 +1,61 @@
+{
+ "_id": "tLGid20bStKr6bAU",
+ "_key": "!items!tLGid20bStKr6bAU",
+ "name": "Rayon altérant",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous projetez un rayon qui affaiblit une personne. En tirant, choisissez une de ses Caractéristiques : si le rayon la touche, elle baisse d'autant que le niveau de cette Carte, sans descendre sous 1. Une cible ne peut être affaiblie que dans une Caractéristique à la fois. Le niveau dit aussi combien de temps dure l'effet.",
+  "niveaux": {
+   "n1": "Un effet léger, le temps d'un tour.",
+   "n2": "Un effet net, le temps d'un combat.",
+   "n3": "Un effet marqué, toute une Scène.",
+   "n4": "Puissant, difficile à défaire : une journée.",
+   "n5": "Un effet total, toute la Séance."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Selon le niveau",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "caracteristiques.*",
+    "valeur": -1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "Tour (1) / Scène / Scène / Séance / Séance",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

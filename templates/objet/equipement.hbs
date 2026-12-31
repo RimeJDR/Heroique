@@ -1,0 +1,62 @@
+<div class="hq-page" style="--c:{{couleur}}">
+  <header class="hq-entete-objet">
+    <input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom de l'Équipement" aria-label="Nom de l'Équipement">
+    <div class="hq-types"><span class="hq-label clair">Catégorie</span>
+      {{#each categories}}<button type="button" class="hq-type {{#if choisi}}choisi{{/if}}" data-action="type" data-champ="system.categorie" data-valeur="{{cle}}">{{nom}}</button>{{/each}}
+    </div>
+  {{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>
+  <div class="hq-panneau-corps plein">
+    <div class="hq-niveau" data-champ="system.niveau" data-min="1"><span class="hq-label">Niveau</span>
+      <span class="hq-pastilles grandes">{{#each pastilles}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="Niveau {{n}}"></button>{{/each}}</span></div>
+    {{#if s.consommable}}
+    <div class="hq-niveau" data-champ="system.usages"><span class="hq-label">Usages restants</span>
+      <span class="hq-pastilles grandes">{{#each usages}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="Usage {{n}}"></button>{{/each}}</span>
+      <span class="hq-aide">Autant d'usages que de niveaux.</span></div>
+    {{/if}}
+    <label class="hq-champ"><span class="hq-label">Description</span><textarea class="hq-texte" name="system.description" rows="2" placeholder="À quoi ressemble l'objet.">{{source.description}}</textarea></label>
+    <label class="hq-champ"><span class="hq-label">Passif</span><textarea class="hq-texte" name="system.passif" rows="2" placeholder="Ce qui agit dès que l'objet est porté, sans action ni Énergie.">{{source.passif}}</textarea></label>
+    <span class="hq-label">Une action par niveau</span>
+    {{#each niveaux}}
+    <label class="hq-ligne-niveau"><span class="hq-rond petit {{#if atteint}}jaune{{/if}}">{{n}}</span><input type="text" name="{{champ}}" value="{{texte}}" placeholder="Nom. Action Physique, Tierce, de Pouvoir ou Réaction : effet." aria-label="Niveau {{n}}"></label>
+    {{/each}}
+    <label class="hq-champ"><span class="hq-label">Base</span><input type="text" name="system.base" value="{{source.base}}" placeholder="Portée · Compétence + Caractéristique · utilisations"></label>
+    <div class="hq-effets">
+      <span class="hq-label">Les effets que l'objet pose sur une fiche</span>
+      <p class="hq-aide">Un État, l'altération d'une capacité, ou un soin. Coché « Passif », l'effet agit seul sur son porteur ; sinon il se pose d'un clic, sur soi ou sur une cible, pour la durée choisie.</p>
+      {{#each effets}}
+      <div class="hq-effet" data-effet="{{i}}">
+        <div class="hq-effet-ligne">
+          <input type="text" data-champ="nom" value="{{nom}}" placeholder="Nom de l'effet (facultatif)" aria-label="Nom de l'effet">
+          <select data-champ="sorte" aria-label="Sorte d'effet"><option value="etat" {{#if estEtat}}selected{{/if}}>Pose un État</option><option value="alteration" {{#if estAlteration}}selected{{/if}}>Altère une capacité</option><option value="soin" {{#if estSoin}}selected{{/if}}>Soigne des Blessures</option></select>
+          <button type="button" class="hq-croix" data-action="effetRetirer" data-i="{{i}}" aria-label="Retirer cet effet">×</button>
+        </div>
+        <div class="hq-effet-ligne">
+          {{#if estEtat}}
+          <select data-champ="etat" aria-label="État posé">{{#each etats}}<option value="{{nom}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select>
+          {{/if}}
+          {{#if estAlteration}}
+          <select data-champ="cible" aria-label="Capacité altérée">{{#each cibles}}<optgroup label="{{groupe}}">{{#each choix}}<option value="{{cle}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</optgroup>{{/each}}</select>
+          <input type="number" data-champ="valeur" value="{{valeur}}" min="-9" max="9" aria-label="Valeur de l'altération">
+          <label class="hq-case"><input type="checkbox" data-champ="parNiveau" {{#if parNiveau}}checked{{/if}}> × niveau</label>
+          {{/if}}
+          {{#if estSoin}}
+          <label class="hq-case">Blessures soignées <input type="number" data-champ="valeur" value="{{valeur}}" min="1" max="99" aria-label="Blessures soignées"></label>
+          <label class="hq-case"><input type="checkbox" data-champ="parNiveau" {{#if parNiveau}}checked{{/if}}> × niveau</label>
+          <span class="hq-aide en-ligne">99 : toutes les Blessures.</span>
+          {{else}}
+          <select data-champ="duree" aria-label="Durée">{{#each durees}}<option value="{{nom}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select>
+          {{/if}}
+        </div>
+        <div class="hq-effet-ligne">
+          {{#if estAlteration}}<input type="text" data-champ="quand" value="{{quand}}" placeholder="Dans quelle situation ? Vide : toujours." aria-label="Situation où l'altération joue">
+          <label class="hq-case"><input type="checkbox" data-champ="passif" {{#if passif}}checked{{/if}}> Passif</label>{{/if}}
+          <label class="hq-case">Dès le niveau <select data-champ="niveau" aria-label="Niveau minimal">{{#each niveaux}}<option value="{{n}}" {{#if choisi}}selected{{/if}}>{{n}}</option>{{/each}}</select></label>
+        </div>
+      </div>
+      {{/each}}
+      <button type="button" class="hq-pointille" data-action="effetAjouter">+ Ajouter un effet</button>
+    </div>
+    <label class="hq-champ"><span class="hq-label">Notes</span><textarea class="hq-texte" name="system.effet" rows="2" placeholder="Ce que le MJ a précisé pour cet objet.">{{source.effet}}</textarea></label>
+    <div class="hq-cases"><label class="hq-case"><input type="checkbox" name="system.porte" {{#if source.porte}}checked{{/if}}> Porté : deux Équipements portés au plus</label></div>
+  </div>
+</div>

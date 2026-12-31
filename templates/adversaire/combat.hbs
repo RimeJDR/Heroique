@@ -1,0 +1,66 @@
+<section class="tab hq-onglet {{tabs.combat.cssClass}}" data-group="fiche" data-tab="combat">
+  <div class="hq-colonnes large-gauche">
+    <div class="hq-colonne">
+      <div class="hq-panneau" style="--c:#3DB54A">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-bolt"></i><h3>Énergie</h3>{{#if energie.hors}}<span class="hq-note rouge">Hors de combat</span>{{/if}}</div>
+        <div class="hq-panneau-corps">
+          <div class="hq-zones" data-tooltip="Clic : dépenser ou récupérer. Clic droit : Blessure. Clic droit sur une Blessure : soignée, elle redevient de l'Énergie Utilisée.">
+            <div class="hq-zone" style="--z:#3DB54A;--ze:#111111"><span class="hq-zone-tete">Disponible</span><div class="hq-zone-jetons">{{#each energie.disponibles}}<button type="button" class="hq-jeton" data-action="jeton" data-etat="disponible" aria-label="Énergie Disponible"><img src="{{../images.energie}}" alt=""></button>{{/each}}</div></div>
+            <div class="hq-zone" style="--z:#FF9F1C;--ze:#111111"><span class="hq-zone-tete">Utilisée</span><div class="hq-zone-jetons">{{#each energie.utilisees}}<button type="button" class="hq-jeton utilisee" data-action="jeton" data-etat="utilisee" aria-label="Énergie Utilisée"><img src="{{../images.energie}}" alt=""></button>{{/each}}</div></div>
+            <div class="hq-zone" style="--z:#E4202D;--ze:#ffffff"><span class="hq-zone-tete">Blessures</span><div class="hq-zone-jetons">{{#each energie.blessures}}<button type="button" class="hq-jeton blessure" data-action="jeton" data-etat="blessure" aria-label="Blessure"><img src="{{../images.energie}}" alt=""></button>{{/each}}</div></div>
+          </div>
+          <div class="hq-ligne-actions">
+            {{#unless sceneAction}}<button type="button" class="hq-bouton jaune" data-action="debutDeTour" data-tooltip="L'Énergie Utilisée revient">Début de tour</button>{{/unless}}
+            <button type="button" class="hq-bouton" data-action="blessure" data-delta="1">+ Blessure</button>
+            <button type="button" class="hq-bouton" data-action="blessure" data-delta="-1">− Blessure</button>
+            <button type="button" class="hq-bouton" data-action="finDeScene">Fin de Scène</button>
+          </div>
+        </div>
+      </div>
+      <div class="hq-panneau" style="--c:#E4202D">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-dice-d6"></i><h3>Fiche type : {{rang.nom}}</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          <label class="hq-resistance"><span><b>{{#if sbire}}Sbires dans la bande{{else}}Énergie{{/if}}</b>{{#if sbire}}<span class="hq-aide">Chacun vaut 1 Énergie. +1D6 par Sbire en plus, +3D6 au plus.</span>{{/if}}</span><input type="number" name="system.energie.max" value="{{source.energie.max}}" min="1" max="12"></label>
+          <label class="hq-resistance"><span><b>Réserve moyenne</b><span class="hq-aide">Pouvoirs compris</span></span><input type="number" name="system.reserve" value="{{source.reserve}}" min="1" max="20"></label>
+          <label class="hq-resistance"><span><b>Dépense maximale</b><span class="hq-aide">Par tour, point obligatoire compris</span></span><input type="number" name="system.depenseMax" value="{{source.depenseMax}}" min="1" max="9"></label>
+          <label class="hq-resistance"><span><b>Points de pouvoir</b><span class="hq-aide">1 point = 1 niveau de Carte, 2 si double</span></span><input type="number" name="system.pointsPouvoir" value="{{source.pointsPouvoir}}" min="0" max="20"></label>
+          <label class="hq-resistance"><span><b>Actions spéciales par Scène</b></span><input type="number" name="system.actions.max" value="{{source.actions.max}}" min="0" max="5"></label>
+        </div>
+      </div>
+    </div>
+    <div class="hq-colonne">
+      {{#if actions.length}}
+      <div class="hq-panneau" style="--c:#8E44AD">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-crown"></i><h3>Actions spéciales</h3></div>
+        <div class="hq-panneau-corps"><div class="hq-audace" data-tooltip="Clic : utiliser ou rendre une Action spéciale">{{#each actions}}<button type="button" class="hq-point-action {{etat}}" data-action="action" data-etat="{{etat}}" aria-label="Action spéciale"></button>{{/each}}</div>
+          <p class="hq-aide">Au plus une par tour actif d'un héros. Ni Action, ni Énergie.</p></div>
+      </div>
+      {{/if}}
+      <div class="hq-panneau" style="--c:#E4202D">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-shield"></i><h3>Résistances</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          {{#each resistances}}
+          <label class="hq-resistance"><span><b>{{nom}}</b><span class="hq-aide">contre les dégâts {{contre}}</span></span>{{#if enJeu}}<span class="hq-etiquette jaune" data-tooltip="Valeur en jeu, passifs et altérations compris">en jeu : {{enJeu}}</span>{{/if}}<input type="number" name="system.resistances.{{cle}}" value="{{valeur}}" min="0" max="9"></label>
+          {{/each}}
+        </div>
+      </div>
+      <div class="hq-panneau" style="--c:#19B5E8">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Altérations</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          {{#each alterations}}
+          <div class="hq-alteration {{#if propose}}propose{{/if}}"><span><b>{{libelle}}</b>{{#if quand}} <span class="hq-aide en-ligne">{{quand}}</span>{{/if}}<span class="hq-aide">{{source}} · {{duree}}{{#if propose}} · proposé au moment du jet{{/if}}</span></span>
+            {{#if retirable}}<button type="button" class="hq-croix" data-action="alterationRetirer" data-i="{{i}}" data-tooltip="Révoquer" aria-label="Révoquer {{libelle}}">×</button>{{/if}}</div>
+          {{else}}
+          <p class="hq-vide marge">Rien ne modifie cette fiche pour l'instant.</p>
+          {{/each}}
+        </div>
+      </div>
+      <div class="hq-panneau" style="--c:#FF9F1C">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-droplet"></i><h3>États</h3></div>
+        <div class="hq-panneau-corps"><div class="hq-etats">
+          {{#each etats}}<span class="hq-etat" data-tooltip="{{effet}}">{{nom}} · {{duree}}{{#if retirable}}<button type="button" data-action="etatRetirer" data-i="{{i}}" aria-label="Retirer l'État {{nom}}">×</button>{{/if}}</span>{{/each}}
+          <button type="button" class="hq-pointille" data-action="etatAjouter">+ Poser un État</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>

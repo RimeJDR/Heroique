@@ -1,0 +1,145 @@
+{
+ "_id": "F1F1UksQnyog2bFs",
+ "_key": "!journal!F1F1UksQnyog2bFs",
+ "name": "Jouer avec le système",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "jQfe1RSqtOwewNrO",
+   "_key": "!journal.pages!F1F1UksQnyog2bFs.jQfe1RSqtOwewNrO",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Ouvrir.</strong> Le MJ ouvre la scène d'action au plateau, puis désigne celui qui agit en premier parmi les héros et les adversaires présents.</p><p><strong>Passer.</strong> Son tour fini, chacun passe le relais à quelqu'un qui n'a pas encore agi dans ce Tour de Groupe : un allié ou un adversaire, au choix.</p><p><strong>Le dernier.</strong> Celui qui reçoit le relais en dernier agit, puis ouvre le Tour de Groupe suivant : il en devient le premier.</p><p><strong>Désorienté.</strong> Un personnage Désorienté ne peut recevoir le relais qu'en dernier dans son camp.</p><p><strong>Le tour.</strong> Recevoir le relais ouvre le tour : la Dépense repart de zéro et les durées comptées en tours avancent d'elles-mêmes.</p><p><strong>Fin de Scène.</strong> Le MJ ferme la scène d'action : l'Énergie Utilisée et les Blessures reviennent, les États de la Scène s'effacent, et les Balafres dues sont proposées.</p>"
+   },
+   "system": {},
+   "name": "Le relais",
+   "type": "text"
+  },
+  {
+   "_id": "XF9DCoKJk6uSD12F",
+   "_key": "!journal.pages!F1F1UksQnyog2bFs.XF9DCoKJk6uSD12F",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Point d'Audace.</strong> Une réussite de plus, après le jet. En scène d'action : un seul par Tour de Groupe.</p><p><strong>Réussite Exceptionnelle.</strong> Sur un test réussi, 1 Point d'Audace en fait un coup d'éclat. Sur une attaque qui blesse : les réussites nettes plus leur moitié, arrondie au supérieur, avant la Résistance.</p><p><strong>Viser.</strong> L'attaquant choisit sa cible. La fenêtre rappelle la portée de la Carte et celle de chaque jeton : Contact, Proche, Moyenne ou Lointaine. C'est une indication, le MJ tranche.</p><p><strong>Réagir.</strong> La cible choisit sa Réaction sur la carte qui la nomme : Esquive, Parade, Encaisser, ou rien.</p><p><strong>S'opposer.</strong> Sur un test en opposition, l'adversaire lance le sien depuis la carte : les deux totaux se comparent.</p><p><strong>En soutien.</strong> Un jet donné en soutien attend le meneur : ses réussites s'ajoutent comme dés au jet de celui-ci.</p><p><strong>Action Combinée.</strong> Un héros l'annonce depuis son jet, ses alliés s'y joignent depuis le leur. Une seule cible, un seul total ; un Coup spécial double d'abord les réussites de son auteur, puis celles de ses alliés jusqu'à son niveau.</p><p><strong>Le texte au tchat.</strong> Chaque Carte et chaque Équipement a son bouton « Au tchat » : tout son texte, et le bouton pour s'en servir. Les dés d'une Carte s'ajoutent à n'importe quel test, Réaction comprise, par la ligne « Carte de Pouvoir » de la fenêtre de jet.</p><p><strong>Mettre fin à un effet.</strong> La carte « Posé sur… » garde un bouton pour retirer l'effet ; le plateau porte une croix sur chaque État.</p>"
+   },
+   "system": {},
+   "name": "Les suites d'un jet",
+   "type": "text"
+  },
+  {
+   "_id": "mB6ogH6mFV5alp4N",
+   "_key": "!journal.pages!F1F1UksQnyog2bFs.mB6ogH6mFV5alp4N",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Blessures.</strong> Réussites de l'attaque, moins celles de la défense, moins la Résistance. Elles bloquent d'abord l'Énergie Utilisée.</p><p><strong>Soin.</strong> Une Blessure soignée redevient de l'Énergie Utilisée, jamais Disponible : elle revient au début du tour suivant.</p><p><strong>Champ de force.</strong> Chaque Énergie dépensée devient un point de bouclier : la bulle arrête les dégâts point pour point, avant la Résistance.</p><p><strong>Hors de combat.</strong> Plus d'Énergie exploitable : les effets que le personnage maintenait cessent, et son jeton porte l'icône.</p><p><strong>Immortalité.</strong> La carte du résultat propose de se relever, autant de fois par Scène que le niveau de la Carte.</p><p><strong>Balafre.</strong> Un héros encore hors de combat à la fin de la Scène, après un surplus de Blessures, en reçoit une : le MJ choisit la Caractéristique et la nature. Une Caractéristique à 0 écarte le héros du scénario.</p><p><strong>Adversaires.</strong> Pas de Balafre. Un Lieutenant ou un Super-vilain peut dépenser une Action spéciale : Dernier rempart, Second souffle, Réaction de légende.</p>"
+   },
+   "system": {},
+   "name": "Blessures et Balafres",
+   "type": "text"
+  },
+  {
+   "_id": "kNwLdY4Fb6rTAEkB",
+   "_key": "!journal.pages!F1F1UksQnyog2bFs.kNwLdY4Fb6rTAEkB",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Aura.</strong> Qui touche son porteur subit autant de D6 de dégâts que le niveau : la carte du résultat le propose après une attaque au Contact, la fiche aussi.</p><p><strong>Miroir.</strong> Un bouton de plus sur la carte « doit réagir », une fois par Tour de Groupe. Le test réussi (au moins une réussite), l'attaquant reçoit jusqu'à autant de dégâts que le niveau, et la cible n'en garde que le reste ; manqué, tout passe.</p><p><strong>Némésis.</strong> L'effet « Pouvoirs éteints » retire autant de niveaux aux Cartes de la cible, un tour : une Carte tombée à 0 ne peut plus servir.</p><p><strong>Immunité.</strong> Autant d'activations par Scène que le niveau ; un Point d'Audace ou une Blessure la recharge.</p><p><strong>Attaque rapide.</strong> Après chaque coup, le bouton « Coup suivant » : un coup de plus par niveau, chacun à son coût.</p><p><strong>Contrôle des probabilités.</strong> « Tordre la chance » ajoute ou retire des réussites à un jet du tchat, palier par palier ; tout revient à chaque Scène.</p><p><strong>Sorcellerie, Duplication, Vol de pouvoir.</strong> La Carte d'un autre vient sur la fiche, au niveau permis, avec son propre bouton ; « Rendre » la retire. Pour copier ou voler, ciblez ou sélectionnez d'abord le jeton du personnage touché. La Carte volée perd ses niveaux chez sa victime tant que dure le vol.</p><p><strong>Les autres Cartes.</strong> Elles se jouent par leur test, avec leurs dés, et leur texte au tchat : le MJ tranche ce que le texte laisse ouvert.</p>"
+   },
+   "system": {},
+   "name": "Pouvoirs à règle propre",
+   "type": "text"
+  },
+  {
+   "_id": "QGAVYrLr2goR3iRb",
+   "_key": "!journal.pages!F1F1UksQnyog2bFs.QGAVYrLr2goR3iRb",
+   "sort": 5000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Création guidée.</strong> Sur une fiche non validée, le bouton « Création » suit les dix étapes du livre et dit ce qui reste à faire.</p><p><strong>Les budgets.</strong> 5 points de Caractéristiques (3 au plus) ; par branche, autant de points que la somme de ses deux Caractéristiques (3 au plus par Compétence) ; Énergie 5 et Audace 2, plus 2 points ; trois choix de pouvoir.</p><p><strong>Les Cartes.</strong> Trois au plus, jamais deux du même Type. Un Équipement de niveau 1 peut remplacer un choix. Une Carte de niveau 3 reçoit son Coup spécial.</p><p><strong>Au hasard.</strong> L'Origine et le Trouble peuvent se tirer à 2D6 depuis la fenêtre.</p>"
+   },
+   "system": {},
+   "name": "Créer son héros",
+   "type": "text"
+  },
+  {
+   "_id": "DPjw5Ppt0Ui5Ksvs",
+   "_key": "!journal.pages!F1F1UksQnyog2bFs.DPjw5Ppt0Ui5Ksvs",
+   "sort": 6000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Macros du jeu.</strong> Le compendium du même nom se glisse sur la barre du bas : jet de Compétence, Réactions, passer le relais, création guidée, image et jeton ; pour le MJ, ouvrir ou fermer la scène d'action et finir la Scène.</p><p><strong>Une Carte sur la barre.</strong> Une Carte de Pouvoir ou un Équipement glissé depuis la fiche devient un raccourci qui ouvre son jet.</p><p><strong>Qui agit ?</strong> Le jeton sélectionné, sinon le personnage du joueur.</p>"
+   },
+   "system": {},
+   "name": "Macros et raccourcis",
+   "type": "text"
+  }
+ ]
+}

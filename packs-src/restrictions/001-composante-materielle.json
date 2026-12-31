@@ -1,0 +1,17 @@
+{
+ "_id": "P1P0gK7h02q0Odzn",
+ "_key": "!items!P1P0gK7h02q0Odzn",
+ "name": "Composante matérielle",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 3. Il faut un objet précis pour canaliser le pouvoir. Il ne compte pas dans la limite de 2 Équipements, mais peut être arraché (test en opposition). Sans lui, la Carte est inutilisable."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

@@ -1,0 +1,17 @@
+{
+ "_id": "kB8tPhWxwK4H1FRc",
+ "_key": "!items!kB8tPhWxwK4H1FRc",
+ "name": "Polyvalence secondaire",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 10. Quand une attaque de la Carte réussit, la cible recule d'un cran ou ne peut pas faire de Sprint à son prochain tour, au choix, sans Énergie supplémentaire."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

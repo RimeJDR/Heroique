@@ -1,0 +1,70 @@
+<section class="tab hq-onglet {{tabs.heros.cssClass}}" data-group="fiche" data-tab="heros">
+  <div class="hq-colonnes {{#if apercu}}une{{/if}}">
+    <div class="hq-colonne">
+      <div class="hq-panneau" style="--c:#19B5E8">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-user"></i><h3>Concept</h3></div>
+        <div class="hq-panneau-corps">
+          {{#if apercu}}
+          <p class="hq-paragraphe">{{#if source.concept}}{{source.concept}}{{else}}Rien de noté.{{/if}}</p>
+          {{#if source.regard}}<span class="hq-label">Regard du monde</span><p class="hq-paragraphe">{{source.regard}}</p>{{/if}}
+          {{else}}
+          <textarea class="hq-texte grand" name="system.concept" rows="3" placeholder="Qui est ce héros, en une ou deux phrases ?" aria-label="Concept">{{source.concept}}</textarea>
+          <span class="hq-label">Regard du monde</span>
+          <textarea class="hq-texte" name="system.regard" rows="2" placeholder="Ce que le public, la presse et les autorités pensent de lui." aria-label="Regard du monde">{{source.regard}}</textarea>
+          {{/if}}
+        </div>
+      </div>
+      {{#if apercu}}
+      <div class="hq-panneau" style="--c:#E6007E">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-masks-theater"></i><h3>Apparence</h3></div>
+        <div class="hq-panneau-corps"><p class="hq-paragraphe">{{#if source.apparence}}{{source.apparence}}{{else}}Rien de noté.{{/if}}</p></div>
+      </div>
+      {{else}}
+      <div class="hq-panneau" style="--c:#E6007E">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-bullseye"></i><h3>Motivations</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          <p class="hq-aide">Une fois par Scène chacune, une seule par test.</p>
+          {{#each motivations}}
+          <div class="hq-motivation {{#if invoquee}}invoquee{{/if}}">
+            <span class="hq-rond">{{score}}</span>
+            <label class="hq-motivation-texte"><span class="hq-label rose">{{nom}}</span>
+              <textarea class="hq-texte" name="system.motivations.{{cle}}.texte" rows="2" placeholder="Ce qui pousse le héros à agir.">{{texte}}</textarea></label>
+            <button type="button" class="hq-de-bonus" data-action="bascule" data-champ="system.motivations.{{cle}}.invoquee" data-tooltip="{{#if invoquee}}Déjà invoquée dans cette Scène : un clic la rend{{else}}Un clic la marque comme invoquée{{/if}}">{{#if invoquee}}Invoquée{{else}}+{{score}}D6{{/if}}</button>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+      {{/if}}
+    </div>
+    {{#unless apercu}}
+    <div class="hq-colonne">
+      <div class="hq-panneau" style="--c:#3DB54A">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-star"></i><h3>Origine</h3></div>
+        <div class="hq-panneau-corps" {{#if origine}}data-objet="{{origine.id}}"{{/if}}>
+          {{#if origine}}
+          <div class="hq-ligne-titre"><button type="button" class="hq-titre-objet" data-action="objetOuvrir" data-tooltip="Ouvrir la fiche de l'Origine">{{origine.nom}}</button><button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer l'Origine">×</button></div>
+          {{#if origine.avantage}}<span class="hq-etiquette jaune">{{origine.avantage}}</span>{{/if}}
+          <p class="hq-paragraphe">{{origine.description}}</p>
+          {{else}}
+          <p class="hq-vide">Glisser ici une Origine du compendium.</p>
+          <button type="button" class="hq-pointille" data-action="objetCreer" data-type="origine">+ Créer une Origine</button>
+          {{/if}}
+        </div>
+      </div>
+      <div class="hq-panneau" style="--c:#FF9F1C">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-triangle-exclamation"></i><h3>Trouble</h3></div>
+        <div class="hq-panneau-corps" {{#if trouble}}data-objet="{{trouble.id}}"{{/if}}>
+          {{#if trouble}}
+          <div class="hq-ligne-titre"><span class="hq-malus">−{{trouble.malus}}D6</span><button type="button" class="hq-titre-objet" data-action="objetOuvrir" data-tooltip="Ouvrir la fiche du Trouble">{{trouble.nom}}</button><button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer le Trouble">×</button></div>
+          <span class="hq-label">Déclencheur</span><p class="hq-paragraphe">{{trouble.declencheur}}</p>
+          <span class="hq-label">Domaine</span><p class="hq-paragraphe">{{trouble.domaine}}</p>
+          {{else}}
+          <p class="hq-vide">Glisser ici un Trouble du compendium.</p>
+          <button type="button" class="hq-pointille" data-action="objetCreer" data-type="trouble">+ Créer un Trouble</button>
+          {{/if}}
+        </div>
+      </div>
+    </div>
+    {{/unless}}
+  </div>
+</section>

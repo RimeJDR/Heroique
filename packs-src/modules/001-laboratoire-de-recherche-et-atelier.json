@@ -1,0 +1,18 @@
+{
+ "_id": "S8K7oLNyl3tH9ZkP",
+ "_key": "!items!S8K7oLNyl3tH9ZkP",
+ "name": "Laboratoire de Recherche et Atelier",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "+1D6 aux tests d'Investigation, de Technologie ou d'Érudition réalisés depuis la base pour étudier des preuves, rétro- concevoir une technologie ou élaborer des contre-mesures.",
+  "description": "Table 2D6 : 3. "
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

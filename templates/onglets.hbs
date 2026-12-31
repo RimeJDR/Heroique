@@ -1,0 +1,5 @@
+<div class="hq-barre-onglets">
+  <nav class="hq-onglets tabs" data-group="fiche" aria-label="Onglets de la fiche">
+    {{#each tabs as |tab|}}<a class="{{tab.cssClass}}" data-action="tab" data-group="{{tab.group}}" data-tab="{{tab.id}}">{{tab.label}}</a>{{/each}}
+  </nav>
+</div>

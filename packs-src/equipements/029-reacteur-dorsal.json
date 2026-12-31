@@ -1,0 +1,81 @@
+{
+ "_id": "yEqCcHVDRm1JceCr",
+ "_key": "!items!yEqCcHVDRm1JceCr",
+ "name": "Réacteur dorsal",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "propulseur",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vos tuyères amortissent vos chutes. +1D6 pour atterrir à un endroit précis.",
+  "niveaux": {
+   "n1": "Poussée. Action Physique : Vous volez en ligne droite jusqu'à portée Lointaine.",
+   "n2": "Flamme arrière. Réaction : Ceux qui sont derrière vous au Contact sont Enflammés.",
+   "n3": "Vol stationnaire. Tuyères orientables. Action Tierce : Vous restez en l'air, mains libres.",
+   "n4": "Enlèvement. Harnais. Action Physique : Vous Agrippez une cible pendant votre Poussée.",
+   "n5": "Percée. Postcombustion. Action Physique : Votre Poussée met À terre ceux qui sont sur sa ligne."
+  },
+  "base": "Lointaine · Athlétisme + Constitution · illimité",
+  "effet": "",
+  "description": "Deux tuyères sanglées dans le dos, et une poignée de gaz dans chaque main.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour atterrir à un endroit précis",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Flamme arrière",
+    "sorte": "etat",
+    "etat": "Enflammé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 2
+   },
+   {
+    "nom": "Enlèvement",
+    "sorte": "etat",
+    "etat": "Agrippé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 4
+   },
+   {
+    "nom": "Percée",
+    "sorte": "etat",
+    "etat": "À terre",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "63fh1pU1ANxqgnhB"
+}

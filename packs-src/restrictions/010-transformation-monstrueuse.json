@@ -1,0 +1,17 @@
+{
+ "_id": "EGHdkmUwO0MKYR4I",
+ "_key": "!items!EGHdkmUwO0MKYR4I",
+ "name": "Transformation monstrueuse",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 12. L'usage de la Carte déforme le corps. Tout déguisement est annulé et vous subissez − 2D6 aux interactions sociales avec les civils tant que la transformation dure."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 10000,
+ "folder": null
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "5IUeVP9iKyIAHTSd",
+ "_key": "!items!5IUeVP9iKyIAHTSd",
+ "name": "Super-vitesse",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous vous déplacez à une vitesse surhumaine. Le monde ralentit autour de vous : vous traversez la rue avant que la voiture ne passe, esquivez les coups qu'on vous porte et faites en un instant ce qui prend des minutes aux autres. Avec l'expérience, vous courez sur les murs et sur l'eau, et le souffle de votre course balaie ce qui vous entoure.",
+  "niveaux": {
+   "n1": "L'allure d'un sprinteur olympique.",
+   "n2": "L'allure d'une voiture en ville.",
+   "n3": "Plus vite qu'une voiture sur l'autoroute.",
+   "n4": "La vitesse de l'éclair.",
+   "n5": "Le mur du son."
+  },
+  "portee": "Moyenne, Lointaine au niveau 3",
+  "cibles": "Soi-même",
+  "duree": "",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "R8xfAePMz7dqW2wH",
+ "_key": "!items!R8xfAePMz7dqW2wH",
+ "name": "Animation d'objet",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "D'un geste, vous éveillez les objets qui vous entourent. Chaises, portes, voitures ou statues se lèvent, se déplacent et agissent sous vos ordres : elles frappent, saisissent, barrent un passage. Ce sont des serviteurs sans esprit ni volonté, qui ne comprennent que des ordres simples et redeviennent inertes au premier coup sérieux. Plus votre pouvoir grandit, plus ils sont lourds et nombreux.",
+  "niveaux": {
+   "n1": "Une chaise, un balai, des livres.",
+   "n2": "Une table, une porte, une moto.",
+   "n3": "Une voiture, un lampadaire, une statue.",
+   "n4": "Un bus, une grue, une rame de métro.",
+   "n5": "Un pont, une façade, un navire à quai."
+  },
+  "portee": "Proche",
+  "cibles": "Un objet",
+  "duree": "Scène",
+  "degats": "Physiques",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

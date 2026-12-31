@@ -1,0 +1,48 @@
+{
+ "_id": "qInHegFzxDWkjmbM",
+ "_key": "!items!qInHegFzxDWkjmbM",
+ "name": "Décharge",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous projetez une décharge à distance : onde de force, élément, énergie pure ou autre, choisie quand vous acquérez ce pouvoir, comme sa façon de frapper : un impact qui assomme ou un tir qui perce. C'est l'arme de base de bien des héros. Avec l'expérience, votre décharge peut exploser et toucher tous ceux qui entourent votre cible.",
+  "niveaux": {
+   "n1": "De quoi renverser un homme.",
+   "n2": "La force d'une arme de poing.",
+   "n3": "De quoi perforer une portière.",
+   "n4": "De quoi soulever une voiture.",
+   "n5": "De quoi éventrer un mur de béton."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Au choix",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

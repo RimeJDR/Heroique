@@ -1,0 +1,20 @@
+{
+ "_id": "E439JqQiYDcS1Yzk",
+ "_key": "!items!E439JqQiYDcS1Yzk",
+ "name": "Santé défaillante",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 2,
+  "declencheur": "Hors scène d'action.",
+  "domaine": "Résistance physique (environnement extrême, fatigue, insomnie, charges lourdes). Malus de − 3D6",
+  "description": "Table 2D6 : 9. Corps fragile : maladie chronique, blessure ancienne, fragilité persistante."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

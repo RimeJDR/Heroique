@@ -1,0 +1,48 @@
+{
+ "_id": "XUGzvOUMs5bikDIq",
+ "_key": "!items!XUGzvOUMs5bikDIq",
+ "name": "Membres additionnels",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre corps possède des parties en plus, choisies ou tirées au hasard quand vous acquérez ce pouvoir : carapace, griffes, bras ou jambes en plus, queue, tentacules, ailes, ou tout autre membre de votre invention. Chacune a son atout : la carapace protège, les griffes déchirent, les bras frappent plus souvent, les jambes courent plus vite, la queue fauche, les tentacules saisissent, les ailes vous portent dans les airs.",
+  "niveaux": {
+   "n1": "Des membres frêles, encore maladroits.",
+   "n2": "Des membres solides, bien maîtrisés.",
+   "n3": "Aussi forts et vifs que vos membres naturels.",
+   "n4": "Plus forts que tout ce qu'un humain possède.",
+   "n5": "Des membres monstrueux, d'une force folle."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "vOJ5a549vSsIErnE",
+ "_key": "!items!vOJ5a549vSsIErnE",
+ "name": "Patron · Module de QG",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 8000,
+ "folder": null
+}

@@ -1,0 +1,18 @@
+{
+ "_id": "02CPrTVTFZR4oKml",
+ "_key": "!items!02CPrTVTFZR4oKml",
+ "name": "Dernier rempart",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "Quand il serait mis hors de combat",
+  "description": "Il reste debout avec 1 Énergie Disponible."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

@@ -1,0 +1,61 @@
+{
+ "_id": "hRjVy9Sz9r5RmFs7",
+ "_key": "!items!hRjVy9Sz9r5RmFs7",
+ "name": "Forme alternative",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous changez votre corps en une matière non vivante, choisie quand vous acquérez ce pouvoir : énergie, gaz, liquide ou solide. Vous en prenez les propriétés : le feu enflamme ce qu'il touche, l'électricité file dans les câbles, le gaz se faufile par les interstices, l'eau s'écoule par les fissures, le métal frappe comme un marteau. Vos coups prennent la nature de votre forme.",
+  "niveaux": {
+   "n1": "Une transformation partielle : mains, bras.",
+   "n2": "Tout le corps, pour quelques instants.",
+   "n3": "Une forme stable, que vous gardez longtemps.",
+   "n4": "Votre forme s'étend : vague, nuée, brasier.",
+   "n5": "Vous devenez l'élément lui-même."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Forme de feu",
+    "sorte": "etat",
+    "etat": "Enflammé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

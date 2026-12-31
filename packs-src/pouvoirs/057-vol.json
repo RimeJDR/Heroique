@@ -1,0 +1,48 @@
+{
+ "_id": "kKGDnyaaacMqtmsR",
+ "_key": "!items!kKGDnyaaacMqtmsR",
+ "name": "Vol",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous volez, porté par des ailes, une lévitation inexpliquée ou une machine de votre invention. Le relief, les murs et les embouteillages ne vous arrêtent plus, et tant que vous gardez vos esprits, aucune chute ne peut vous blesser. Vous fondez sur un adversaire depuis le ciel ou survolez la ville entière, de plus en plus vite à mesure que votre pouvoir grandit.",
+  "niveaux": {
+   "n1": "L'allure d'un coureur, à hauteur d'immeuble.",
+   "n2": "L'allure d'une voiture, au-dessus des toits.",
+   "n3": "Un hélicoptère, un passager dans vos bras.",
+   "n4": "Toute une grande ville en quelques minutes.",
+   "n5": "Le mur du son ; un pays en une heure."
+  },
+  "portee": "Moyenne, Lointaine au niveau 3",
+  "cibles": "Soi-même",
+  "duree": "",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

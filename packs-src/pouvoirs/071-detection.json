@@ -1,0 +1,48 @@
+{
+ "_id": "PRkgntcjyHldJMJJ",
+ "_key": "!items!PRkgntcjyHldJMJJ",
+ "name": "Détection",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous percevez ce qui échappe aux sens ordinaires : une forme précise d'énergie, de pouvoir ou de présence, choisie ou tirée au hasard quand vous acquérez ce pouvoir. Émotions, magie, radiations, champs magnétiques, mutants, fantômes ou énergies cosmiques : vous la sentez en permanence, sans effort, et pouvez la suivre à la trace. Seul celui qui se cache avec soin peut encore vous échapper.",
+  "niveaux": {
+   "n1": "Une présence dans la pièce, sans savoir où.",
+   "n2": "Localisée dans un bâtiment, et identifiée.",
+   "n3": "Tout un quartier, des traces de la veille.",
+   "n4": "Toute une ville, des traces de plusieurs jours.",
+   "n5": "Tout un pays, et des événements passés."
+  },
+  "portee": "Moyenne",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

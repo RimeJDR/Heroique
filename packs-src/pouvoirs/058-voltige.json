@@ -1,0 +1,48 @@
+{
+ "_id": "AldFUQgbLHgMwkSe",
+ "_key": "!items!AldFUQgbLHgMwkSe",
+ "name": "Voltige",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous vous balancez au bout d'un câble, d'une corde ou d'un fil, qu'il s'agisse d'un grappin, d'un lasso ou d'une ligne que vous créez vous-même. Suspendu, vous êtes d'une agilité prodigieuse : vous virevoltez entre les immeubles et esquivez les attaques. Votre ligne peut aussi attraper un objet ou une personne et l'attirer jusqu'à vous.",
+  "niveaux": {
+   "n1": "Une corde solide, d'un toit à l'autre.",
+   "n2": "Une ligne qui porte deux personnes.",
+   "n3": "Un quartier entier sans toucher terre.",
+   "n4": "Votre ligne retient une voiture.",
+   "n5": "Elle arrête une rame de métro lancée."
+  },
+  "portee": "Moyenne",
+  "cibles": "Soi-même",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

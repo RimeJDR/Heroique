@@ -1,0 +1,45 @@
+{
+ "_id": "TQ4Di7zRuwicfF45",
+ "_key": "!items!TQ4Di7zRuwicfF45",
+ "name": "Balise de rappel",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "propulseur",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous connaissez toujours la distance et la direction de la balise. +1D6 pour vous orienter.",
+  "niveaux": {
+   "n1": "Rappel. Action Physique : Vous réapparaissez près de la balise, à portée Lointaine au plus.",
+   "n2": "Livraison. Action Tierce : Un objet tenu en main apparaît près de la balise.",
+   "n3": "Échange. Seconde balise. Action Physique : L'allié qui la porte et vous échangez vos places.",
+   "n4": "Extraction. Champ élargi. Le Rappel emporte aussi vos alliés au Contact.",
+   "n5": "Capture. Action Physique : Une cible touchée par la balise apparaît à côté de vous."
+  },
+  "base": "Lointaine · Précision + Sens · illimité",
+  "effet": "",
+  "description": "Un bracelet et un galet métallique liés par un fil immatériel.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour vous orienter",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "63fh1pU1ANxqgnhB"
+}

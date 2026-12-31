@@ -1,0 +1,81 @@
+{
+ "_id": "oLHFcDcLyeeTtlLa",
+ "_key": "!items!oLHFcDcLyeeTtlLa",
+ "name": "Fouet à arc",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "armement",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vos attaques au Contact atteignent la portée Proche. +1D6 pour désarmer un adversaire.",
+  "niveaux": {
+   "n1": "Balancier. Réaction : Enroulé à un point fixe, il vous retient lors d'une chute ou d'un recul.",
+   "n2": "Saisie. Action Physique : La cible est Agrippée tant que vous tenez le fouet.",
+   "n3": "Arc voltaïque. Batterie. Action Physique : Le métal frappé s'électrise. Ceux qui le touchent sont Étourdis.",
+   "n4": "Moulinet. Action Physique : Tous ceux à portée Proche reculent d'un cran ou sont touchés.",
+   "n5": "Chaîne d'éclairs. Bobine. Action Physique : L'arc saute de la cible à tous ses voisins, qui sont Étourdis."
+  },
+  "base": "Proche · Bagarre + Coordination · illimité",
+  "effet": "",
+  "description": "Un fouet de câble tressé dont la mèche crépite d'électricité.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour désarmer un adversaire",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Saisie",
+    "sorte": "etat",
+    "etat": "Agrippé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 2
+   },
+   {
+    "nom": "Arc voltaïque",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Chaîne d'éclairs",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "izcvGVicVg6wGrfS"
+}

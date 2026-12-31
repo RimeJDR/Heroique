@@ -1,0 +1,48 @@
+{
+ "_id": "Wq9z1yVonz4MBmew",
+ "_key": "!items!Wq9z1yVonz4MBmew",
+ "name": "Gigantisme",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous grandissez à volonté, et votre force et votre résistance grandissent avec vous. Vos poings renversent des voitures, les coups ordinaires ne vous font plus grand-chose et vous enjambez les obstacles. Mais plus vous êtes grand, plus vous êtes facile à voir et à toucher, et plus les rues, les portes et les plafonds deviennent étroits pour vous.",
+  "niveaux": {
+   "n1": "Trois à quatre mètres de haut.",
+   "n2": "Cinq à six mètres : deux étages.",
+   "n3": "Sept à huit mètres : la cime d'un arbre.",
+   "n4": "Dix mètres : un petit immeuble.",
+   "n5": "Vingt à quarante mètres : un géant de légende."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

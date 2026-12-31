@@ -1,0 +1,61 @@
+{
+ "_id": "aHG8OA0xg7m8YiJ5",
+ "_key": "!items!aHG8OA0xg7m8YiJ5",
+ "name": "Guérison",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vos mains referment les blessures. Chaque soin guérit autant de Blessures que le niveau de cette Carte ; le patient les remet en Énergie Utilisée. Le niveau dit aussi combien de fois par jour vous pouvez soigner la même personne. Au-delà, vous prenez ses blessures sur vous : chaque Énergie que vous passez en Blessures en soigne une chez elle, une par niveau et par tour au plus.",
+  "niveaux": {
+   "n1": "Un soin par jour et par patient.",
+   "n2": "Un soin par jour ; des plaies profondes.",
+   "n3": "Deux soins par jour ; des os brisés.",
+   "n4": "Deux soins par jour ; un blessé grave sauvé.",
+   "n5": "Trois soins par jour ; rien ne vous résiste."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "soin",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

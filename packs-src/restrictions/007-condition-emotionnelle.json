@@ -1,0 +1,17 @@
+{
+ "_id": "TdsXuAa7E1LxxE3p",
+ "_key": "!items!TdsXuAa7E1LxxE3p",
+ "name": "Condition émotionnelle",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 9. La Carte ne fonctionne que si le héros est sous l'emprise de l'émotion choisie (colère, peur, joie), jouée en scène. Les effets d'apaisement l'interrompent."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

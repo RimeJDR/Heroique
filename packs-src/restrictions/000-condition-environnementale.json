@@ -1,0 +1,17 @@
+{
+ "_id": "shPToIbsAWmr0IDZ",
+ "_key": "!items!shPToIbsAWmr0IDZ",
+ "name": "Condition environnementale",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 2. La Carte ne fonctionne que dans la condition choisie (obscurité, eau, soleil...), validée par le MJ. Hors condition, la Carte est inutilisable."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

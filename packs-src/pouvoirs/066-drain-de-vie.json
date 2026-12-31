@@ -1,0 +1,61 @@
+{
+ "_id": "ozEX8LlubgHX7oNZ",
+ "_key": "!items!ozEX8LlubgHX7oNZ",
+ "name": "Drain de vie",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "D'un toucher, vous aspirez la force vitale d'une personne pour refermer vos propres blessures. Chaque fois que vous la touchez et la blessez, vous guérissez autant de Blessures que les dégâts infligés, sans dépasser le niveau de cette Carte ; elles redeviennent de l'Énergie Utilisée. Celle que vous videz complètement peut en garder des séquelles durables.",
+  "niveaux": {
+   "n1": "Une fatigue soudaine chez la victime.",
+   "n2": "Elle chancelle, vous reprenez des forces.",
+   "n3": "Elle s'effondre, vos plaies se referment.",
+   "n4": "Vous videz un colosse en quelques instants.",
+   "n5": "Un toucher qui fane la vie autour de vous."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Physiques",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Force vitale reprise",
+    "sorte": "soin",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

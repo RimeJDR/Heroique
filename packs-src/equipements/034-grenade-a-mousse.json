@@ -1,0 +1,69 @@
+{
+ "_id": "QWrMax11akdGetwa",
+ "_key": "!items!QWrMax11akdGetwa",
+ "name": "Grenade à mousse",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "consommable",
+  "niveau": 1,
+  "porte": true,
+  "usages": 1,
+  "passif": "Posée, elle attend votre signal pour se déclencher. +1D6 pour la dissimuler sur vous.",
+  "niveaux": {
+   "n1": "Mousse dure. Action Physique : Ceux d'une zone Proche sont Entravés jusqu'à s'en libérer.",
+   "n2": "Charge bouée. Au choix : Elle amortit les chutes dans la zone ou porte quatre personnes sur l'eau.",
+   "n3": "Charge barrage. Au choix : La mousse bouche une porte ou un couloir, toute la Scène.",
+   "n4": "Charge étouffoir. Au choix : Elle éteint un incendie ou étouffe une explosion dans la zone.",
+   "n5": "Charge béton. Au choix : La mousse durcit comme la pierre. Ceux qu'elle prend sont Paralysés."
+  },
+  "base": "Moyenne · Précision + Sens · usages : Niveau",
+  "effet": "",
+  "description": "Un cylindre gris à goupille jaune. Sa mousse gonfle en une seconde et durcit en trois.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour la dissimuler sur vous",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Mousse dure",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Charge béton",
+    "sorte": "etat",
+    "etat": "Paralysé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NhAGgnYeQCMrA6ZY"
+}

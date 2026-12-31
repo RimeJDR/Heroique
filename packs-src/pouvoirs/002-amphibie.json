@@ -1,0 +1,48 @@
+{
+ "_id": "fD9b1N2yMNDuEguj",
+ "_key": "!items!fD9b1N2yMNDuEguj",
+ "name": "Amphibie",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous êtes aussi à l'aise sous l'eau que sur terre. Vous respirez dans l'eau, voyez dans les profondeurs troubles et nagez avec une aisance qu'aucun humain ne possède. Sous la surface, votre corps retrouve toute sa vivacité : vous esquivez, frappez et manœuvrez comme un poisson dans son élément. La pression, le froid des abysses et les courants ne vous font plus peur.",
+  "niveaux": {
+   "n1": "Vous nagez aussi vite qu'un dauphin.",
+   "n2": "Plus aucun courant ne vous arrête.",
+   "n3": "Un sous-marin, à grande profondeur.",
+   "n4": "Vous filez comme une torpille.",
+   "n5": "Plus vite et plus profond que tout ce qui nage."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous êtes dans l'eau",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

@@ -1,0 +1,18 @@
+{
+ "_id": "eeYLOe2mygghvERs",
+ "_key": "!items!eeYLOe2mygghvERs",
+ "name": "Système de Sécurité et Camouflage",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Le QG est très difficile à détecter. Si des ennemis tentent malgré tout une incursion et que les héros ont pu exploiter le système, les héros ont l'avantage de la Surprise (voir III.A).",
+  "description": "Table 2D6 : 5. Hologrammes, brouilleurs, sceaux mystiques."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

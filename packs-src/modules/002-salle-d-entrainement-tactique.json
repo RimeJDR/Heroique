@@ -1,0 +1,18 @@
+{
+ "_id": "4bV4eB0wPEbmeLCF",
+ "_key": "!items!4bV4eB0wPEbmeLCF",
+ "name": "Salle d'Entraînement Tactique",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Son stock monte à 1 au-dessus de son Audace maximale, sans modifier le Plafond d'Audace. Le point disparaît à la fin de l'intervention s'il n'est pas dépensé.",
+  "description": "Table 2D6 : 4. Après une préparation au QG, chaque héros gagne 1 Point d'Audace temporaire ."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

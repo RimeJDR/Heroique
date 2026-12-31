@@ -1,0 +1,48 @@
+{
+ "_id": "GeqA3xvjn7UoTjkG",
+ "_key": "!items!GeqA3xvjn7UoTjkG",
+ "name": "Télékinésie",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous déplacez les objets à distance, par la seule force de votre esprit, tant que vous les voyez. Avec l'expérience, ce don s'étend : frapper vos ennemis d'une onde invisible ou leur lancer des objets, dresser un bouclier de force autour de vous, ou vous soulever vous-même pour voler. Vos projections frappent avec tout le poids de ce que vous lancez.",
+  "niveaux": {
+   "n1": "Une clef, un verre, une arme de poing.",
+   "n2": "Une chaise, une porte, une moto.",
+   "n3": "Une voiture, lancée à travers la rue.",
+   "n4": "Un bus, une rame de métro.",
+   "n5": "Un pan d'immeuble, un avion en vol."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Physiques",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

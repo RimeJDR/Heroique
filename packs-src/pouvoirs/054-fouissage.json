@@ -1,0 +1,48 @@
+{
+ "_id": "iaRdw5b0rEk3MQhN",
+ "_key": "!items!iaRdw5b0rEk3MQhN",
+ "name": "Fouissage",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous creusez le sol aussi vite que vous marchez, à travers la terre, la roche et le béton. Vous disparaissez sous la chaussée, ressurgissez derrière les lignes ennemies ou ouvrez un tunnel pour vos alliés. Plus votre pouvoir grandit, plus les matières que vous traversez sont dures. Vous ne pouvez pas creuser à travers une personne : pour cela, il faut une vraie attaque.",
+  "niveaux": {
+   "n1": "La terre meuble, le sable.",
+   "n2": "L'argile et la roche tendre.",
+   "n3": "Le béton et l'asphalte.",
+   "n4": "La roche dure et le béton armé.",
+   "n5": "Même l'acier des coffres-forts."
+  },
+  "portee": "Proche",
+  "cibles": "Soi-même",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

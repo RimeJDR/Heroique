@@ -1,0 +1,45 @@
+{
+ "_id": "MTY5s6pTSwnIpnU0",
+ "_key": "!items!MTY5s6pTSwnIpnU0",
+ "name": "Moto fantôme",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "propulseur",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Elle vous rejoint en un tour partout où mène une route. +1D6 pour semer un poursuivant.",
+  "niveaux": {
+   "n1": "Pilote fantôme. Action Tierce : Elle roule seule jusqu'à un lieu que vous connaissez.",
+   "n2": "Mode furtif. Moteur muet. Action Tierce : Elle roule sans bruit, sans phares et sans écho radar, toute la Scène.",
+   "n3": "Bélier. Carénage. Action Physique : Lancée, elle enfonce une porte, une grille ou une barricade.",
+   "n4": "Tout-terrain. Pneus griffes. Action Tierce : Elle roule sur les murs, les toits et les escaliers.",
+   "n5": "Spectre. Action Physique, une fois par Scène : Elle traverse un obstacle solide."
+  },
+  "base": "Lointaine · Athlétisme + Coordination · illimité",
+  "effet": "",
+  "description": "Une moto noir mat sans plaque ni marque, qui démarre sans clef.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour semer un poursuivant",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "63fh1pU1ANxqgnhB"
+}

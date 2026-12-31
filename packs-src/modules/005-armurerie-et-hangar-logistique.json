@@ -1,0 +1,18 @@
+{
+ "_id": "mfIjficzk59h44hB",
+ "_key": "!items!mfIjficzk59h44hB",
+ "name": "Armurerie et Hangar Logistique",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Les héros peuvent changer leurs 2 Équipements entre deux interventions d'un même scénario, et remiser des Consommables de réserve.",
+  "description": "Table 2D6 : 7. Stockage et entretien du matériel lourd et des véhicules."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

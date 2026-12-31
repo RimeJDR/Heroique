@@ -1,0 +1,48 @@
+{
+ "_id": "XvxD3kE9q1sk48c6",
+ "_key": "!items!XvxD3kE9q1sk48c6",
+ "name": "Vitalité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "defense",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre corps se passe de ce dont les autres ont besoin pour vivre. Choisissez les besoins que vous ignorez : froid, respiration, nourriture, chaleur, maladies, pression, radiations, sommeil, toxines ou vide. Ce don protège de l'environnement, pas des attaques. Pour survivre dans l'espace, il faut ignorer le froid, la respiration, les radiations et le vide.",
+  "niveaux": {
+   "n1": "Un besoin que vous ignorez.",
+   "n2": "Deux besoins que vous ignorez.",
+   "n3": "Trois besoins que vous ignorez.",
+   "n4": "Quatre : de quoi survivre dans l'espace.",
+   "n5": "Cinq : vous vivez où rien ne vit."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "7krunhhYU8Dc53tZ"
+}

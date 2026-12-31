@@ -1,0 +1,48 @@
+{
+ "_id": "iH0aUdh1d4ZXI9cv",
+ "_key": "!items!iH0aUdh1d4ZXI9cv",
+ "name": "Renforcement de capacité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Une de vos Compétences est poussée bien au-delà de la normale, de façon permanente : un tir qui ne manque jamais, une discrétion de fantôme, un savoir encyclopédique, une prestance irrésistible. Choisissez-la quand vous acquérez ce pouvoir. Contrairement à un coup de fouet passager, ce don ne s'épuise jamais : il fait partie de vous, jour et nuit.",
+  "niveaux": {
+   "n1": "Un talent hors du commun.",
+   "n2": "Le niveau des meilleurs au monde.",
+   "n3": "Un peu au-delà de ce qu'un humain peut faire.",
+   "n4": "Nettement surhumain.",
+   "n5": "Sans égal, même parmi les héros."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

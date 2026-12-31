@@ -1,0 +1,81 @@
+{
+ "_id": "1l70GPKGJaLE4pYx",
+ "_key": "!items!1l70GPKGJaLE4pYx",
+ "name": "Combinaison à mémoire",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "tenue",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Protection 1. +1D6 pour vous extraire d'une prise ou de liens.",
+  "niveaux": {
+   "n1": "Seconde peau. Action Tierce : Elle copie une tenue que vous avez vue, toute la Scène.",
+   "n2": "Voile. Membrane. Action Tierce : Vous planez d'un point haut jusqu'à portée Moyenne.",
+   "n3": "Durcissement. Réaction : Vous gagnez Protection 3 contre cette attaque, puis vous êtes Entravé, Tour (1).",
+   "n4": "Anguille. Fibres lisses. Action Tierce : Vous glissez même par des ouvertures exiguës.",
+   "n5": "Mémoire vive. Réaction : Elle rejoue l'esquive d'un coup déjà reçu cette Scène."
+  },
+  "base": "Contact · Athlétisme + Coordination · illimité",
+  "effet": "",
+  "description": "Une seconde peau de fibres qui se souviennent de chaque forme qu'on leur donne.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour vous extraire d'une prise ou de liens",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Durcissement",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Durcissement",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 3,
+    "parNiveau": false,
+    "quand": "contre cette attaque",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "tf2QmuojrDxqT6fL"
+}

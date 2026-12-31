@@ -1,0 +1,52 @@
+{
+ "_id": "H9N9jJ5LX1EnZ2ez",
+ "_key": "!items!H9N9jJ5LX1EnZ2ez",
+ "name": "Contrôle des probabilités",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": true,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous tordez la chance. Juste avant qu'un allié ou un ennemi lance les dés, vous ajoutez ou retirez des réussites à son jet : le coup de feu manque sa cible, la porte cède du premier coup. Chaque niveau ajoute un palier : vous pesez une fois de toute votre force, deux fois d'un cran de moins, et ainsi de suite jusqu'aux petits coups de pouce. Tout se recharge à chaque Scène.",
+  "niveaux": {
+   "n1": "1 × 1 réussite.",
+   "n2": "1 × 2 réussites et 2 × 1 réussite.",
+   "n3": "1 × 3, 2 × 2 et 3 × 1 réussite.",
+   "n4": "1 × 4, 2 × 3, 3 × 2 et 4 × 1 réussite.",
+   "n5": "1 × 5, 2 × 4, 3 × 3, 4 × 2 et 5 × 1 réussite."
+  },
+  "portee": "Moyenne",
+  "cibles": "Un jet",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "chance"
+  }
+ },
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

@@ -1,0 +1,61 @@
+{
+ "_id": "RWSKPfUUPNJbBlQ5",
+ "_key": "!items!RWSKPfUUPNJbBlQ5",
+ "name": "Téléportation",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous disparaissez d'un endroit et réapparaissez ailleurs, sans traverser l'espace entre les deux. Plus le saut est long, plus il est risqué : un saut raté vous laisse sonné à l'arrivée. Pire, apparaître dans un objet solide vous rejette ailleurs, étourdi pour longtemps. Les maîtres de ce pouvoir se rendent presque n'importe où, sans jamais manquer leur cible.",
+  "niveaux": {
+   "n1": "Quelques mètres, dans un lieu en vue.",
+   "n2": "N'importe où à portée de regard.",
+   "n3": "À l'autre bout de la ville.",
+   "n4": "Vers un lieu connu, à l'autre bout du pays.",
+   "n5": "Presque n'importe où sur un continent."
+  },
+  "portee": "Moyenne, Lointaine au niveau 3",
+  "cibles": "Soi-même",
+  "duree": "",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Saut raté",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

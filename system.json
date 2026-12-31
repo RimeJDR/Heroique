@@ -1,0 +1,258 @@
+{
+  "id": "heroique",
+  "title": "Héroïque",
+  "description": "Super-Héroïque (Héroïque V7), le jeu de rôle de super-héros de Rémi L. : fiches en onglets, jets en un clic, dés qui explosent, combat enchaîné, plateau d'Énergie permanent, tableau des PNJ pour le MJ et compendiums complets.",
+  "version": "0.14.4",
+  "url": "https://github.com/RimeJDR/H-ro-que",
+  "manifest": "https://raw.githubusercontent.com/RimeJDR/H-ro-que/main/system.json",
+  "download": "https://github.com/RimeJDR/H-ro-que/releases/download/v0.14.4/heroique-0.14.4.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    {
+      "name": "Rémi L."
+    }
+  ],
+  "esmodules": [
+    "heroique.mjs"
+  ],
+  "styles": [
+    "styles/heroique.css",
+    "styles/heroique-interface.css"
+  ],
+  "languages": [
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/foundry.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/foundry.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/fr.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "heros": {},
+      "adversaire": {},
+      "qg": {}
+    },
+    "Item": {
+      "pouvoir": {},
+      "equipement": {},
+      "origine": {},
+      "trouble": {},
+      "restriction": {},
+      "contrepartie": {},
+      "module": {},
+      "action": {},
+      "balafre": {}
+    }
+  },
+  "grid": {
+    "type": 1,
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "energie",
+  "secondaryTokenAttribute": null,
+  "socket": true,
+  "packs": [
+    {
+      "name": "pouvoirs",
+      "label": "Pouvoirs",
+      "path": "packs/pouvoirs",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipements",
+      "label": "Équipements",
+      "path": "packs/equipements",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "origines",
+      "label": "Origines",
+      "path": "packs/origines",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "troubles",
+      "label": "Troubles",
+      "path": "packs/troubles",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "restrictions",
+      "label": "Restrictions",
+      "path": "packs/restrictions",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "contreparties",
+      "label": "Contreparties",
+      "path": "packs/contreparties",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "modules",
+      "label": "Modules du QG",
+      "path": "packs/modules",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "actions",
+      "label": "Actions spéciales",
+      "path": "packs/actions",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adversaires",
+      "label": "Adversaires",
+      "path": "packs/adversaires",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pretires",
+      "label": "Prétirés",
+      "path": "packs/pretires",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aides",
+      "label": "Aides de jeu",
+      "path": "packs/aides",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Macros du jeu",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aides-mj",
+      "label": "Écran du MJ",
+      "path": "packs/aides-mj",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "patrons-objets",
+      "label": "Patrons à copier · objets",
+      "path": "packs/patrons-objets",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "patrons-acteurs",
+      "label": "Patrons à copier · acteurs",
+      "path": "packs/patrons-acteurs",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Héroïque",
+      "color": "#E6007E",
+      "sorting": "m",
+      "packs": [
+        "pouvoirs",
+        "equipements",
+        "origines",
+        "troubles",
+        "restrictions",
+        "contreparties",
+        "modules",
+        "pretires",
+        "aides",
+        "macros"
+      ],
+      "folders": [
+        {
+          "name": "Réservé au MJ",
+          "color": "#E4202D",
+          "sorting": "m",
+          "packs": [
+            "adversaires",
+            "actions",
+            "aides-mj",
+            "patrons-objets",
+            "patrons-acteurs"
+          ]
+        }
+      ]
+    }
+  ]
+}

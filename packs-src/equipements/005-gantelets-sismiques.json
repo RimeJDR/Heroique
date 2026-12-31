@@ -1,0 +1,69 @@
+{
+ "_id": "qGfIhRctW3COpdej",
+ "_key": "!items!qGfIhRctW3COpdej",
+ "name": "Gantelets sismiques",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "armement",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vos coups à mains nues comptent comme une arme. +1D6 pour enfoncer une porte ou briser un obstacle.",
+  "niveaux": {
+   "n1": "Résonance. Action Physique : Posé sur une serrure ou une chaîne, le gant la brise.",
+   "n2": "Onde de choc. Action Physique : Vous frappez le sol. Ceux au Contact sont À terre.",
+   "n3": "Contre-choc. Bobine. Réaction : L'attaquant qui vous touche au Contact recule d'un cran.",
+   "n4": "Brèche. Accordeur. Action Physique : Un mur ordinaire cède sous votre poing.",
+   "n5": "Séisme. Pile double. Action Physique : Vous frappez le sol. Ceux de la zone Proche sont À terre."
+  },
+  "base": "Contact · Bagarre + Constitution · illimité",
+  "effet": "",
+  "description": "Deux gants de frappe à pistons, alimentés par une pile à ondes de choc.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour enfoncer une porte ou briser un obstacle",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Onde de choc",
+    "sorte": "etat",
+    "etat": "À terre",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 2
+   },
+   {
+    "nom": "Séisme",
+    "sorte": "etat",
+    "etat": "À terre",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "izcvGVicVg6wGrfS"
+}

@@ -1,0 +1,17 @@
+{
+ "_id": "kQXUl62mgZ0LpT7e",
+ "_key": "!items!kQXUl62mgZ0LpT7e",
+ "name": "Pouvoir douloureux",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 5. Quand le test d'une utilisation de la Carte échoue , le héros subit 1 Blessure directe : ce n'est pas une attaque, aucune Résistance ne s'applique. Elle prend d'abord l'Énergie Utilisée, puis la Disponible."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

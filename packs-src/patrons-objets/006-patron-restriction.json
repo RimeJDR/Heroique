@@ -1,0 +1,21 @@
+{
+ "_id": "gomI0O60xPLVwDym",
+ "_key": "!items!gomI0O60xPLVwDym",
+ "name": "Patron · Restriction",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 6000,
+ "folder": null
+}

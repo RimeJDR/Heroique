@@ -1,0 +1,17 @@
+<header class="hq-entete rouge">
+  <div class="hq-entete-identite">
+    <input class="hq-nom" type="text" name="name" value="{{acteur.name}}" placeholder="Nom de l'adversaire" aria-label="Nom de l'adversaire">
+    {{#unless apercu}}
+    <div class="hq-entete-puces">
+      {{#each rangs}}<button type="button" class="{{#if choisi}}hq-puce-noire{{else}}hq-puce-blanche{{/if}}" data-action="rang" data-rang="{{cle}}" data-tooltip="Passer à la fiche type : {{nom}}">{{nom}}</button>{{/each}}
+    </div>
+    {{/unless}}
+  </div>
+  {{#unless apercu}}
+  <div class="hq-entete-vitaux">
+    <span class="hq-vital"><img src="{{images.energie}}" alt=""><span class="hq-vital-nom">Énergie</span><span class="hq-vital-valeur">{{energie.value}} / {{energie.max}}</span></span>
+    <button type="button" class="hq-vital bouton" data-action="reserve" data-tooltip="Lancer la réserve"><span class="hq-vital-nom">Réserve</span><span class="hq-vital-valeur">{{s.reserveTotale}}D6</span></button>
+  </div>
+  {{/unless}}
+  <button type="button" class="hq-portrait" data-action="portrait" data-tooltip="Image et jeton : cliquer pour les choisir, ou glisser une image ici" aria-label="Changer l'image de la fiche et celle du jeton"><img src="{{acteur.img}}" alt=""></button>
+</header>

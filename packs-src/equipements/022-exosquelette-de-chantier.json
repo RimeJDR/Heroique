@@ -1,0 +1,69 @@
+{
+ "_id": "3MC86C8KvAHAsm1K",
+ "_key": "!items!3MC86C8KvAHAsm1K",
+ "name": "Exosquelette de chantier",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "tenue",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Protection 1. Vous portez la charge de trois personnes. +1D6 pour tirer une charge.",
+  "niveaux": {
+   "n1": "Étai. Action Physique : Vous soutenez un plafond, une porte ou un véhicule sans bouger.",
+   "n2": "Rempart. Verrous. Réaction : Vous devenez Entravé jusqu'au début de votre prochain tour et protégez tous vos alliés au Contact.",
+   "n3": "Catapulte. Ressorts. Action Physique : Vous lancez un allié à portée Moyenne.",
+   "n4": "Arrachage. Pinces. Action Physique : Vous arrachez une porte blindée, un poteau ou une tourelle.",
+   "n5": "Bélier. Vérins doubles. Action Physique : Vous traversez un mur en courant."
+  },
+  "base": "Contact · Athlétisme + Constitution · illimité",
+  "effet": "",
+  "description": "Un harnais de vérins jaunes, sanglé du dos jusqu'aux poignets.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour tirer une charge",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Rempart",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 2
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "tf2QmuojrDxqT6fL"
+}

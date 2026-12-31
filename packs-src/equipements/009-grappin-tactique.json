@@ -1,0 +1,57 @@
+{
+ "_id": "nmGILBJiexDlKzW6",
+ "_key": "!items!nmGILBJiexDlKzW6",
+ "name": "Grappin tactique",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "gadget",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous grimpez sans test sur tout bâtiment ou structure. +1D6 pour vous rattraper lors d'une chute.",
+  "niveaux": {
+   "n1": "Traction. Action Physique : Vous vous hissez à un point d'accroche.",
+   "n2": "Arrachage. Griffe. Action Physique : Vous prenez à la cible ce qu'elle tient en main.",
+   "n3": "Entrave. Micropropulseurs. Action Physique : La cible touchée est Entravée.",
+   "n4": "Fronde. Treuil surtendu. Action Physique : La cible Entravée est projetée sur une autre.",
+   "n5": "Harpon lourd. Ancre renforcée. Action Physique : Vous retenez un véhicule ou une créature géante."
+  },
+  "base": "Moyenne · Précision + Sens · illimité",
+  "effet": "",
+  "description": "Un lance-câble de poignet : ancre magnétique, filin et treuil qui vous arrache du sol.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour vous rattraper lors d'une chute",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Entrave",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "58RjIyCKvPuUUFao"
+}

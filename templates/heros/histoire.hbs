@@ -1,0 +1,29 @@
+<section class="tab hq-onglet {{tabs.histoire.cssClass}}" data-group="fiche" data-tab="histoire">
+  <div class="hq-panneau" style="--c:#E6007E">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-masks-theater"></i><h3>Apparence</h3></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.apparence" rows="4" placeholder="Le costume, l'allure, ce qu'on remarque d'abord.">{{source.apparence}}</textarea></div>
+  </div>
+  <div class="hq-panneau" style="--c:#19B5E8">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-book-open"></i><h3>Histoire</h3></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.histoire" rows="9" placeholder="D'où vient le héros, comment il a reçu ses pouvoirs, qui compte pour lui.">{{source.histoire}}</textarea></div>
+  </div>
+  <div class="hq-panneau" style="--c:#781038">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-heart-crack"></i><h3>Balafres</h3><span class="hq-note">−1 à une Caractéristique</span></div>
+    <div class="hq-panneau-corps sans-marge">
+      {{#each balafres}}
+      <div class="hq-equipement" data-objet="{{id}}"><span class="hq-equipement-texte"><button type="button" class="hq-titre-objet petit" data-action="objetOuvrir">{{nom}}</button>{{#if description}}<span class="hq-paragraphe">{{description}}</span>{{/if}}</span>{{#if caracteristique}}<span class="hq-etiquette rouge">{{caracteristique}} −1</span>{{/if}}<button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer {{nom}}">×</button></div>
+      {{/each}}
+      <div class="hq-ligne-actions marge"><button type="button" class="hq-pointille" data-action="objetCreer" data-type="balafre">+ Noter une Balafre</button><span class="hq-aide">Hors de combat jusqu'à la fin du combat, avec au moins 1 Blessure subie sans Énergie exploitable.</span></div>
+    </div>
+  </div>
+  <div class="hq-panneau" style="--c:#FF9F1C">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-note-sticky"></i><h3>Notes</h3></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.notes" rows="6" placeholder="Contacts, pistes, Balafres, promesses à tenir.">{{source.notes}}</textarea></div>
+  </div>
+  {{#if mj}}
+  <div class="hq-panneau" style="--c:#8E44AD">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-eye-slash"></i><h3>Notes du MJ</h3><span class="hq-note">MJ seulement</span></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.notesMJ" rows="6" placeholder="Ce que le joueur ne doit pas lire : secrets de son passé, ce qui l'attend.">{{source.notesMJ}}</textarea></div>
+  </div>
+  {{/if}}
+</section>

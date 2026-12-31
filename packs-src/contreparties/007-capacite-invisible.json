@@ -1,0 +1,17 @@
+{
+ "_id": "GxMCwXEAklvaolm2",
+ "_key": "!items!GxMCwXEAklvaolm2",
+ "name": "Capacité invisible",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 9. L'usage de la Carte ne produit aucun signe évident (son, lumière, odeur, effet visuel). Ses conséquences restent perceptibles."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

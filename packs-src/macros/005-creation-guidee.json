@@ -1,0 +1,16 @@
+{
+ "_id": "XrDUAodtrVOKFMr9",
+ "_key": "!macros!XrDUAodtrVOKFMr9",
+ "name": "Création guidée",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/book.svg",
+ "command": "game.heroique.macros.creation();",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

@@ -1,0 +1,7 @@
+<div class="hq-page" style="--c:{{couleur}}">
+  <header class="hq-entete-objet"><input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom de l'Action spéciale" aria-label="Nom de l'Action spéciale"><div class="hq-types"><span class="hq-label clair">Action spéciale · Lieutenants et Super-vilains</span></div>{{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>
+  <div class="hq-panneau-corps plein">
+    <label class="hq-champ"><span class="hq-label">Moment</span><input type="text" name="system.moment" value="{{source.moment}}" placeholder="Après avoir subi une Blessure, à la fin du tour d'un héros…"></label>
+    <label class="hq-champ"><span class="hq-label">Effet</span><textarea class="hq-texte" name="system.description" rows="6" placeholder="Ce que fait l'adversaire. Ni Action, ni Énergie.">{{source.description}}</textarea></label>
+  </div>
+</div>

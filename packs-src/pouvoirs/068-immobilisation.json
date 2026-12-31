@@ -1,0 +1,73 @@
+{
+ "_id": "ZJYcgZHSyHwYgLgT",
+ "_key": "!items!ZJYcgZHSyHwYgLgT",
+ "name": "Immobilisation",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous projetez une matière qui colle, gèle ou piège votre cible : colle, glace, boue, toile ou filet, choisie quand vous acquérez ce pouvoir. Si vous la touchez, elle se retrouve engluée et doit lutter pour se libérer. La force de votre piège grandit avec votre pouvoir : d'abord de quoi retenir un homme, puis de quoi clouer au sol les adversaires les plus puissants.",
+  "niveaux": {
+   "n1": "De quoi gêner un homme ordinaire.",
+   "n2": "De quoi retenir un homme robuste.",
+   "n3": "De quoi immobiliser un colosse.",
+   "n4": "De quoi arrêter une voiture lancée.",
+   "n5": "De quoi clouer au sol un super-vilain."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Tant qu'elle ne se libère pas",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Glace",
+    "sorte": "etat",
+    "etat": "Gelé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

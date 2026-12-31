@@ -1,0 +1,81 @@
+{
+ "_id": "mDCIURiCzZpb8mus",
+ "_key": "!items!mDCIURiCzZpb8mus",
+ "name": "Cape balistique",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "tenue",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Protection 1 contre les attaques à distance. +1D6 pour vous cacher dans l'ombre.",
+  "niveaux": {
+   "n1": "Parachute. Réaction : Vous amortissez votre chute et celle d'un passager.",
+   "n2": "Abri. Réaction : Un allié au Contact partage votre Protection contre cette attaque.",
+   "n3": "Filet. Bord lesté. Action Physique : Jetée sur une cible au Contact, elle l'Aveugle et l'Entrave.",
+   "n4": "Aile. Armature. Action Tierce : Vous planez d'un point haut jusqu'à portée Lointaine.",
+   "n5": "Linceul. Fibres actives. Réaction, une fois par Scène : La cape s'interpose seule et amortit une attaque."
+  },
+  "base": "Contact · Bagarre + Coordination · illimité",
+  "effet": "",
+  "description": "Une longue cape de fibres tressées, légère comme une couverture de plume.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "contre les attaques à distance",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour vous cacher dans l'ombre",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Filet",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Filet",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "tf2QmuojrDxqT6fL"
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "pXKgGvroog7h1ZdO",
+ "_key": "!items!pXKgGvroog7h1ZdO",
+ "name": "Disque de riposte",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "armement",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Protection 1 contre les tirs que vous voyez venir. +1D6 pour faire ricocher un objet lancé.",
+  "niveaux": {
+   "n1": "Lancer rebond. Action Physique : Il frappe une cible et revient dans votre main.",
+   "n2": "Glisse. Champ répulseur. Action Tierce : Debout dessus, vous dévalez une pente ou traversez l'eau.",
+   "n3": "Rempart. Bord aimanté. Réaction : L'attaque qui vise un allié à portée Proche vous vise à sa place.",
+   "n4": "Ricochet. Action Physique : Le disque frappe jusqu'à trois cibles Proches les unes des autres.",
+   "n5": "Renvoi. Face miroir. Réaction : Vous tentez de renvoyer vers son auteur un tir ou un rayon qui vous vise."
+  },
+  "base": "Moyenne · Précision + Sens · illimité",
+  "effet": "",
+  "description": "Un bouclier rond au bord tranchant, équilibré pour le lancer.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "contre les tirs que vous voyez venir",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour faire ricocher un objet lancé",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "izcvGVicVg6wGrfS"
+}

@@ -1,0 +1,102 @@
+{
+ "_id": "hbPTDjuECXEqO3uV",
+ "_key": "!actors!hbPTDjuECXEqO3uV",
+ "name": "Patron · Héros",
+ "type": "heros",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "identite": "",
+  "accroche": "",
+  "concept": "",
+  "regard": "",
+  "caracteristiques": {
+   "coordination": 1,
+   "constitution": 1,
+   "sens": 1,
+   "savoir": 1,
+   "presence": 1
+  },
+  "competences": {
+   "bagarre": 0,
+   "athletisme": 0,
+   "endurance": 0,
+   "precision": 0,
+   "survie": 0,
+   "vigilance": 0,
+   "investigation": 0,
+   "technologie": 0,
+   "erudition": 0,
+   "tactique": 0,
+   "persuasion": 0,
+   "psychologie": 0,
+   "bluff": 0,
+   "discretion": 0,
+   "prestance": 0
+  },
+  "energie": {
+   "max": 5,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 2,
+   "value": 2
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "",
+    "score": 3,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "",
+    "score": 2,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "",
+    "score": 1,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Patron · Héros",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 0,
+ "folder": null
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "nbXToeWvjUKGgSIx",
+ "_key": "!items!nbXToeWvjUKGgSIx",
+ "name": "Super-sens",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Un de vos sens dépasse ceux de tout être humain. Choisissez-le quand vous acquérez ce pouvoir : un sens nouveau, comme la vision thermique, le radar, le sonar ou la vision à rayons X, ou un sens ordinaire aiguisé bien au-delà de la normale. Il s'affûte à chaque niveau : plus précis, plus loin, plus fin, jusqu'à percevoir ce qu'aucune machine ne capte.",
+  "niveaux": {
+   "n1": "Un sens à peine au-delà de l'humain.",
+   "n2": "Le sens d'un prédateur.",
+   "n3": "Précis à travers tout un immeuble.",
+   "n4": "Plus fin que nos meilleures machines.",
+   "n5": "Au-delà de toute imagination."
+  },
+  "portee": "Moyenne",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

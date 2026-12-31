@@ -1,0 +1,48 @@
+{
+ "_id": "BDPEkQqvkwF5Y5wc",
+ "_key": "!items!BDPEkQqvkwF5Y5wc",
+ "name": "Télépathie",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous lisez dans l'esprit des gens et leur transmettez vos pensées. Les esprits plus faibles que le vôtre s'ouvrent sans résistance ; les volontés plus fortes vous restent fermées, sauf si vous forcez le passage. Vous sentez aussitôt quand quelqu'un tente de lire vos pensées, et pouvez lui barrer la route : entre deux télépathes, le plus fort l'emporte.",
+  "niveaux": {
+   "n1": "Les émotions et les pensées de surface.",
+   "n2": "Une conversation silencieuse, à distance.",
+   "n3": "Les souvenirs que la cible veut cacher.",
+   "n4": "Un esprit relié à des dizaines de kilomètres.",
+   "n5": "Les pensées de n'importe qui dans la région."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

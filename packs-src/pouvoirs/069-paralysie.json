@@ -1,0 +1,61 @@
+{
+ "_id": "BZxZt7XugdBjWaG4",
+ "_key": "!items!BZxZt7XugdBjWaG4",
+ "name": "Paralysie",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre toucher paralyse. Si vous atteignez votre cible, elle se fige sur place, incapable du moindre geste, pendant autant de tours que le niveau de cette Carte. Au début de chacun de ses tours, elle peut tenter de se libérer : il lui faut une réussite de plus que ce niveau. Elle reste consciente de tout ce qui se passe autour d'elle.",
+  "niveaux": {
+   "n1": "Un tour sans pouvoir bouger.",
+   "n2": "Deux tours, tout le corps figé.",
+   "n3": "Trois tours sans le moindre geste.",
+   "n4": "Quatre tours : même un colosse reste figé.",
+   "n5": "Cinq tours : une statue vivante."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Selon le niveau",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "etat",
+    "etat": "Paralysé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (niveau)",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

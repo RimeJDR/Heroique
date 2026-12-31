@@ -1,0 +1,36 @@
+{
+ "_id": "gYeMMvEINwdoKL0c",
+ "_key": "!items!gYeMMvEINwdoKL0c",
+ "name": "Patron · Consommable",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "consommable",
+  "niveau": 1,
+  "porte": true,
+  "usages": 1,
+  "passif": "",
+  "niveaux": {
+   "n1": "",
+   "n2": "",
+   "n3": "",
+   "n4": "",
+   "n5": ""
+  },
+  "base": "",
+  "effets": [],
+  "effet": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 3000,
+ "folder": null
+}

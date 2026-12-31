@@ -1,0 +1,52 @@
+{
+ "_id": "sFFftBfHS67vo0Nf",
+ "_key": "!items!sFFftBfHS67vo0Nf",
+ "name": "Vol de pouvoir",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "En touchant une autre personne, vous lui arrachez un de ses pouvoirs et l'utilisez comme le vôtre. Vous lui en prenez autant de niveaux que celui de cette Carte, sans dépasser ce qu'elle possède : si votre don est le plus fort, elle le perd tout entier ; sinon, elle n'en perd qu'une part. Vous ne gardez qu'un pouvoir volé : dès que vous tentez d'en voler un autre, réussi ou non, il retourne à sa victime.",
+  "niveaux": {
+   "n1": "Une étincelle du pouvoir de la cible.",
+   "n2": "Assez pour l'affaiblir nettement.",
+   "n3": "La moitié de sa force passe en vous.",
+   "n4": "Vous la laissez presque sans pouvoir.",
+   "n5": "D'un toucher, vous lui prenez tout."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Jusqu'au vol suivant",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "vol"
+  }
+ },
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

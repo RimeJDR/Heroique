@@ -1,0 +1,56 @@
+{
+ "_id": "YrO8mrmlQmNDzn8w",
+ "_key": "!actors!YrO8mrmlQmNDzn8w",
+ "name": "Patron · Sous-chef",
+ "type": "adversaire",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "rang": "souschef",
+  "energie": {
+   "max": 3,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "reserve": 5,
+  "depenseMax": 2,
+  "pointsPouvoir": 3,
+  "actions": {
+   "max": 0,
+   "value": 0
+  },
+  "fort": "",
+  "faible": "",
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "description": "",
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Patron · Sous-chef",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 2000,
+ "folder": null
+}

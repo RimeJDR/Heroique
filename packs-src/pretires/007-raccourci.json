@@ -1,0 +1,246 @@
+{
+ "_id": "ds1htt3NwNbyFFlc",
+ "_key": "!actors!ds1htt3NwNbyFFlc",
+ "name": "Raccourci",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/raccourci.jpg",
+ "system": {
+  "identite": "Sacha Nguyen, 19 ans, non binaire (iel), étudie la géographie",
+  "accroche": "Éclaireur, sauveteur",
+  "concept": "Sorti d'un essai Starline avec six mois de mémoire en moins et la téléportation en plus.",
+  "regard": "Pris pour le Jumper par le public, questionné par la police, nié par Starline.",
+  "caracteristiques": {
+   "coordination": 2,
+   "constitution": 2,
+   "sens": 3,
+   "savoir": 2,
+   "presence": 1
+  },
+  "competences": {
+   "bagarre": 1,
+   "athletisme": 2,
+   "endurance": 1,
+   "precision": 1,
+   "survie": 1,
+   "vigilance": 3,
+   "investigation": 2,
+   "technologie": 1,
+   "erudition": 2,
+   "tactique": 2,
+   "persuasion": 0,
+   "psychologie": 1,
+   "bluff": 0,
+   "discretion": 2,
+   "prestance": 1
+  },
+  "energie": {
+   "max": 6,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 3,
+   "value": 3
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "Retrouver les six mois qu'on m'a pris",
+    "score": 3,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Je dis toujours où je vais avant de disparaître",
+    "score": 1,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "Personne ne reste coincé si je peux l'en sortir",
+    "score": 2,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "FwQ390OZE1uy4HJ8",
+   "_key": "!actors.items!ds1htt3NwNbyFFlc.FwQ390OZE1uy4HJ8",
+   "name": "Issu d'un laboratoire",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Physiologie altérée",
+    "description": "Aucun malus des environnements extrêmes. Perçoit les signatures chimiques et biologiques invisibles."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 1000,
+   "folder": null
+  },
+  {
+   "_id": "lnDRvMVq531fY2Yl",
+   "_key": "!actors.items!ds1htt3NwNbyFFlc.lnDRvMVq531fY2Yl",
+   "name": "Amnésie partielle",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 3,
+    "declencheur": "Sa vie d'avant.",
+    "domaine": "Érudition, rappel de faits, visages liés à son passé.",
+    "description": "Table 2D6 : 12. Brouillard mental : un pan entier de votre vie a été effacé."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 10000,
+   "folder": null
+  },
+  {
+   "_id": "BFocJQD3Ch4S4Av0",
+   "_key": "!actors.items!ds1htt3NwNbyFFlc.BFocJQD3Ch4S4Av0",
+   "name": "Téléportation",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "mouvement",
+    "double": false,
+    "niveau": 2,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous disparaissez d'un endroit et réapparaissez ailleurs, sans traverser l'espace entre les deux. Plus le saut est long, plus il est risqué : un saut raté vous laisse sonné à l'arrivée. Pire, apparaître dans un objet solide vous rejette ailleurs, étourdi pour longtemps. Les maîtres de ce pouvoir se rendent presque n'importe où, sans jamais manquer leur cible.",
+    "niveaux": {
+     "n1": "Quelques mètres, dans un lieu en vue.",
+     "n2": "N'importe où à portée de regard.",
+     "n3": "À l'autre bout de la ville.",
+     "n4": "Vers un lieu connu, à l'autre bout du pays.",
+     "n5": "Presque n'importe où sur un continent."
+    },
+    "portee": "Moyenne, Lointaine au niveau 3",
+    "cibles": "Soi-même",
+    "duree": "",
+    "degats": "",
+    "skin": false,
+    "effets": [
+     {
+      "nom": "Saut raté",
+      "sorte": "etat",
+      "etat": "Étourdi",
+      "cible": "des",
+      "valeur": 1,
+      "parNiveau": false,
+      "quand": "",
+      "duree": "Tour (1)",
+      "passif": false,
+      "niveau": 1
+     }
+    ],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "Pouvoir douloureux",
+     "texte": "Quand le test d'une utilisation de la Carte échoue , le héros subit 1 Blessure directe : ce n'est pas une attaque, aucune Résistance ne s'applique. Elle prend d'abord l'Énergie Utilisée, puis la Disponible."
+    },
+    "contrepartie": {
+     "nom": "Déclenchement réflexe",
+     "texte": "Une fois par Scène, vous utilisez la Carte en Réaction sans payer son coût minimal, même sans Énergie Disponible. Comme tout point obligatoire, le point économisé ne fournit aucun D6. Aucun supplément n'est possible."
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "kzIqGGT5iwcHb1Oh",
+   "_key": "!actors.items!ds1htt3NwNbyFFlc.kzIqGGT5iwcHb1Oh",
+   "name": "Sens du danger",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "perception",
+    "double": false,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous sentez le danger un instant avant qu'il ne frappe. Un frisson vous avertit de l'embuscade, du tireur sur le toit, du piège sous vos pieds. En combat, cet instinct guide vos esquives : il devient très difficile de vous toucher, car vous êtes déjà ailleurs quand le coup arrive. On ne vous prend presque jamais par surprise.",
+    "niveaux": {
+     "n1": "Un malaise vague, juste avant le coup.",
+     "n2": "Vous sentez d'où vient la menace.",
+     "n3": "Les embuscades ne vous surprennent plus.",
+     "n4": "Vous esquivez les balles avant le tir.",
+     "n5": "Le danger ne vous prend jamais de court."
+    },
+    "portee": "Contact",
+    "cibles": "Soi-même",
+    "duree": "Permanent",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Raccourci",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/raccourci.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

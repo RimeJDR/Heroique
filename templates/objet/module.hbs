@@ -1,0 +1,7 @@
+<div class="hq-page" style="--c:{{couleur}}">
+  <header class="hq-entete-objet"><input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom du Module" aria-label="Nom du Module"><div class="hq-types"><span class="hq-label clair">Module du Quartier Général · 10 XP de la réserve commune</span></div>{{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>
+  <div class="hq-panneau-corps plein">
+    <label class="hq-champ"><span class="hq-label">Effet en jeu</span><textarea class="hq-texte" name="system.effet" rows="4" placeholder="Ce que le Module apporte au groupe.">{{source.effet}}</textarea></label>
+    <label class="hq-champ"><span class="hq-label">Description</span><textarea class="hq-texte" name="system.description" rows="6" placeholder="À quoi il ressemble dans le QG.">{{source.description}}</textarea></label>
+  </div>
+</div>

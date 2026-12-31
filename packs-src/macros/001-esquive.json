@@ -1,0 +1,16 @@
+{
+ "_id": "p6zTZqLkgKpXHhiY",
+ "_key": "!macros!p6zTZqLkgKpXHhiY",
+ "name": "Esquive",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/wing.svg",
+ "command": "game.heroique.macros.reaction(\"esquive\");",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

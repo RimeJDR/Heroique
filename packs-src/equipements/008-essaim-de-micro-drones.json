@@ -1,0 +1,69 @@
+{
+ "_id": "0RkNaooeJmnHAStm",
+ "_key": "!items!0RkNaooeJmnHAStm",
+ "name": "Essaim de micro-drones",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "gadget",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Un drone veille sur vous, même quand vous dormez. +1D6 pour repérer une embuscade.",
+  "niveaux": {
+   "n1": "Éclaireur. Action Tierce : Vous voyez et entendez par un drone jusqu'à portée Lointaine.",
+   "n2": "Coursier. Action Tierce : Un drone porte ou rapporte un objet qui tient dans la main.",
+   "n3": "Nuée. Essaim complet. Action Physique : La cible harcelée est Désorientée.",
+   "n4": "Relais. Antenne. Action Tierce : Vos alliés et vous voyez et parlez les uns par les autres.",
+   "n5": "Ruche. Action Physique : Les adversaires d'une zone Proche sont Désorientés."
+  },
+  "base": "Lointaine · Technologie + Sens · illimité",
+  "effet": "",
+  "description": "Une poignée de drones gros comme des guêpes, rangés dans un étui de ceinture.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour repérer une embuscade",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Nuée",
+    "sorte": "etat",
+    "etat": "Désorienté",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Ruche",
+    "sorte": "etat",
+    "etat": "Désorienté",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "58RjIyCKvPuUUFao"
+}

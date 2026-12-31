@@ -1,0 +1,18 @@
+{
+ "_id": "rGFpygEqceEOcJeE",
+ "_key": "!items!rGFpygEqceEOcJeE",
+ "name": "Frappe de légende",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "À la fin du tour d'un héros",
+  "description": "Une attaque avec sa réserve moyenne, sans Énergie."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

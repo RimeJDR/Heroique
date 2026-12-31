@@ -1,0 +1,17 @@
+{
+ "_id": "WRuRHJ2ADHfKxKpx",
+ "_key": "!items!WRuRHJ2ADHfKxKpx",
+ "name": "Puissance brute",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 3. Une fois par test utilisant la Carte, si vous investissez au moins 1 Énergie au-delà du coût minimal, vous gagnez +1 réussite automatique . L'Énergie d'une option est dépensée, pas investie : elle ne compte pas."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

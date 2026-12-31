@@ -1,0 +1,18 @@
+{
+ "_id": "wZBLzHNq0lsmoCq2",
+ "_key": "!items!wZBLzHNq0lsmoCq2",
+ "name": "Cellule de Confinement Haute Sécurité",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Elle permet de détenir un Super-vilain ou un spécimen dangereux pour l'interroger. Ses pouvoirs y sont neutralisés.",
+  "description": "Table 2D6 : 8. Prison renforcée (champ de force, neutraliseurs, alliages denses)."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 6000,
+ "folder": null
+}

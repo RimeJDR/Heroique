@@ -1,0 +1,73 @@
+{
+ "_id": "uHVl6ixmheYnINi4",
+ "_key": "!items!uHVl6ixmheYnINi4",
+ "name": "Régénération",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "defense",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre corps se répare de lui-même, à une vitesse anormale. Les coupures se referment sous vos yeux, les os se ressoudent, l'épuisement s'efface. Plus votre pouvoir grandit, plus la guérison est rapide : d'abord d'un jour à l'autre, puis d'une Scène à l'autre, et enfin au cœur même du combat. Chaque Blessure guérie redevient de l'Énergie Utilisée.",
+  "niveaux": {
+   "n1": "Une Blessure de plus guérie chaque jour.",
+   "n2": "Une Blessure guérie par Scène.",
+   "n3": "Une Blessure tous les deux tours.",
+   "n4": "Une Blessure à chaque tour.",
+   "n5": "Deux Blessures à chaque tour."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "soin",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "À chaque tour",
+    "sorte": "soin",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 2,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": false,
+    "niveau": 5
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "7krunhhYU8Dc53tZ"
+}

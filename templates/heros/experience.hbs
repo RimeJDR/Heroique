@@ -1,0 +1,41 @@
+<section class="tab hq-onglet {{tabs.experience.cssClass}}" data-group="fiche" data-tab="experience">
+  <div class="hq-colonnes">
+    <div class="hq-colonne">
+      <div class="hq-panneau" style="--c:#3DB54A">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-bolt"></i><h3>Ressources</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          <label class="hq-resistance"><span><b>Énergie</b><span class="hq-aide">Le nombre de jetons du héros</span></span><input type="number" name="system.energie.max" value="{{source.energie.max}}" min="0" max="12"></label>
+          <label class="hq-resistance"><span><b>Audace</b><span class="hq-aide">Plafond par tour et stock de Points d'Audace</span></span><input type="number" name="system.audace.max" value="{{source.audace.max}}" min="0" max="9"></label>
+        </div>
+      </div>
+      <div class="hq-panneau" style="--c:#FFD21F">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-arrow-trend-up"></i><h3>Expérience</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          <label class="hq-resistance"><span><b>XP à dépenser</b>{{#unless mj}}<span class="hq-aide">Donnés par le MJ, dépensés par le joueur</span>{{/unless}}</span><input type="number" name="system.xp.disponible" value="{{source.xp.disponible}}" min="0"></label>
+          <div class="hq-bloc-marge"><button type="button" class="hq-bouton jaune" data-action="acheter">Dépenser des XP</button></div>
+          <label class="hq-resistance"><span><b>XP gagnés en tout</b></span><input type="number" name="system.xp.total" value="{{source.xp.total}}" min="0"></label>
+          <div class="hq-bloc-marge"><span class="hq-label">Journal des achats</span><textarea class="hq-texte" name="system.xp.journal" rows="5" placeholder="Scénario 1 : Précision 3 (6 XP)…">{{source.xp.journal}}</textarea></div>
+        </div>
+      </div>
+    </div>
+    <div class="hq-colonne">
+      <div class="hq-panneau" style="--c:#8E44AD">
+        <div class="hq-panneau-tete"><i class="fa-solid fa-coins"></i><h3>Coûts en XP</h3></div>
+        <div class="hq-panneau-corps sans-marge">
+          <div class="hq-cout"><span>Compétence</span><b>2 × niveau visé</b></div>
+          <div class="hq-cout"><span>Caractéristique</span><b>3 × niveau visé</b></div>
+          <div class="hq-cout"><span>Niveau de Carte</span><b>2 × niveau visé</b></div>
+          <div class="hq-cout"><span>Niveau de Carte double</span><b>4 × niveau visé</b></div>
+          <div class="hq-cout"><span>Nouvelle Carte</span><b>8</b></div>
+          <div class="hq-cout"><span>Nouvelle Carte double</span><b>16</b></div>
+          <div class="hq-cout"><span>Coup spécial</span><b>5</b></div>
+          <div class="hq-cout"><span>Énergie +1</span><b>10</b></div>
+          <div class="hq-cout"><span>Audace +1</span><b>8</b></div>
+          <div class="hq-cout"><span>Nouvel Équipement</span><b>6</b></div>
+          <div class="hq-cout"><span>Équipement, niveaux 2 à 5</span><b>1, 3, 5, 7</b></div>
+          <div class="hq-cout"><span>Module de QG, réserve commune</span><b>10</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

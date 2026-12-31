@@ -1,0 +1,7 @@
+<div class="hq-page" style="--c:{{couleur}}">
+  <header class="hq-entete-objet"><input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom de la Balafre" aria-label="Nom de la Balafre"><div class="hq-types"><span class="hq-label clair">Balafre · −1 à une Caractéristique</span></div>{{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>
+  <div class="hq-panneau-corps plein">
+    <label class="hq-champ"><span class="hq-label">Caractéristique touchée</span><select name="system.caracteristique">{{#each caracteristiques}}<option value="{{cle}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select></label>
+    <label class="hq-champ"><span class="hq-label">Comment elle est arrivée</span><textarea class="hq-texte" name="system.description" rows="6" placeholder="Soin entre deux scénarios : Infirmerie (origine ordinaire) ou Sanctuaire Occulte (pouvoir ou magie).">{{source.description}}</textarea></label>
+  </div>
+</div>

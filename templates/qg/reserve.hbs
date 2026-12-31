@@ -1,0 +1,15 @@
+<section class="tab hq-onglet {{tabs.reserve.cssClass}}" data-group="fiche" data-tab="reserve">
+  <div class="hq-panneau" style="--c:#FFD21F">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-coins"></i><h3>Réserve commune</h3></div>
+    <div class="hq-panneau-corps sans-marge">
+      <label class="hq-resistance"><span><b>XP de la réserve</b><span class="hq-aide">Chaque joueur y verse des XP depuis sa fiche : onglet Expérience, « Dépenser des XP ».</span></span><input type="number" name="system.reserve" value="{{source.reserve}}" min="0"></label>
+      <div class="hq-bloc-marge"><span class="hq-label">Versements</span>
+        {{#each versements}}<div class="hq-versement">{{this}}</div>{{else}}<p class="hq-vide">Aucun versement pour l'instant.</p>{{/each}}
+      </div>
+    </div>
+  </div>
+  <div class="hq-panneau" style="--c:#FF9F1C">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-note-sticky"></i><h3>Notes</h3></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.notes" rows="10" placeholder="Qui a versé quoi, ce que le groupe veut acheter ensuite.">{{source.notes}}</textarea></div>
+  </div>
+</section>

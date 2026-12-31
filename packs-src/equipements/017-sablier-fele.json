@@ -1,0 +1,57 @@
+{
+ "_id": "By8vMTcAlDJxY0pV",
+ "_key": "!items!By8vMTcAlDJxY0pV",
+ "name": "Sablier fêlé",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "relique",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous savez toujours l'heure exacte. +1D6 pour dater un objet, une trace ou une blessure.",
+  "niveaux": {
+   "n1": "Grain suspendu. Réaction : Un objet qui tombe ou se brise reste figé jusqu'à votre prochain tour.",
+   "n2": "Rite du reflux. Action de Pouvoir : Un objet non magique brisé depuis moins d'une minute redevient intact.",
+   "n3": "Rite de l'arrêt. Action de Pouvoir : Une cible Proche est Paralysée, Tour (1).",
+   "n4": "Rite du sursis. Réaction, une fois par Scène : Vous annulez une Blessure qu'un allié vient de subir.",
+   "n5": "Rite du dernier grain. À la fin de votre tour, une fois par Séance : Vous le rejouez entièrement."
+  },
+  "base": "Proche · Érudition + Savoir · illimité",
+  "effet": "",
+  "description": "Un sablier de cuivre fendu. Son sable coule parfois vers le haut.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour dater un objet, une trace ou une blessure",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Rite de l'arrêt",
+    "sorte": "etat",
+    "etat": "Paralysé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "nCzNPhphVHsNz8Yk"
+}

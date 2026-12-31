@@ -1,0 +1,48 @@
+{
+ "_id": "e7w2PlMGxcKu9Xgk",
+ "_key": "!items!e7w2PlMGxcKu9Xgk",
+ "name": "Contrôle des animaux",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous parlez aux animaux et ils vous obéissent. D'une seule pensée, vous commandez à tous ceux d'une espèce choisie qui sont en vue : oiseaux, insectes, mammifères, reptiles ou animaux marins. Les bêtes à forte volonté vous résistent davantage. Si vous vous limitez à un seul type d'animal, votre emprise sur lui est encore plus grande.",
+  "niveaux": {
+   "n1": "Un animal docile, une bête familière.",
+   "n2": "Une meute, une volée d'oiseaux.",
+   "n3": "Des dizaines de bêtes à la fois.",
+   "n4": "Un essaim, un troupeau entier.",
+   "n5": "Toute la faune d'une ville se lève."
+  },
+  "portee": "Moyenne",
+  "cibles": "Plusieurs cibles d'office",
+  "duree": "Scène",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

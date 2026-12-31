@@ -1,0 +1,48 @@
+{
+ "_id": "FFjAD2PIR1PQhSgR",
+ "_key": "!items!FFjAD2PIR1PQhSgR",
+ "name": "Perception extrasensorielle",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous percevez des lieux lointains comme si vous y étiez : vous voyez, entendez et sentez ce qui s'y passe, sans quitter votre place. Plus le lieu vous est inconnu, plus la vision est floue. Certains endroits sont protégés contre ces regards, et il faut forcer leur écran. Si votre don se limite à un seul sens, la vue ou l'ouïe, il gagne en netteté.",
+  "niveaux": {
+   "n1": "La pièce voisine, à travers les murs.",
+   "n2": "Un bâtiment entier.",
+   "n3": "N'importe quel recoin du quartier.",
+   "n4": "N'importe quel lieu connu de la ville.",
+   "n5": "Même les dimensions voisines de la nôtre."
+  },
+  "portee": "Lointaine",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous êtes concentré",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

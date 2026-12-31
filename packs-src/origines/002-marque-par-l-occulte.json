@@ -1,0 +1,18 @@
+{
+ "_id": "o9LoG7tdSvn8UlXz",
+ "_key": "!items!o9LoG7tdSvn8UlXz",
+ "name": "Marqué par l'occulte",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Sens du Voile",
+  "description": "Table 2D6 : 4. Ceux qui ont touché des forces mystiques, des reliques maudites ou des pactes obscurs. Vous décelez d'un regard la magie, les reliques antiques, les malédictions et les mensonges teintés de surnaturel. Vous pouvez dialoguer avec les entités résiduelles et lire les résidus émotionnels des objets anciens."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

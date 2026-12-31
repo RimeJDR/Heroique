@@ -1,0 +1,233 @@
+{
+ "_id": "SqselbbjSMOLu0J2",
+ "_key": "!actors!SqselbbjSMOLu0J2",
+ "name": "Dérapage",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/derapage.jpg",
+ "system": {
+  "identite": "Leo Tanaka-Hughes, 15 ans, lycéen, stagiaire à l'agence",
+  "accroche": "Frappeur mobile",
+  "concept": "Lycéen sans mutation qui a construit ses patins à sustentation dans le garage familial.",
+  "regard": "Adoré des gamins, raccompagné par la police, surveillé par son principal adjoint.",
+  "caracteristiques": {
+   "coordination": 3,
+   "constitution": 2,
+   "sens": 1,
+   "savoir": 3,
+   "presence": 1
+  },
+  "competences": {
+   "bagarre": 2,
+   "athletisme": 3,
+   "endurance": 0,
+   "precision": 1,
+   "survie": 0,
+   "vigilance": 2,
+   "investigation": 0,
+   "technologie": 3,
+   "erudition": 1,
+   "tactique": 2,
+   "persuasion": 1,
+   "psychologie": 1,
+   "bluff": 2,
+   "discretion": 1,
+   "prestance": 1
+  },
+  "energie": {
+   "max": 6,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 3,
+   "value": 3
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "Prouver que le génie vaut bien une mutation",
+    "score": 3,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Je suis le plus rapide, donc j'arrive le premier pour les autres",
+    "score": 2,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "Personne ne devrait payer une agence pour être secouru",
+    "score": 1,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "tJtXVSUeLhiqZzoe",
+   "_key": "!actors.items!SqselbbjSMOLu0J2.tJtXVSUeLhiqZzoe",
+   "name": "Rescapé du bitume et des pistes",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Instinct de survie",
+    "description": "Répare, pilote ou improvise un véhicule avec n'importe quelle ferraille. Trouve toujours abri et vivres."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 6000,
+   "folder": null
+  },
+  {
+   "_id": "6odk9Noa0KuhjHhN",
+   "_key": "!actors.items!SqselbbjSMOLu0J2.6odk9Noa0KuhjHhN",
+   "name": "Némésis civile",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 1,
+    "declencheur": "Dès qu'il sollicite son entourage.",
+    "domaine": "Alliés, services officiels, contacts.",
+    "description": "Table 2D6 : 7. Le Caillou dans la chaussure : une personne influente s'acharne à détruire votre réputation."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 5000,
+   "folder": null
+  },
+  {
+   "_id": "HvSMcTB6mIcnNR1E",
+   "_key": "!actors.items!SqselbbjSMOLu0J2.HvSMcTB6mIcnNR1E",
+   "name": "Super-vitesse",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "mouvement",
+    "double": false,
+    "niveau": 2,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous vous déplacez à une vitesse surhumaine. Le monde ralentit autour de vous : vous traversez la rue avant que la voiture ne passe, esquivez les coups qu'on vous porte et faites en un instant ce qui prend des minutes aux autres. Avec l'expérience, vous courez sur les murs et sur l'eau, et le souffle de votre course balaie ce qui vous entoure.",
+    "niveaux": {
+     "n1": "L'allure d'un sprinteur olympique.",
+     "n2": "L'allure d'une voiture en ville.",
+     "n3": "Plus vite qu'une voiture sur l'autoroute.",
+     "n4": "La vitesse de l'éclair.",
+     "n5": "Le mur du son."
+    },
+    "portee": "Moyenne, Lointaine au niveau 3",
+    "cibles": "Soi-même",
+    "duree": "",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "Composante matérielle (ses patins)",
+     "texte": "Il faut un objet précis pour canaliser le pouvoir. Il ne compte pas dans la limite de 2 Équipements, mais peut être arraché (test en opposition). Sans lui, la Carte est inutilisable."
+    },
+    "contrepartie": {
+     "nom": "Économie d'énergie",
+     "texte": "Une fois par tour actif, une utilisation de la Carte s'effectue sans payer son point obligatoire. Ce point gratuit ne compte pas dans le Plafond d'Audace. L'Énergie investie en plus fonctionne normalement (+1D6 chacune)."
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "FSPRZ5TbiGOx8HSG",
+   "_key": "!actors.items!SqselbbjSMOLu0J2.FSPRZ5TbiGOx8HSG",
+   "name": "Attaque rapide",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "attaque",
+    "double": false,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous frappez à une vitesse prodigieuse : vous portez un coup de plus par niveau de cette Carte, là où les autres n'en portent qu'un. Chaque coup se résout séparément et coûte une Énergie : un enchaînement de poings, une rafale de lames, une volée de projectiles. À haut niveau, c'est une tempête de coups impossible à suivre des yeux.",
+    "niveaux": {
+     "n1": "Un double coup, sec et précis.",
+     "n2": "Une rafale de trois frappes.",
+     "n3": "Un enchaînement trop rapide pour l'œil.",
+     "n4": "Cinq coups en un battement de cœur.",
+     "n5": "Une tempête de coups sans aucune faille."
+    },
+    "portee": "Contact",
+    "cibles": "Une cible",
+    "duree": "Instantanée",
+    "degats": "Selon l'arme",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Dérapage",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/derapage.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 6000,
+ "folder": null
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "eUbfBS0f1Mw8XPdN",
+ "_key": "!items!eUbfBS0f1Mw8XPdN",
+ "name": "Alter-ego",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": true,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous pouvez devenir quelqu'un d'autre, avec sa propre fiche, créée comme celle d'un héros, mais sans Équipement et avec un seul pouvoir, au niveau 1. À chaque niveau de cette Carte, votre alter-ego monte ce pouvoir ou en gagne un autre, et reçoit le point de Compétence ou de Caractéristique indiqué ci-dessous. Il n'y a qu'une seule vie pour vous deux. Le niveau dit aussi combien de temps dure la transformation.",
+  "niveaux": {
+   "n1": "Un tour · +1 en Compétence.",
+   "n2": "Jusqu'au premier dégât · +1 en Compétence.",
+   "n3": "Toute la Scène · +1 en Caractéristique.",
+   "n4": "Une journée · +1 en Compétence.",
+   "n5": "Toute la Séance · +1 en Compétence."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Selon le niveau",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

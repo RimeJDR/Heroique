@@ -1,0 +1,18 @@
+{
+ "_id": "XBc9cwQxep1rRIaH",
+ "_key": "!items!XBc9cwQxep1rRIaH",
+ "name": "Issu de l'appareil d'État",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Habilitation Secret-Défense",
+  "description": "Table 2D6 : 7. Soldats d'élite, agents de programmes gouvernementaux. Fausse identité officielle parfaite et accréditation active. Vous réquisitionnez du matériel civil d'intervention (véhicules, badges, dossiers) et obtenez la coopération des forces de sécurité régulières."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "Y0odRItLabo8cim6",
+ "_key": "!items!Y0odRItLabo8cim6",
+ "name": "Lanterne des morts",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "relique",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "La flamme s'allume seule près d'un mort ou d'un lieu hanté. +1D6 pour résister à l'État Terrorisé.",
+  "niveaux": {
+   "n1": "Rite du passeur. Action de Pouvoir : Sa lumière révèle les êtres invisibles ou immatériels Proches.",
+   "n2": "Dernier écho. Action de Pouvoir : L'ombre d'un mort répond à une question, par oui ou par non.",
+   "n3": "Rite de veille. Action de Pouvoir : Laissée dans un lieu, elle vous montre ce qui s'y passe.",
+   "n4": "Rite d'effroi. Action de Pouvoir : Ceux qui voient la flamme sont Terrorisés, Tour (1).",
+   "n5": "Rite du retour. Action de Pouvoir, une fois par Séance : Un mort récent parle et agit une Scène."
+  },
+  "base": "Proche · Érudition + Savoir · illimité",
+  "effet": "",
+  "description": "Une lanterne de bronze sans mèche. Sa flamme bleue ne s'allume qu'auprès des disparus.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour résister à l'État Terrorisé",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Rite d'effroi",
+    "sorte": "etat",
+    "etat": "Terrorisé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 4
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "nCzNPhphVHsNz8Yk"
+}

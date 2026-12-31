@@ -1,0 +1,57 @@
+{
+ "_id": "DcBuvTiod56KkStJ",
+ "_key": "!items!DcBuvTiod56KkStJ",
+ "name": "Clef d'os",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "relique",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous ouvrez sans test toute serrure ordinaire. +1D6 pour trouver un passage caché.",
+  "niveaux": {
+   "n1": "Porte close. Action de Pouvoir : La dernière porte que vous fermez ne s'ouvre plus que pour vous.",
+   "n2": "Rite du verrou. Action de Pouvoir : Vous scellez la bouche, les yeux ou une main d'une cible, Tour (1).",
+   "n3": "Rite du coffre. Action de Pouvoir : La clef ouvre ce qui n'a pas de serrure, comme un coffre soudé.",
+   "n4": "Rite du seuil. Action de Pouvoir : Cette porte donne sur une autre, ouverte avec la clef cette Séance.",
+   "n5": "Rite du passage. Action de Pouvoir, une fois par Séance : La porte s'ouvre sur un lieu que vous connaissez."
+  },
+  "base": "Contact · Érudition + Savoir · illimité",
+  "effet": "",
+  "description": "Une clef taillée dans une phalange. Elle entre dans toutes les serrures.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour trouver un passage caché",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Rite du verrou · les yeux",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 2
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "nCzNPhphVHsNz8Yk"
+}

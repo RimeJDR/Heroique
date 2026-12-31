@@ -1,0 +1,48 @@
+{
+ "_id": "8qh8e96ctL3komZ2",
+ "_key": "!items!8qh8e96ctL3komZ2",
+ "name": "Transmutation",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous changez une matière inerte en une autre : le fer en verre, le béton en sable, l'air en eau. Le pouvoir ne touche jamais les êtres vivants et ne crée pas la vie. Il change des objets entiers, pas plus lourds que ce que votre pouvoir pourrait soulever. Votre don a une limite, choisie avec le MJ : toucher obligatoire, effet de dix minutes, petite masse, un seul état de la matière, ou un coût en Énergie.",
+  "niveaux": {
+   "n1": "Un objet léger : une clef, une arme de poing.",
+   "n2": "Une porte, une serrure, un meuble.",
+   "n3": "Une voiture, un mur de briques.",
+   "n4": "Un camion, la façade d'une maison.",
+   "n5": "Un pont, un immeuble entier."
+  },
+  "portee": "Proche",
+  "cibles": "Un objet",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

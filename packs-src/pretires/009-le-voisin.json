@@ -1,0 +1,233 @@
+{
+ "_id": "J1Nu5q7A60b4zTkI",
+ "_key": "!actors!J1Nu5q7A60b4zTkI",
+ "name": "Le Voisin",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/le-voisin.jpg",
+ "system": {
+  "identite": "« Bob Miller », 55 ans en apparence, gérant de laverie",
+  "accroche": "Lutteur, second protecteur",
+  "concept": "Venu de très loin, il s'applique à être l'habitant le plus ordinaire de la rue.",
+  "regard": "Serviable et bizarre pour le quartier, sans passé pour la police, détesté des chiens.",
+  "caracteristiques": {
+   "coordination": 3,
+   "constitution": 3,
+   "sens": 1,
+   "savoir": 2,
+   "presence": 1
+  },
+  "competences": {
+   "bagarre": 3,
+   "athletisme": 2,
+   "endurance": 1,
+   "precision": 1,
+   "survie": 2,
+   "vigilance": 1,
+   "investigation": 0,
+   "technologie": 1,
+   "erudition": 2,
+   "tactique": 1,
+   "persuasion": 1,
+   "psychologie": 1,
+   "bluff": 2,
+   "discretion": 2,
+   "prestance": 0
+  },
+  "energie": {
+   "max": 7,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 2,
+   "value": 2
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "Mériter ma place parmi nous, les humains",
+    "score": 2,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Je garde les secrets des autres comme ils gardent le mien",
+    "score": 1,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "Un bon voisin rend service sans qu'on le lui demande",
+    "score": 3,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "L07I01CqM5rUPgoc",
+   "_key": "!actors.items!J1Nu5q7A60b4zTkI.L07I01CqM5rUPgoc",
+   "name": "Touché par les étoiles",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Savoir cosmique",
+    "description": "Comprend toute langue, tout cryptage alien, toute technologie hors norme. Une question directe au MJ par enquête."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 4000,
+   "folder": null
+  },
+  {
+   "_id": "If2tgXzbkXbAQ9Uv",
+   "_key": "!actors.items!J1Nu5q7A60b4zTkI.If2tgXzbkXbAQ9Uv",
+   "name": "Phobie paralysante (les chiens)",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 3,
+    "declencheur": "Un chien est présent.",
+    "domaine": "Toutes les actions, jusqu'à être en sécurité.",
+    "description": "Table 2D6 : 6. Terreur irrationnelle : une peur panique face à un élément précis (feu, vide, foule)."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 4000,
+   "folder": null
+  },
+  {
+   "_id": "s57pUcDtfUlspZGp",
+   "_key": "!actors.items!J1Nu5q7A60b4zTkI.s57pUcDtfUlspZGp",
+   "name": "Élasticité",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "alteration",
+    "double": false,
+    "niveau": 2,
+    "competence": "",
+    "manifestation": "",
+    "description": "Votre corps s'étire, se tord et se plie comme du caoutchouc. Vos bras atteignent ce qui est hors de portée, vos jambes enjambent les obstacles, et vous vous glissez par les ouvertures les plus étroites. Vous frappez et saisissez à distance, mais ce que vous faites au bout d'un bras étiré reste moins précis que de près. Votre souplesse amortit les chocs et les chutes.",
+    "niveaux": {
+     "n1": "Vos bras s'allongent de quelques mètres.",
+     "n2": "Vous vous glissez sous une porte.",
+     "n3": "Vous enlacez un groupe entier.",
+     "n4": "Vous traversez une rue d'une enjambée.",
+     "n5": "Un corps sans limites de forme ni de portée."
+    },
+    "portee": "Proche",
+    "cibles": "Soi-même",
+    "duree": "Tant que vous le voulez",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "mY6i1FBZcuattOEx",
+   "_key": "!actors.items!J1Nu5q7A60b4zTkI.mY6i1FBZcuattOEx",
+   "name": "Vitalité",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "defense",
+    "double": false,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "Le sommeil.",
+    "description": "Votre corps se passe de ce dont les autres ont besoin pour vivre. Choisissez les besoins que vous ignorez : froid, respiration, nourriture, chaleur, maladies, pression, radiations, sommeil, toxines ou vide. Ce don protège de l'environnement, pas des attaques. Pour survivre dans l'espace, il faut ignorer le froid, la respiration, les radiations et le vide.",
+    "niveaux": {
+     "n1": "Un besoin que vous ignorez.",
+     "n2": "Deux besoins que vous ignorez.",
+     "n3": "Trois besoins que vous ignorez.",
+     "n4": "Quatre : de quoi survivre dans l'espace.",
+     "n5": "Cinq : vous vivez où rien ne vit."
+    },
+    "portee": "Contact",
+    "cibles": "Soi-même",
+    "duree": "Permanent",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Le Voisin",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/le-voisin.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 9000,
+ "folder": null
+}

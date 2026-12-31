@@ -1,0 +1,52 @@
+{
+ "_id": "Vsz7RIQrOW9N4fIE",
+ "_key": "!items!Vsz7RIQrOW9N4fIE",
+ "name": "Duplication de pouvoir",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "En touchant une autre personne, vous copiez ses pouvoirs et les utilisez comme les vôtres, sans rien lui retirer. Vous répartissez entre eux autant de niveaux que celui de cette Carte, comme vous le voulez : tout sur un seul pouvoir, ou un peu sur plusieurs. Une copie ne dépasse jamais le niveau de l'original. Tout s'efface quand vous copiez quelqu'un d'autre, perdez connaissance ou vous endormez.",
+  "niveaux": {
+   "n1": "Une étincelle d'un seul de ses pouvoirs.",
+   "n2": "Un pouvoir modeste, ou deux étincelles.",
+   "n3": "Un vrai pouvoir, ou trois à la fois.",
+   "n4": "Un don presque entier, ou tout un éventail.",
+   "n5": "Un don entier, ou cinq pouvoirs d'un coup."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Jusqu'au sommeil",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "duplication"
+  }
+ },
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

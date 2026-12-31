@@ -1,0 +1,57 @@
+{
+ "_id": "BTnnfEGgCOb0jihw",
+ "_key": "!items!BTnnfEGgCOb0jihw",
+ "name": "Holo-projecteur",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "gadget",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Il affiche plans, visages et lieux qu'il a scannés. +1D6 pour faire diversion.",
+  "niveaux": {
+   "n1": "Leurre. Action Tierce : Un double immobile de vous apparaît. La prochaine attaque qui vous vise ce tour subit −2D6.",
+   "n2": "Masque. Action Tierce : Vous prenez le visage et la silhouette d'une personne scannée.",
+   "n3": "Décor. Matrice large. Action Physique : Une zone Proche change d'aspect, toute la Scène.",
+   "n4": "Troupe. Action Physique : Cinq doubles de vous bougent et parlent, toute la Scène.",
+   "n5": "Voile. Action Physique : Vos alliés Proches et vous devenez Invisibles tant qu'ils ne sortent pas de votre zone, Tour (1)."
+  },
+  "base": "Proche · Bluff + Présence · illimité",
+  "effet": "",
+  "description": "Un galet de verre qui projette des images en relief.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour faire diversion",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Voile",
+    "sorte": "etat",
+    "etat": "Invisible",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "58RjIyCKvPuUUFao"
+}

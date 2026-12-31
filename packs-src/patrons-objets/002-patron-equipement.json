@@ -1,0 +1,36 @@
+{
+ "_id": "jhADFArPnu3FVQE1",
+ "_key": "!items!jhADFArPnu3FVQE1",
+ "name": "Patron · Équipement",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "gadget",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "",
+  "niveaux": {
+   "n1": "",
+   "n2": "",
+   "n3": "",
+   "n4": "",
+   "n5": ""
+  },
+  "base": "",
+  "effets": [],
+  "effet": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 2000,
+ "folder": null
+}

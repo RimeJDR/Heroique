@@ -1,0 +1,17 @@
+{
+ "_id": "wr55uTlDUkx1WTEP",
+ "_key": "!items!wr55uTlDUkx1WTEP",
+ "name": "Synergie héroïque",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 12. Une fois par tour actif, quand vous utilisez la Carte avec succès, un allié gagne +1D6 sur son prochain test, jusqu'à la fin de son prochain tour actif. Un allié ne cumule pas deux Synergies."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 10000,
+ "folder": null
+}

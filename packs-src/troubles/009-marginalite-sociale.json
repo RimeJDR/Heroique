@@ -1,0 +1,20 @@
+{
+ "_id": "9FEX5cUw921qfhol",
+ "_key": "!items!9FEX5cUw921qfhol",
+ "name": "Marginalité sociale",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 3,
+  "declencheur": "Si vous êtes reconnaissable.",
+  "domaine": "Diplomatie, séduction, persuasion face aux milieux aisés, officiels ou bourgeois.",
+  "description": "Table 2D6 : 11. Le Sceau de l'exclusion : votre apparence, votre condition ou votre passé vous excluent de la société « convenable »."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 9000,
+ "folder": null
+}

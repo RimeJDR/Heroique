@@ -1,0 +1,81 @@
+{
+ "_id": "ILJEtnp90SrIbCPF",
+ "_key": "!items!ILJEtnp90SrIbCPF",
+ "name": "Fusée éclairante",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "consommable",
+  "niveau": 1,
+  "porte": true,
+  "usages": 1,
+  "passif": "Elle s'allume même sous l'eau ou dans le vide. +1D6 pour signaler votre position.",
+  "niveaux": {
+   "n1": "Plein jour. Action Tierce : Elle éclaire comme en plein jour jusqu'à portée Lointaine.",
+   "n2": "Formule appel. Au choix : Seuls vos alliés la voient.",
+   "n3": "Formule éclair. Au choix : Ceux qui regardent vers vous sont Aveuglés, Tour (1).",
+   "n4": "Formule incendiaire. Au choix : La cible touchée et ce qui l'entoure sont Enflammés.",
+   "n5": "Formule soleil. Au choix : Ceux à portée Lointaine sont Aveuglés, sauf vos alliés, Tour (1)."
+  },
+  "base": "Lointaine · Précision + Sens · usages : Niveau",
+  "effet": "",
+  "description": "Un tube rouge à tirette, étanche et increvable.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour signaler votre position",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Formule éclair",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Formule incendiaire",
+    "sorte": "etat",
+    "etat": "Enflammé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 4
+   },
+   {
+    "nom": "Formule soleil",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NhAGgnYeQCMrA6ZY"
+}

@@ -1,0 +1,48 @@
+{
+ "_id": "Ym0xzDCsbqzH5JCC",
+ "_key": "!items!Ym0xzDCsbqzH5JCC",
+ "name": "Frappe",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous possédez une arme naturelle de corps à corps : griffes, épines, lames d'os, poings d'acier ou autre, choisie quand vous acquérez ce pouvoir, comme sa façon de blesser : en écrasant ou en tranchant. Elle fait partie de vous : on ne peut pas vous la prendre, et elle est toujours prête. Plus votre pouvoir grandit, plus vos coups font de dégâts.",
+  "niveaux": {
+   "n1": "Aussi dangereuse qu'un couteau.",
+   "n2": "Comme une hache ou une batte.",
+   "n3": "Elle fend une portière de voiture.",
+   "n4": "Elle déchire le béton et l'acier.",
+   "n5": "Rien ne résiste à vos coups."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Physiques",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

@@ -1,0 +1,17 @@
+{
+ "_id": "jNNWuBTH4I3v2IAT",
+ "_key": "!items!jNNWuBTH4I3v2IAT",
+ "name": "Affinité d'Audace",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 11. Quand un Point d'Audace ajoute une réussite automatique à un test utilisant la Carte, il en ajoute 2 à la place. Il ne peut pas aussi déclencher une Réussite Exceptionnelle."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 9000,
+ "folder": null
+}

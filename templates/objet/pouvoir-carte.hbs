@@ -1,0 +1,20 @@
+<section class="tab hq-onglet {{tabs.carte.cssClass}}" data-group="fiche" data-tab="carte" style="--c:{{couleur}}">
+  <div class="hq-panneau-corps plein">
+    <div class="hq-niveau" data-champ="system.niveau" data-min="1"><span class="hq-label">Niveau de puissance</span>
+      <span class="hq-pastilles grandes">{{#each pastilles}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="Niveau {{n}}"></button>{{/each}}</span>
+      <span class="hq-niveau-bonus">+{{s.niveau}}D6</span></div>
+    <label class="hq-champ"><span class="hq-label">Manifestation</span><input type="text" name="system.manifestation" value="{{source.manifestation}}" placeholder="La forme que prend le pouvoir chez ce héros : le son, la glace, des ronces…"></label>
+    <label class="hq-champ"><span class="hq-label">Ce que fait le pouvoir</span><textarea class="hq-texte" name="system.description" rows="5" placeholder="Les grandes lignes de la Carte : ce qu'elle permet, ce qu'elle ne permet pas.">{{source.description}}</textarea></label>
+    <div class="hq-trois">
+      <label class="hq-champ"><span class="hq-label">Portée</span><input type="text" name="system.portee" value="{{source.portee}}"></label>
+      <label class="hq-champ"><span class="hq-label">Cibles</span><input type="text" name="system.cibles" value="{{source.cibles}}"></label>
+      <label class="hq-champ"><span class="hq-label">Durée</span><input type="text" name="system.duree" value="{{source.duree}}"></label>
+    </div>
+    <label class="hq-champ"><span class="hq-label">Dégâts, quand il en inflige</span><input type="text" name="system.degats" value="{{source.degats}}" placeholder="Physiques, Énergétiques, Psychiques, au choix…"></label>
+    <label class="hq-champ"><span class="hq-label">Compétence du geste habituel</span><select name="system.competence">{{#each competences}}<option value="{{cle}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select></label>
+    <div class="hq-cases">
+      <label class="hq-case"><input type="checkbox" name="system.double" {{#if source.double}}checked{{/if}}> Pouvoir double : compte pour deux Cartes</label>
+      <label class="hq-case"><input type="checkbox" name="system.skin" {{#if source.skin}}checked{{/if}}> Skin : le pouvoir se voit en permanence</label>
+    </div>
+  </div>
+</section>

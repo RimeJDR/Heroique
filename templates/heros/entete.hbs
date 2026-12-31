@@ -1,0 +1,19 @@
+<header class="hq-entete">
+  <div class="hq-entete-identite">
+    <input class="hq-nom" type="text" name="name" value="{{acteur.name}}" placeholder="Nom de héros" aria-label="Nom de héros">
+    <div class="hq-entete-puces">
+      {{#unless apercu}}<input class="hq-puce-noire" type="text" name="system.identite" value="{{source.identite}}" placeholder="Identité civile, âge" aria-label="Identité civile">{{/unless}}
+      <input class="hq-puce-blanche" type="text" name="system.accroche" value="{{source.accroche}}" placeholder="Rôle en quelques mots" aria-label="Rôle dans l'équipe">
+      {{#unless apercu}}{{#unless validee}}<button type="button" class="hq-puce-verrou" data-action="creation" data-tooltip="Création guidée : les dix étapes, avec le décompte des points"><i class="fa-solid fa-list-check"></i> Création {{creationFaites}}/10</button>{{/unless}}{{/unless}}
+      {{#if mj}}<button type="button" class="hq-puce-verrou {{#if validee}}validee{{/if}}" data-action="valider" data-tooltip="{{#if validee}}Fiche validée : le joueur la joue, ses attributs ne changent plus qu'en dépensant des XP. Un clic la rouvre.{{else}}Fiche ouverte : le joueur la construit librement. Un clic la valide.{{/if}}"><i class="fa-solid {{#if validee}}fa-lock{{else}}fa-lock-open{{/if}}"></i> {{#if validee}}Validée{{else}}Ouverte{{/if}}</button>
+      {{else}}{{#if fige}}{{#unless apercu}}<span class="hq-puce-verrou validee" data-tooltip="Le MJ a validé cette fiche : ses attributs progressent en dépensant des XP, dans l'onglet Expérience."><i class="fa-solid fa-lock"></i> Validée</span>{{/unless}}{{/if}}{{/if}}
+    </div>
+  </div>
+  {{#unless apercu}}
+  <div class="hq-entete-vitaux">
+    <span class="hq-vital"><img src="{{images.energie}}" alt=""><span class="hq-vital-nom">Énergie</span><span class="hq-vital-valeur">{{energie.value}} / {{energie.max}}</span></span>
+    <span class="hq-vital"><img src="{{images.audace}}" alt=""><span class="hq-vital-nom">Audace</span><span class="hq-vital-valeur">{{s.audace.value}} / {{s.audace.max}}</span></span>
+  </div>
+  {{/unless}}
+  <button type="button" class="hq-portrait" data-action="portrait" data-tooltip="Image et jeton : cliquer pour les choisir, ou glisser une image ici" aria-label="Changer l'image de la fiche et celle du jeton"><img src="{{acteur.img}}" alt=""></button>
+</header>

@@ -1,0 +1,18 @@
+{
+ "_id": "5r959Yv206SW0YbE",
+ "_key": "!items!5r959Yv206SW0YbE",
+ "name": "Anormal et marginal",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Empathie des monstres",
+  "description": "Table 2D6 : 12. Monstres de foire et âmes errantes qui ont fait de leur monstruosité une force. Vous réussissez automatiquement vos tests pour décoder les intentions des créatures effrayantes, des parias et des individus rejetés. Là où d'autres voient une menace, vous voyez les faiblesses et les motivations, ce qui permet de négocier quand le combat semblait inévitable."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 10000,
+ "folder": null
+}

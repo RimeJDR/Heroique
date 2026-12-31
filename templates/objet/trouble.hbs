@@ -1,0 +1,10 @@
+<div class="hq-page" style="--c:{{couleur}}">
+  <header class="hq-entete-objet"><input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom du Trouble" aria-label="Nom du Trouble"><div class="hq-types"><span class="hq-label clair">Trouble</span></div>{{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>
+  <div class="hq-panneau-corps plein">
+    <div class="hq-niveau"><span class="hq-label">Malus</span>
+      <span class="hq-puces">{{#each malus}}<button type="button" class="hq-type {{#if choisi}}choisi{{/if}}" data-action="type" data-champ="system.malus" data-valeur="{{n}}">−{{n}}D6</button>{{/each}}</span></div>
+    <label class="hq-champ"><span class="hq-label">Déclencheur</span><input type="text" name="system.declencheur" value="{{source.declencheur}}" placeholder="Dans un lieu fréquenté, face au feu…"></label>
+    <label class="hq-champ"><span class="hq-label">Domaine</span><input type="text" name="system.domaine" value="{{source.domaine}}" placeholder="Les tests qui prennent le malus."></label>
+    <label class="hq-champ"><span class="hq-label">Description</span><textarea class="hq-texte" name="system.description" rows="5" placeholder="Comment le Trouble se joue. Joué avec de vraies complications : 1 XP en fin de scénario.">{{source.description}}</textarea></label>
+  </div>
+</div>

@@ -1,0 +1,246 @@
+{
+ "_id": "xsFjZY1t4D6760Tk",
+ "_key": "!actors!xsFjZY1t4D6760Tk",
+ "name": "Ronce",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/ronce.jpg",
+ "system": {
+  "identite": "Constance Okafor, 78 ans, institutrice retraitée",
+  "accroche": "Contrôleuse de terrain",
+  "concept": "Doyenne du jardin partagé et sorcière de famille : là où elle passe, les pelouses se referment.",
+  "regard": "« Mamie Ronce » pour le quartier, une vieille dame pour la police.",
+  "caracteristiques": {
+   "coordination": 1,
+   "constitution": 2,
+   "sens": 2,
+   "savoir": 2,
+   "presence": 3
+  },
+  "competences": {
+   "bagarre": 0,
+   "athletisme": 1,
+   "endurance": 2,
+   "precision": 0,
+   "survie": 3,
+   "vigilance": 1,
+   "investigation": 1,
+   "technologie": 0,
+   "erudition": 3,
+   "tactique": 1,
+   "persuasion": 2,
+   "psychologie": 2,
+   "bluff": 1,
+   "discretion": 0,
+   "prestance": 3
+  },
+  "energie": {
+   "max": 6,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 3,
+   "value": 3
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "Transmettre mon art avant qu'il ne parte avec moi",
+    "score": 1,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Ces jeunes sont sous ma garde, qu'ils le veuillent ou non",
+    "score": 3,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "Un quartier se soigne comme un jardin : on taille, on n'arrache pas",
+    "score": 2,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "SgYb41NuhAdZibRj",
+   "_key": "!actors.items!xsFjZY1t4D6760Tk.SgYb41NuhAdZibRj",
+   "name": "Marqué par l'occulte",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Sens du Voile",
+    "description": "Décèle magie, reliques, malédictions et mensonges surnaturels. Parle aux entités résiduelles, lit les objets anciens."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 2000,
+   "folder": null
+  },
+  {
+   "_id": "73rDnG1vdYk8UhXb",
+   "_key": "!actors.items!xsFjZY1t4D6760Tk.73rDnG1vdYk8UhXb",
+   "name": "Santé défaillante",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 2,
+    "declencheur": "Hors scène d'action.",
+    "domaine": "Résistance physique (fatigue, charges, climat).",
+    "description": "Table 2D6 : 9. Corps fragile : maladie chronique, blessure ancienne, fragilité persistante."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 7000,
+   "folder": null
+  },
+  {
+   "_id": "Q2VbmWCMrHXQRinA",
+   "_key": "!actors.items!xsFjZY1t4D6760Tk.Q2VbmWCMrHXQRinA",
+   "name": "Contrôle des plantes",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "controle",
+    "double": false,
+    "niveau": 2,
+    "competence": "",
+    "manifestation": "",
+    "description": "Les plantes vous obéissent. Herbes, ronces, racines et branches se tordent et s'enroulent à votre volonté pour saisir, frapper ou faire barrage aux attaques. Avec l'expérience, vous les faites aussi pousser en quelques instants, et une cour bétonnée devient une jungle. Votre pouvoir dépend de ce qui pousse autour de vous : dans un désert de béton, il n'a presque rien à saisir.",
+    "niveaux": {
+     "n1": "Les herbes et les ronces d'un jardin.",
+     "n2": "Des branches qui saisissent un homme.",
+     "n3": "Une haie surgit du sol en un instant.",
+     "n4": "Des arbres entiers se lèvent pour vous.",
+     "n5": "Une forêt surgit et engloutit la rue."
+    },
+    "portee": "Moyenne",
+    "cibles": "Une cible",
+    "duree": "Instantanée",
+    "degats": "Physiques",
+    "skin": false,
+    "effets": [
+     {
+      "nom": "Saisir",
+      "sorte": "etat",
+      "etat": "Agrippé",
+      "cible": "des",
+      "valeur": 1,
+      "parNiveau": false,
+      "quand": "",
+      "duree": "Tant que la cause dure",
+      "passif": false,
+      "niveau": 2
+     }
+    ],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "jLZjqeekDEK4TDFC",
+   "_key": "!actors.items!xsFjZY1t4D6760Tk.jLZjqeekDEK4TDFC",
+   "name": "Contrôle des animaux",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "esprit",
+    "double": false,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "Les oiseaux.",
+    "description": "Vous parlez aux animaux et ils vous obéissent. D'une seule pensée, vous commandez à tous ceux d'une espèce choisie qui sont en vue : oiseaux, insectes, mammifères, reptiles ou animaux marins. Les bêtes à forte volonté vous résistent davantage. Si vous vous limitez à un seul type d'animal, votre emprise sur lui est encore plus grande.",
+    "niveaux": {
+     "n1": "Un animal docile, une bête familière.",
+     "n2": "Une meute, une volée d'oiseaux.",
+     "n3": "Des dizaines de bêtes à la fois.",
+     "n4": "Un essaim, un troupeau entier.",
+     "n5": "Toute la faune d'une ville se lève."
+    },
+    "portee": "Moyenne",
+    "cibles": "Plusieurs cibles d'office",
+    "duree": "Scène",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Ronce",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/ronce.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

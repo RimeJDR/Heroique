@@ -1,0 +1,48 @@
+{
+ "_id": "K6uQ5OmEV7glY5xN",
+ "_key": "!items!K6uQ5OmEV7glY5xN",
+ "name": "Interface",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous vous connectez par l'esprit aux ordinateurs et aux réseaux en vue. Vous lisez leurs données, les commandez et les pliez à vos besoins, plus vite que n'importe quel pirate. Face à une machine douée de conscience, comme un robot ou une intelligence artificielle, vous lui parlez d'esprit à esprit, comme le ferait un télépathe.",
+  "niveaux": {
+   "n1": "Un téléphone, un terminal simple.",
+   "n2": "Le réseau d'un immeuble.",
+   "n3": "Les systèmes protégés d'une entreprise.",
+   "n4": "Les serveurs militaires et bancaires.",
+   "n5": "Les réseaux du monde entier."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une machine",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

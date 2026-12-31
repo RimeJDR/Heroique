@@ -1,0 +1,69 @@
+{
+ "_id": "GNWGgXfy9svAQVRE",
+ "_key": "!items!GNWGgXfy9svAQVRE",
+ "name": "Charge de brèche",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "consommable",
+  "niveau": 1,
+  "porte": true,
+  "usages": 1,
+  "passif": "Elle colle à toute surface et n'explose qu'à votre ordre. +1D6 pour juger la solidité d'un mur.",
+  "niveaux": {
+   "n1": "Brèche. Action Physique : Elle ouvre un passage à taille d'homme dans un mur.",
+   "n2": "Charge sourde. Au choix : La brèche est découpée sans bruit ni éclat.",
+   "n3": "Charge de souffle. Au choix : Elle n'ouvre pas de brèche. Ceux d'une zone Proche sont À terre et Assourdis.",
+   "n4": "Charge dirigée. Au choix : Elle perce une porte blindée ou la coque d'un véhicule.",
+   "n5": "Charge d'effondrement. Au choix : Un étage, un pont ou un tunnel s'écroule."
+  },
+  "base": "Contact · Technologie + Savoir · usages : Niveau",
+  "effet": "",
+  "description": "Un pain d'explosif gris et son détonateur à pouce.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour juger la solidité d'un mur",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Charge de souffle",
+    "sorte": "etat",
+    "etat": "Assourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Charge de souffle",
+    "sorte": "etat",
+    "etat": "À terre",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 3
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NhAGgnYeQCMrA6ZY"
+}

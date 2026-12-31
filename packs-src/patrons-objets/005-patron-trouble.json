@@ -1,0 +1,24 @@
+{
+ "_id": "9RDYh7U9KysOha8w",
+ "_key": "!items!9RDYh7U9KysOha8w",
+ "name": "Patron · Trouble",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 1,
+  "declencheur": "",
+  "domaine": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 5000,
+ "folder": null
+}

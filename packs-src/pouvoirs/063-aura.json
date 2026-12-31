@@ -1,0 +1,52 @@
+{
+ "_id": "gWHCJLYcAR7CFU8v",
+ "_key": "!items!gWHCJLYcAR7CFU8v",
+ "name": "Aura",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous vous entourez d'un effet qui blesse tout ce qui vous touche : flammes, énergie crépitante, épines ou acide qui suinte, choisi quand vous acquérez ce pouvoir. Quiconque vous touche, qu'il vous frappe ou que vous le saisissiez, subit autant de D6 de dégâts que le niveau de cette Carte, du type de votre aura. Son arme peut aussi en souffrir.",
+  "niveaux": {
+   "n1": "Une brûlure, une piqûre douloureuse.",
+   "n2": "De quoi faire lâcher prise à un homme.",
+   "n3": "Personne n'ose plus vous toucher.",
+   "n4": "Les armes fondent ou se brisent sur vous.",
+   "n5": "Une aura qui terrasse les plus forts."
+  },
+  "portee": "Contact",
+  "cibles": "Qui vous touche",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "aura"
+  }
+ },
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

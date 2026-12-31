@@ -1,0 +1,61 @@
+{
+ "_id": "Y5G2GIA5XlE6UxKG",
+ "_key": "!items!Y5G2GIA5XlE6UxKG",
+ "name": "Bouclier mental",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre esprit est une forteresse. Tout pouvoir mental dirigé contre vous perd de sa force en heurtant votre bouclier : télépathie, domination, illusions ou décharges mentales. Les attaques les plus faibles s'y brisent sans effet ; les plus fortes passent encore, mais affaiblies. Vous sentez aussi quand un esprit étranger cherche à forcer vos défenses.",
+  "niveaux": {
+   "n1": "Les suggestions et les tours d'esprit.",
+   "n2": "La lecture de pensées ordinaire.",
+   "n3": "Les dominations et les illusions.",
+   "n4": "Les assauts des télépathes puissants.",
+   "n5": "Un esprit imprenable."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.resolution",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "contre un pouvoir mental",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

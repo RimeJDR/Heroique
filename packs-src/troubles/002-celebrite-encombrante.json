@@ -1,0 +1,20 @@
+{
+ "_id": "UrHK7TyARy81OiRQ",
+ "_key": "!items!UrHK7TyARy81OiRQ",
+ "name": "Célébrité encombrante",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 2,
+  "declencheur": "Dans un lieu fréquenté.",
+  "domaine": "Discrétion sociale, anonymat, déguisement.",
+  "description": "Table 2D6 : 4. Sous le feu des projecteurs : votre identité civile est connue du grand public."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

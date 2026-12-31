@@ -1,0 +1,45 @@
+<section class="tab hq-onglet {{tabs.effets.cssClass}}" data-group="fiche" data-tab="effets" style="--c:{{couleur}}">
+  <div class="hq-panneau-corps plein">
+    <div class="hq-effets">
+      <span class="hq-label">Mécanisme joué par le système</span>
+      <select name="flags.heroique.mecanisme" aria-label="Mécanisme joué par le système">{{#each mecanismes}}<option value="{{cle}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select>
+      <p class="hq-aide">Certaines Cartes ont une règle à elles, que le système joue : dégâts de l'aura, renvoi du Miroir, activations de l'Immunité, coups de l'Attaque rapide, paliers de chance, pouvoir reproduit, copié ou volé. Une Carte de votre cru, ou un « skin », peut reprendre l'un de ces mécanismes.</p>
+    </div>
+    <div class="hq-effets">
+      <span class="hq-label">Les effets que la Carte pose sur une fiche</span>
+      <p class="hq-aide">Un État, l'altération d'une capacité, ou un soin. Coché « Passif », l'effet agit seul sur son porteur ; sinon il se pose d'un clic, sur soi ou sur une cible, pour la durée choisie.</p>
+      {{#each effets}}
+      <div class="hq-effet" data-effet="{{i}}">
+        <div class="hq-effet-ligne">
+          <input type="text" data-champ="nom" value="{{nom}}" placeholder="Nom de l'effet (facultatif)" aria-label="Nom de l'effet">
+          <select data-champ="sorte" aria-label="Sorte d'effet"><option value="etat" {{#if estEtat}}selected{{/if}}>Pose un État</option><option value="alteration" {{#if estAlteration}}selected{{/if}}>Altère une capacité</option><option value="soin" {{#if estSoin}}selected{{/if}}>Soigne des Blessures</option></select>
+          <button type="button" class="hq-croix" data-action="effetRetirer" data-i="{{i}}" aria-label="Retirer cet effet">×</button>
+        </div>
+        <div class="hq-effet-ligne">
+          {{#if estEtat}}
+          <select data-champ="etat" aria-label="État posé">{{#each etats}}<option value="{{nom}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select>
+          {{/if}}
+          {{#if estAlteration}}
+          <select data-champ="cible" aria-label="Capacité altérée">{{#each cibles}}<optgroup label="{{groupe}}">{{#each choix}}<option value="{{cle}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</optgroup>{{/each}}</select>
+          <input type="number" data-champ="valeur" value="{{valeur}}" min="-9" max="9" aria-label="Valeur de l'altération">
+          <label class="hq-case"><input type="checkbox" data-champ="parNiveau" {{#if parNiveau}}checked{{/if}}> × niveau</label>
+          {{/if}}
+          {{#if estSoin}}
+          <label class="hq-case">Blessures soignées <input type="number" data-champ="valeur" value="{{valeur}}" min="1" max="99" aria-label="Blessures soignées"></label>
+          <label class="hq-case"><input type="checkbox" data-champ="parNiveau" {{#if parNiveau}}checked{{/if}}> × niveau</label>
+          <span class="hq-aide en-ligne">99 : toutes les Blessures.</span>
+          {{else}}
+          <select data-champ="duree" aria-label="Durée">{{#each durees}}<option value="{{nom}}" {{#if choisi}}selected{{/if}}>{{nom}}</option>{{/each}}</select>
+          {{/if}}
+        </div>
+        <div class="hq-effet-ligne">
+          {{#if estAlteration}}<input type="text" data-champ="quand" value="{{quand}}" placeholder="Dans quelle situation ? Vide : toujours." aria-label="Situation où l'altération joue">
+          <label class="hq-case"><input type="checkbox" data-champ="passif" {{#if passif}}checked{{/if}}> Passif</label>{{/if}}
+          <label class="hq-case">Dès le niveau <select data-champ="niveau" aria-label="Niveau minimal">{{#each niveaux}}<option value="{{n}}" {{#if choisi}}selected{{/if}}>{{n}}</option>{{/each}}</select></label>
+        </div>
+      </div>
+      {{/each}}
+      <button type="button" class="hq-pointille" data-action="effetAjouter">+ Ajouter un effet</button>
+    </div>
+  </div>
+</section>

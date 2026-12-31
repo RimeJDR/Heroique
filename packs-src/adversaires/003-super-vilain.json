@@ -1,0 +1,52 @@
+{
+ "_id": "NtGCM8RScapRp7Vp",
+ "_key": "!actors!NtGCM8RScapRp7Vp",
+ "name": "Super-vilain",
+ "type": "adversaire",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "rang": "supervilain",
+  "energie": {
+   "max": 7,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "reserve": 9,
+  "depenseMax": 3,
+  "pointsPouvoir": 8,
+  "actions": {
+   "max": 3,
+   "value": 3
+  },
+  "fort": "",
+  "faible": "",
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "description": "C'est le seul adversaire qui peut avoir un Coup spécial, sur une Carte de niveau 3 ou plus, une seule fois par Scène. Trois Actions spéciales par Scène.",
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Super-vilain",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

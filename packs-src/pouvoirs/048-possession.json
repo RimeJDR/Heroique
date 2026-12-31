@@ -1,0 +1,61 @@
+{
+ "_id": "ibYg60RCcrdtXWc4",
+ "_key": "!items!ibYg60RCcrdtXWc4",
+ "name": "Possession",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre esprit entre dans le corps d'une personne en vue et le pilote de l'intérieur, tandis que votre propre corps reste inconscient et immobile. Au moindre dégât qu'il subit, vous y êtes ramené aussitôt. Vous dépensez votre propre Énergie pour agir avec votre hôte. S'il est jeté dans un grand danger, il peut se débattre et vous expulser. Les volontés plus fortes que la vôtre vous restent fermées.",
+  "niveaux": {
+   "n1": "Quelques instants, dans un esprit faible.",
+   "n2": "Une minute, le temps d'un geste.",
+   "n3": "Une Scène entière dans un corps étranger.",
+   "n4": "Des heures, sans que personne ne le voie.",
+   "n5": "Votre corps se fond en lui, puis reparaît."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Tant que vous la tenez",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Hôte possédé",
+    "sorte": "etat",
+    "etat": "Dominé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

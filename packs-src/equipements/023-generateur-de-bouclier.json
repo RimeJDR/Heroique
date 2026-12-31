@@ -1,0 +1,69 @@
+{
+ "_id": "njDmCiJtSMrMpM0Z",
+ "_key": "!items!njDmCiJtSMrMpM0Z",
+ "name": "Générateur de bouclier",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "tenue",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Dissipation 1. +1D6 pour traverser une zone à l'environnement dangereux.",
+  "niveaux": {
+   "n1": "Bulle. Réaction : Protection 2 contre une attaque.",
+   "n2": "Écran. Projecteur. Réaction : La Bulle protège un allié Proche à votre place.",
+   "n3": "Dôme. Émetteur large. La Bulle couvre aussi vos alliés au Contact.",
+   "n4": "Éclatement. Réaction : La Bulle explose. Tous ceux au Contact s'écartent d'un cran.",
+   "n5": "Cage. Polarité inversée. Action Physique : La Bulle enferme une cible Proche, Tour (1)."
+  },
+  "base": "Proche · Technologie + Savoir · illimité",
+  "effet": "",
+  "description": "Un disque de ceinture qui bourdonne et dresse un voile de lumière.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.dissipation",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour traverser une zone à l'environnement dangereux",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Bulle",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 2,
+    "parNiveau": false,
+    "quand": "contre une attaque",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 1
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "tf2QmuojrDxqT6fL"
+}

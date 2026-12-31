@@ -1,0 +1,17 @@
+{
+ "_id": "hqhWQ7G9FcHD2ZU6",
+ "_key": "!items!hqhWQ7G9FcHD2ZU6",
+ "name": "Précision chirurgicale",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 7. Sur un test raté utilisant la Carte, vous relancez un dé . Le nouveau résultat remplace l'ancien."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

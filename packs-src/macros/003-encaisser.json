@@ -1,0 +1,16 @@
+{
+ "_id": "P5oCfXw1mPTT35tl",
+ "_key": "!macros!P5oCfXw1mPTT35tl",
+ "name": "Encaisser",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/mountain.svg",
+ "command": "game.heroique.macros.reaction(\"encaisser\");",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

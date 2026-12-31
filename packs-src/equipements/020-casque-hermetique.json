@@ -1,0 +1,69 @@
+{
+ "_id": "ROnP2iGB1nISoDZJ",
+ "_key": "!items!ROnP2iGB1nISoDZJ",
+ "name": "Casque hermétique",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "tenue",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous respirez dans la fumée, le gaz ou sous l'eau. +1D6 pour résister à une toxine.",
+  "niveaux": {
+   "n1": "Sonar. Action Tierce : Vous percevez les formes simples à travers les murs à portée Proche.",
+   "n2": "Second circuit. Tuyau double. Action Tierce : Un allié au Contact reçoit votre effet passif.",
+   "n3": "Cri. Haut-parleur. Action Physique : Les autres personnes à portée Proche sont Assourdies.",
+   "n4": "Filtre mental. Réaction : Vous affaiblissez un État mental qui vous vise.",
+   "n5": "Déflagration. Amplificateur. Action Physique : Les autres personnes à portée Proche sont Étourdies."
+  },
+  "base": "Proche · Technologie + Sens · illimité",
+  "effet": "",
+  "description": "Un casque intégral à visière miroir, branché sur une réserve d'air.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour résister à une toxine",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Cri",
+    "sorte": "etat",
+    "etat": "Assourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Déflagration",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "tf2QmuojrDxqT6fL"
+}

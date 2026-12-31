@@ -1,0 +1,18 @@
+{
+ "_id": "MXaRAF5c815JtBt1",
+ "_key": "!items!MXaRAF5c815JtBt1",
+ "name": "Appel de renfort",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "À la fin du tour d'un héros",
+  "description": "Une bande de 3 Sbires arrive."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

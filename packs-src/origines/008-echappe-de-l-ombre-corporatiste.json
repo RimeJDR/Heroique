@@ -1,0 +1,18 @@
+{
+ "_id": "AivL0RtKVQ2HTWEL",
+ "_key": "!items!AivL0RtKVQ2HTWEL",
+ "name": "Échappé de l'ombre corporatiste",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Infiltration industrielle",
+  "description": "Table 2D6 : 10. Anciens employés, mercenaires ou pions brisés des mégacorporations. Vous connaissez la structure des complexes sécurisés, leurs protocoles d'évacuation et les failles de leur surveillance. Vous disposez d'identités piratées pour vous faire passer pour un employé, un technicien ou un cadre."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

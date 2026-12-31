@@ -1,0 +1,27 @@
+<section class="tab hq-onglet {{tabs.equipement.cssClass}}" data-group="fiche" data-tab="equipement">
+  <div class="hq-panneau" style="--c:#005870">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-toolbox"></i><h3>Équipement</h3><span class="hq-note">{{portes}} porté sur 2</span></div>
+    <div class="hq-panneau-corps sans-marge">
+      {{#each equipements}}
+      <div class="hq-equipement" data-objet="{{id}}">
+        <span class="hq-etiquette" style="background:{{couleur}};color:#ffffff">{{categorie}}</span>
+        <span class="hq-equipement-texte"><button type="button" class="hq-titre-objet petit" data-action="objetOuvrir">{{nom}}</button>{{#if passif}}<span class="hq-paragraphe"><b>Passif.</b> {{passif}}</span>{{/if}}
+          {{#each actions}}<span class="hq-paragraphe"><b>{{n}}.</b> {{texte}}</span>{{/each}}
+          {{#if base}}<span class="hq-aide">Base : {{base}}</span>{{/if}}{{#if effet}}<span class="hq-paragraphe">{{effet}}</span>{{/if}}
+          {{#if passifs.length}}<div class="hq-encart"><span class="hq-label">Passif, appliqué seul</span>{{#each passifs}}<span class="hq-paragraphe">{{this}}</span>{{/each}}</div>{{/if}}
+          {{#if effets.length}}<div class="hq-poser"><span class="hq-label">Poser un effet</span>{{#each effets}}<button type="button" class="hq-bouton orange" data-action="effet" data-i="{{i}}">{{libelle}}</button>{{/each}}</div>{{/if}}
+          {{#if maintient.length}}<div class="hq-maintient"><span class="hq-label">Maintenu en ce moment</span>{{#each maintient}}<span class="hq-etat">{{qui}} : {{libelle}}<button type="button" data-action="revoquerLoin" data-ref="{{reference}}" data-sorte="{{sorte}}" data-id="{{id}}" data-tooltip="Révoquer" aria-label="Révoquer {{libelle}} sur {{qui}}">×</button></span>{{/each}}</div>{{/if}}
+          {{#if consommable}}<span class="hq-usages" data-champ="system.usages"><span class="hq-label">Usages</span><span class="hq-pastilles">{{#each usages}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="Usage {{n}}"></button>{{/each}}</span></span>{{/if}}</span>
+        <button type="button" class="hq-bouton jaune" data-action="utiliser" data-tooltip="Lancer le jet de cet Équipement">Utiliser</button>
+        <button type="button" class="hq-etiquette blanche" data-action="objetTchat" data-tooltip="Envoyer le texte de l'Équipement dans le tchat" aria-label="Envoyer {{nom}} dans le tchat"><i class="fa-solid fa-comment"></i></button>
+        <span class="hq-rond petit" data-tooltip="Niveau de l'Équipement">{{niveau}}</span>
+        <button type="button" class="hq-etiquette {{#if porte}}jaune{{else}}blanche{{/if}}" data-action="bascule" data-champ="system.porte">{{#if porte}}Porté{{else}}Rangé{{/if}}</button>
+        <button type="button" class="hq-croix" data-action="objetSupprimer" aria-label="Retirer {{nom}}">×</button>
+      </div>
+      {{else}}
+      <p class="hq-vide marge">Aucun Équipement. Glisser ici un Équipement du compendium.</p>
+      {{/each}}
+      <div class="hq-ligne-actions marge"><button type="button" class="hq-pointille" data-action="objetCreer" data-type="equipement">+ Créer un Équipement</button><span class="hq-aide">Deux Équipements portés au plus. Un consommable a autant d'usages que son niveau.</span></div>
+    </div>
+  </div>
+</section>

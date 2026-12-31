@@ -1,0 +1,61 @@
+{
+ "_id": "QuOCHw66p4innAnP",
+ "_key": "!items!QuOCHw66p4innAnP",
+ "name": "Affliction",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre simple toucher transmet un mal fulgurant : un poison qui brûle les veines ou une maladie qui terrasse en quelques instants. La victime subit un dégât à chaque tour, pendant autant de tours que le niveau de cette Carte. Toucher de nouveau une victime déjà atteinte n'ajoute rien : le mal ne se cumule pas. Ceux qui y succombent en gardent parfois des séquelles à vie.",
+  "niveaux": {
+   "n1": "Une nausée, une fièvre légère.",
+   "n2": "Un venin de serpent, une grippe foudroyante.",
+   "n3": "Un poison mortel pour un humain.",
+   "n4": "Une peste qui ronge les surhumains.",
+   "n5": "Un fléau qui abat un super-vilain."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Selon le niveau",
+  "degats": "Physiques",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "etat",
+    "etat": "Empoisonné",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (niveau)",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

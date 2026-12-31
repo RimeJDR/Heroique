@@ -1,0 +1,18 @@
+{
+ "_id": "jepKeSB7ctXcPSuy",
+ "_key": "!items!jepKeSB7ctXcPSuy",
+ "name": "Réseau de Renseignements et Ligne Directe",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "+1D6 aux tests pour rechercher des informations sur une menace, un criminel ou une faction avant une intervention.",
+  "description": "Table 2D6 : 6. Bandes d'urgence, satellites, bases de données, informateurs."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

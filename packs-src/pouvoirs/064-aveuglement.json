@@ -1,0 +1,61 @@
+{
+ "_id": "vHcyxo0yz5iIx2gs",
+ "_key": "!items!vHcyxo0yz5iIx2gs",
+ "name": "Aveuglement",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous projetez un effet qui aveugle votre cible : un éclair soudain, un jet chimique, une gerbe de boue ou de ténèbres. Si vous la touchez, elle ne voit plus rien pendant un moment, d'autant plus long que votre pouvoir est grand. Ceux qui résistent à ce genre d'effet peuvent en atténuer la durée, voire y échapper entièrement.",
+  "niveaux": {
+   "n1": "Un éblouissement, le temps d'une action.",
+   "n2": "Un tour entier dans le noir.",
+   "n3": "Plusieurs tours sans rien voir.",
+   "n4": "Toute une Scène plongée dans le noir.",
+   "n5": "Un éclat qui aveugle tout un groupe."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Selon le niveau",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1) / Tour (1) / Tour (3) / Scène / Scène",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

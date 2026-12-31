@@ -1,0 +1,52 @@
+{
+ "_id": "pciI6EndatF0TRui",
+ "_key": "!items!pciI6EndatF0TRui",
+ "name": "Patron · Pouvoir double",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": true,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "",
+  "niveaux": {
+   "n1": "",
+   "n2": "",
+   "n3": "",
+   "n4": "",
+   "n5": ""
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 1000,
+ "folder": null
+}

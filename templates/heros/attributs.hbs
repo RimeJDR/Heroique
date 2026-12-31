@@ -1,0 +1,32 @@
+<section class="tab hq-onglet {{tabs.attributs.cssClass}}" data-group="fiche" data-tab="attributs">
+  <div class="hq-panneau" style="--c:#19B5E8">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-diagram-project"></i><h3>Caractéristiques et Compétences</h3><span class="hq-note">Un clic sur une Compétence lance le jet</span></div>
+    <div class="hq-panneau-corps">
+      <div class="hq-pentagone">
+        <svg viewBox="0 0 760 620" width="760" height="620" aria-hidden="true">
+          {{#each pentagone.secteurs}}<polygon points="{{points}}" fill="{{couleur}}" fill-opacity=".3"/>{{/each}}
+          {{#each caracs}}<line x1="{{../pentagone.cx}}" y1="{{../pentagone.cy}}" x2="{{rayon.[0]}}" y2="{{rayon.[1]}}" stroke="#111111" stroke-width="1.5" stroke-dasharray="5 4"/>{{/each}}
+          <polygon points="{{pentagone.contour}}" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+          <polygon points="{{pentagone.trace}}" fill="#3850B0" fill-opacity=".45" stroke="#1B2A6B" stroke-width="3.5" stroke-linejoin="round"/>
+        </svg>
+        {{#each caracs}}
+        <label class="hq-carac-badge {{sens}}" style="left:{{x}}px;top:{{y}}px">
+          <input type="number" name="system.caracteristiques.{{cle}}" value="{{valeur}}" min="0" max="6" aria-label="{{nom}}">
+          <span class="hq-etiquette jaune penche">{{nom}}{{#if ecart}} <b class="hq-balafre" data-tooltip="Valeur en jeu modifiée par une Balafre ou une altération">{{ecart}}</b>{{/if}}</span>
+        </label>
+        {{/each}}
+        {{#each branches}}
+        <div class="hq-branche" style="{{pose}};--b:{{couleur}};--e:{{encre}}">
+          <div class="hq-branche-tete">{{nom}}</div>
+          {{#each competences}}
+          <div class="hq-competence" data-champ="system.competences.{{cle}}">
+            <button type="button" class="hq-competence-nom" data-action="jet" data-competence="{{cle}}" data-tooltip="Lancer un jet de {{nom}}">{{nom}}{{#if ecart}} <b class="hq-balafre">{{ecart}}</b>{{/if}}</button>
+            <span class="hq-pastilles">{{#each pastilles}}<button type="button" class="hq-pastille {{#if plein}}plein{{/if}}" data-action="pastille" data-n="{{n}}" aria-label="{{../nom}} {{n}}"></button>{{/each}}</span>
+          </div>
+          {{/each}}
+        </div>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,18 @@
+{
+ "_id": "uhux3GI4OdgJuRGg",
+ "_key": "!items!uhux3GI4OdgJuRGg",
+ "name": "Enfant du miracle ou de la foi",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Aura inspirante",
+  "description": "Table 2D6 : 9. Ceux que porte une croyance absolue ou une anomalie miraculeuse. Les anonymes et les victimes vous font spontanément confiance. Une fois par Scène, vous apaisez une foule en colère, calmez une panique ou poussez un PNJ effrayé à révéler une information cruciale."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

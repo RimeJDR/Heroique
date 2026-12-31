@@ -1,0 +1,18 @@
+{
+ "_id": "hAHSRKNhoopbBdBw",
+ "_key": "!items!hAHSRKNhoopbBdBw",
+ "name": "Issu d'un laboratoire",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Physiologie altérée",
+  "description": "Table 2D6 : 3. Cobayes et sujets d'expériences secrètes. Choisissez deux effets : immunité aux toxines, drogues et maladies conventionnelles ; aucun malus des environnements extrêmes (froid, chaleur, manque d'oxygène) ; perception des signatures chimiques ou biologiques invisibles aux autres."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

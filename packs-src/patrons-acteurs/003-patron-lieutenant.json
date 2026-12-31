@@ -1,0 +1,56 @@
+{
+ "_id": "q9SbRHP1fQTAn0Ex",
+ "_key": "!actors!q9SbRHP1fQTAn0Ex",
+ "name": "Patron · Lieutenant",
+ "type": "adversaire",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "rang": "lieutenant",
+  "energie": {
+   "max": 5,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "reserve": 7,
+  "depenseMax": 3,
+  "pointsPouvoir": 5,
+  "actions": {
+   "max": 1,
+   "value": 1
+  },
+  "fort": "",
+  "faible": "",
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "description": "",
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Patron · Lieutenant",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 3000,
+ "folder": null
+}

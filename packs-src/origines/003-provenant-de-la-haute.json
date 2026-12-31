@@ -1,0 +1,18 @@
+{
+ "_id": "05y5xUKU35TKCwuP",
+ "_key": "!items!05y5xUKU35TKCwuP",
+ "name": "Provenant de la haute",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Crédit illimité et Étiquette",
+  "description": "Table 2D6 : 5. Héritiers et privilégiés. Accès garanti à la haute société, aux galas et aux lieux privés exclusifs, sans éveiller les soupçons. Vous achetez du matériel civil légal ou louez des experts sans compter."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

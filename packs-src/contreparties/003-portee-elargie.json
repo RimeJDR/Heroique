@@ -1,0 +1,17 @@
+{
+ "_id": "AJ6mIbVNRAiuLL9T",
+ "_key": "!items!AJ6mIbVNRAiuLL9T",
+ "name": "Portée élargie",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 5. La portée de base de la Carte augmente d'un cran de façon permanente (Lointaine maximum). L'option Étendre la portée s'y ajoute."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null
+}

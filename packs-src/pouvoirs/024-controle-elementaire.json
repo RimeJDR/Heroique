@@ -1,0 +1,48 @@
+{
+ "_id": "IhIWj22Qc89o3UR6",
+ "_key": "!items!IhIWj22Qc89o3UR6",
+ "name": "Contrôle élémentaire",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous maîtrisez un élément choisi quand vous acquérez ce pouvoir : air, ténèbres, terre, électricité, feu, gravité, lumière, magnétisme, radiations, son, eau ou météo. Il vous faut une source à manipuler. Choisissez deux usages parmi attaquer, créer, défendre, détecter, déplacer et modeler ; chaque niveau au-delà du premier en ajoute un. Un ennemi rusé tentera de vous couper de votre élément.",
+  "niveaux": {
+   "n1": "Une poignée d'élément · 2 usages.",
+   "n2": "De quoi remplir une pièce · 3 usages.",
+   "n3": "De quoi balayer une rue · 4 usages.",
+   "n4": "De quoi frapper un quartier · 5 usages.",
+   "n5": "Une force de la nature · les 6 usages."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Selon l'élément",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

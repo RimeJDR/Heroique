@@ -1,0 +1,7 @@
+<div class="hq-page" style="--c:{{couleur}}">
+  <header class="hq-entete-objet"><input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom de l'Origine" aria-label="Nom de l'Origine"><div class="hq-types"><span class="hq-label clair">Origine</span></div>{{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>
+  <div class="hq-panneau-corps plein">
+    <label class="hq-champ"><span class="hq-label">Avantage</span><input type="text" name="system.avantage" value="{{source.avantage}}" placeholder="Crédit illimité et étiquette…"></label>
+    <label class="hq-champ"><span class="hq-label">Ce que l'Origine ouvre</span><textarea class="hq-texte" name="system.description" rows="8" placeholder="Les portes qu'elle ouvre et ce qu'elle permet sans test.">{{source.description}}</textarea></label>
+  </div>
+</div>

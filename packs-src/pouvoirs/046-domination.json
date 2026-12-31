@@ -1,0 +1,61 @@
+{
+ "_id": "AJwZW5sT7VKQt1me",
+ "_key": "!items!AJwZW5sT7VKQt1me",
+ "name": "Domination",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous prenez le contrôle de l'esprit d'une personne en vue. Elle obéit à vos ordres tant que vous la tenez, mais une volonté plus forte que la vôtre vous reste fermée. Chaque fois qu'elle subit un dégât, commet une violence ou se met en danger de mort, elle tente de se libérer : il lui faut au moins autant de réussites que vous en avez obtenu. Parfois, le choc la libère d'office.",
+  "niveaux": {
+   "n1": "Un ordre simple, de quelques mots.",
+   "n2": "Une personne obéit pendant une minute.",
+   "n3": "Un pantin docile, le temps d'une Scène.",
+   "n4": "Un garde du corps prêt à tout pour vous.",
+   "n5": "Une armée de pantins à votre service."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Tant que vous la tenez",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "etat",
+    "etat": "Dominé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

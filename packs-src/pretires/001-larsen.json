@@ -1,0 +1,185 @@
+{
+ "_id": "Gumyibci4sXBvBnJ",
+ "_key": "!actors!Gumyibci4sXBvBnJ",
+ "name": "Larsen",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/larsen.jpg",
+ "system": {
+  "identite": "Mona Reyes, 17 ans, ancienne enfant vedette de Zenith",
+  "accroche": "Frappeuse à distance",
+  "concept": "Ex-égérie junior de Zenith, remerciée à 14 ans : elle frappe fort, de loin, et tout le monde l'entend.",
+  "regard": "Reconnue partout, soupçonnée de coup de pub par la police, effacée par Zenith.",
+  "caracteristiques": {
+   "coordination": 2,
+   "constitution": 1,
+   "sens": 3,
+   "savoir": 1,
+   "presence": 3
+  },
+  "competences": {
+   "bagarre": 0,
+   "athletisme": 2,
+   "endurance": 1,
+   "precision": 3,
+   "survie": 0,
+   "vigilance": 1,
+   "investigation": 2,
+   "technologie": 1,
+   "erudition": 1,
+   "tactique": 0,
+   "persuasion": 2,
+   "psychologie": 2,
+   "bluff": 1,
+   "discretion": 1,
+   "prestance": 3
+  },
+  "energie": {
+   "max": 6,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 3,
+   "value": 3
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "Prouver que je vaux mieux que mon affiche",
+    "score": 3,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Je partage la lumière, pas les reproches",
+    "score": 1,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "Jamais de mise en scène : on sauve les gens pour de vrai",
+    "score": 2,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "5MdnWz4YFQ5k5Gar",
+   "_key": "!actors.items!Gumyibci4sXBvBnJ.5MdnWz4YFQ5k5Gar",
+   "name": "Provenant de la haute",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Crédit illimité et Étiquette",
+    "description": "Accès aux galas et lieux privés sans soupçon. Achète du matériel civil ou loue des experts sans compter."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 3000,
+   "folder": null
+  },
+  {
+   "_id": "UPBFAGHqYCJ7fF7k",
+   "_key": "!actors.items!Gumyibci4sXBvBnJ.UPBFAGHqYCJ7fF7k",
+   "name": "Célébrité encombrante",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 2,
+    "declencheur": "Lieu fréquenté.",
+    "domaine": "Discrétion sociale, anonymat, déguisement.",
+    "description": "Table 2D6 : 4. Sous le feu des projecteurs : votre identité civile est connue du grand public."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 2000,
+   "folder": null
+  },
+  {
+   "_id": "B9AiV2dZ0NzQoZOO",
+   "_key": "!actors.items!Gumyibci4sXBvBnJ.B9AiV2dZ0NzQoZOO",
+   "name": "Décharge",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "attaque",
+    "double": false,
+    "niveau": 3,
+    "competence": "precision",
+    "manifestation": "Le son, impact qui assomme.",
+    "description": "Vous projetez une décharge à distance : onde de force, élément, énergie pure ou autre, choisie quand vous acquérez ce pouvoir, comme sa façon de frapper : un impact qui assomme ou un tir qui perce. C'est l'arme de base de bien des héros. Avec l'expérience, votre décharge peut exploser et toucher tous ceux qui entourent votre cible.",
+    "niveaux": {
+     "n1": "De quoi renverser un homme.",
+     "n2": "La force d'une arme de poing.",
+     "n3": "De quoi perforer une portière.",
+     "n4": "De quoi soulever une voiture.",
+     "n5": "De quoi éventrer un mur de béton."
+    },
+    "portee": "Moyenne",
+    "cibles": "Une cible",
+    "duree": "Instantanée",
+    "degats": "Au choix",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "Mur du son",
+     "texte": "Je prends mon souffle, et tout ce qui se trouve devant moi recule.",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "Gestes amples ou incantation",
+     "texte": "Chaque utilisation de la Carte révèle le héros : son, lumière ou odeur annulent toute discrétion pour cette action. Elle est impossible si vous êtes ligoté ou bâillonné."
+    },
+    "contrepartie": {
+     "nom": "Polyvalence secondaire",
+     "texte": "Quand une attaque de la Carte réussit, la cible recule d'un cran ou ne peut pas faire de Sprint à son prochain tour, au choix, sans Énergie supplémentaire."
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Larsen",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/larsen.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

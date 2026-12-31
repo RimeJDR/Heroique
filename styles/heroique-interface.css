@@ -1,0 +1,220 @@
+/*
+ * Héroïque : toute l'interface de Foundry dans la direction artistique du jeu.
+ * Papier, encre noire, ombres portées franches, angles droits, jaune, magenta et cyan ; titres en Bangers,
+ * étiquettes en Barlow Condensed, texte en Barlow. Les fiches, les fenêtres de jet, le plateau et les cartes du jeu
+ * gardent leurs propres règles (styles/heroique.css).
+ * Tout est sous body.hq-interface, posé par module/interface.mjs (réglage « Habiller Foundry aux couleurs du jeu »),
+ * qui passe aussi l'interface et les fenêtres en thème clair dans les mondes du jeu : ces règles s'appuient sur lui.
+ */
+
+/* ---------- 1. La palette et les polices de Foundry, remplacées par celles du jeu ---------- */
+body.hq-interface {
+  --hi-encre: #111111; --hi-papier: #FFFDF6; --hi-blanc: #ffffff; --hi-jaune: #FFD21F; --hi-magenta: #E6007E; --hi-cyan: #19B5E8;
+  --hi-rouge: #E4202D; --hi-orange: #FF9F1C; --hi-vert: #3DB54A; --hi-gris: #6f6a5f; --hi-filet: #cfc8b6;
+  --hi-titre: "Bangers", Impact, sans-serif; --hi-etiquette: "Barlow Condensed", "Arial Narrow", sans-serif; --hi-texte: "Barlow", Arial, sans-serif;
+  --hi-trame: radial-gradient(circle, rgba(17, 17, 17, .06) 1px, transparent 1.5px);
+  --color-warm-1: #E6007E; --color-warm-2: #E6007E; --color-warm-3: #A80059;
+  --color-cool-3: #55514a; --color-cool-4: #2b2a27; --color-cool-5: #111111;
+  --color-cool-5-25: rgba(17, 17, 17, .25); --color-cool-5-50: rgba(17, 17, 17, .5); --color-cool-5-75: rgba(17, 17, 17, .75); --color-cool-5-90: rgba(17, 17, 17, .9);
+  --color-light-1: #FFFDF6; --color-light-2: #F6F1E3; --color-light-3: #E9E3D2; --color-light-4: #D3CCB9; --color-light-5: #A8A294; --color-light-6: #7C776C;
+  --color-dark-1: #111111; --color-dark-2: #111111; --color-dark-3: #242321; --color-dark-4: #45423c; --color-dark-5: #5a564e; --color-dark-6: #6f6a5f;
+  --color-scrollbar: #111111;
+  --color-level-info-bg: #19B5E8; --color-level-success-bg: #3DB54A; --color-level-warning-bg: #FFD21F; --color-level-error-bg: #E4202D;
+  --font-primary: var(--hi-texte); --font-sans: var(--hi-texte); --font-body: var(--hi-texte);
+  --font-h1: var(--hi-titre); --font-h2: var(--hi-titre); --font-h3: var(--hi-etiquette); --font-h4: var(--hi-etiquette);
+  --font-h5: var(--hi-etiquette); --font-h6: var(--hi-etiquette);
+  --sidebar-background: var(--hi-papier); --sidebar-separator: 1px solid var(--hi-filet); --sidebar-entry-hover-bg: rgba(255, 210, 31, .55);
+  --sidebar-folder-color: var(--hi-encre);
+  --hr-border: 2px solid var(--hi-encre); --chat-input-border: 3px solid var(--hi-encre);
+  --content-link-background: var(--hi-jaune); --content-link-border-color: var(--hi-encre); --content-link-icon-color: var(--hi-magenta);
+  --content-link-text-color: var(--hi-encre);
+  --color-text-selection: var(--hi-encre); --color-text-selection-bg: var(--hi-jaune);
+  scrollbar-color: var(--hi-encre) transparent;
+}
+body.hq-interface, body.hq-interface .themed.theme-light { --color-text-accent: #E6007E; }
+
+/* ---------- 2. Les fenêtres : papier, cadre à l'encre, ombre portée franche ---------- */
+body.hq-interface .application {
+  --background: var(--hi-papier); --color-header-background: var(--hi-encre); --color-border: var(--hi-encre);
+  --color-tabs-border: var(--hi-encre); --color-fieldset-border: var(--hi-encre); --color-form-label: var(--hi-encre);
+  --color-form-label-hover: var(--hi-magenta); --color-form-hint: var(--hi-gris); --color-form-hint-hover: var(--hi-encre);
+  --color-select-option-bg: var(--hi-blanc); --color-data-background: var(--hi-blanc); --color-data-border: var(--hi-encre);
+  --table-header-bg-color: rgba(17, 17, 17, .1); --table-header-border-color: var(--hi-encre); --table-row-color-even: rgba(17, 17, 17, .05);
+}
+body.hq-interface :is(.application, .app.window-app):not(.hq-fiche, .hq-fenetre) {
+  background: var(--hi-papier) var(--hi-trame) 0 0 / 8px 8px; color: var(--hi-encre);
+  border: 4px solid var(--hi-encre); border-radius: 0; box-shadow: 8px 8px 0 var(--hi-encre);
+}
+body.hq-interface .sheet.journal-entry .journal-entry-content { background: transparent; }
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) .window-header { background: var(--hi-encre); color: var(--hi-jaune); border: 0; border-radius: 0; }
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) .window-header .window-title {
+  font: 700 14px var(--hi-etiquette); letter-spacing: .12em; text-transform: uppercase; color: var(--hi-jaune);
+}
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) .window-header :where(button.header-control, .window-icon) { color: var(--hi-blanc); border-radius: 0; }
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) .window-header button.header-control:hover { color: var(--hi-blanc); background: var(--hi-magenta); }
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) :where(nav.tabs, .sheet-tabs) :where(a, button) {
+  font: 700 14px var(--hi-etiquette); letter-spacing: .08em; text-transform: uppercase; color: var(--hi-gris);
+}
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) :where(nav.tabs, .sheet-tabs) :where(a, button):where(.active, [aria-pressed="true"]) {
+  color: var(--hi-encre); text-shadow: none; box-shadow: inset 0 -4px 0 var(--hi-magenta);
+}
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) fieldset { border: 2px solid var(--hi-encre); border-radius: 0; }
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) legend {
+  font: 700 13px var(--hi-etiquette); letter-spacing: .1em; text-transform: uppercase; color: var(--hi-encre);
+  background: var(--hi-jaune); border: 2px solid var(--hi-encre); padding: 1px 8px 0;
+}
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) :where(.form-group > label, label) { font-family: var(--hi-texte); font-weight: 600; }
+/* Les titres à filets (« Paramètres et configuration ») : un trait d'encre plein, sans dégradé. */
+body.hq-interface :is(h1, h2, h3, h4).divider { font-family: var(--hi-titre); font-weight: 400; letter-spacing: .04em; color: var(--hi-encre); }
+body.hq-interface :is(h1, h2, h3, h4).divider::before, body.hq-interface :is(h1, h2, h3, h4).divider::after {
+  border-top: 3px solid var(--hi-encre); -webkit-mask-image: none; mask-image: none;
+}
+
+/* ---------- 3. Champs et boutons : traits d'encre, angles droits ----------
+   Seuls les champs et boutons ordinaires sont repris : les variantes de Foundry (boutons nus, d'icône, d'en-tête de
+   fenêtre) et tout ce qui appartient au jeu gardent leurs propres règles. */
+body.hq-interface :where(input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"]), select, textarea):not([readonly], :disabled):not(:is(.hq-fiche, .hq-fenetre, .hq-plateau, .hq-carte, .hq-bandeau) *),
+body.hq-interface :where(label.icon, search, code-mirror):not(:is(.hq-fiche, .hq-fenetre, .hq-plateau) *) {
+  --input-background-color: var(--hi-blanc); --input-border-color: var(--hi-encre);
+  --input-text-color: var(--hi-encre); --input-placeholder-color: var(--hi-gris); --input-focus-outline-color: var(--hi-magenta);
+  border-radius: 0; border-width: 2px;
+}
+body.hq-interface :where(a.button, button):not(.ui-control, .plain, .inline-control, .bright, .header-control, .icon, .create-button, .color-filter-btn, [class*="fa-"], [class*="hq-"], :disabled, [disabled]):not(:is(.window-header, #players, #hotbar, #pause, #menu, .folder-header, .hq-fiche, .hq-fenetre, .hq-plateau, .hq-carte, .hq-bandeau, .chat-message, color-picker, file-picker, formula-input, document-tags, string-tags, search, prose-mirror, .prosemirror) *) {
+  --button-background-color: var(--hi-blanc); --button-border-color: var(--hi-encre); --button-text-color: var(--hi-encre);
+  --button-focus-outline-color: var(--hi-magenta); --button-hover-background-color: var(--hi-jaune);
+  --button-hover-text-color: var(--hi-encre); --button-hover-border-color: var(--hi-encre);
+  border-radius: 0;
+}
+/* Les boutons qui décident (pied de fenêtre, barre latérale) : étiquette en capitales et ombre portée. */
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) :where(.form-footer, footer, .dialog-buttons) :where(button, a.button):not(.icon, [class*="fa-"], [class*="hq-"]),
+body.hq-interface .sidebar-tab :where(button, a.button):not(.ui-control, .plain, .inline-control, .icon, .create-button, [class*="fa-"], [class*="hq-"]):not(:is(.chat-message, .folder-header, search, prose-mirror, .prosemirror, #chat-controls) *) {
+  font: 700 14px var(--hi-etiquette); letter-spacing: .06em; text-transform: uppercase;
+  border-width: 2px; box-shadow: 3px 3px 0 var(--hi-encre);
+}
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) :where(.form-footer, footer, .dialog-buttons) :where(button, a.button):not(.icon, [class*="fa-"], [class*="hq-"]):active,
+body.hq-interface .sidebar-tab :where(button, a.button):not(.ui-control, .plain, .inline-control, .icon, .create-button, [class*="fa-"], [class*="hq-"]):not(:is(.chat-message, .folder-header, search, prose-mirror, .prosemirror, #chat-controls) *):active {
+  transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--hi-encre);
+}
+body.hq-interface .application:not(.hq-fiche, .hq-fenetre) :where(button, a.button).bright {
+  --button-background-color: var(--hi-jaune); --button-border-color: var(--hi-encre); --button-text-color: var(--hi-encre);
+  --button-hover-background-color: var(--hi-magenta); --button-hover-text-color: var(--hi-blanc); --button-hover-border-color: var(--hi-encre);
+  border-radius: 0;
+}
+body.hq-interface :where(input[type="checkbox"], input[type="radio"]):not(:is(.hq-fiche, .hq-fenetre, .hq-plateau) *) { --checkbox-checked-color: var(--hi-magenta); }
+body.hq-interface :where(input[type="range"]) { accent-color: var(--hi-magenta); }
+
+/* ---------- 4. Les commandes : outils de scène, onglets de la barre latérale, boutons autour d'un jeton ---------- */
+body.hq-interface .ui-control, body.hq-interface .placeable-hud {
+  --control-bg-color: var(--hi-papier); --control-border-color: var(--hi-encre); --control-icon-color: var(--hi-encre);
+  --control-hover-bg-color: var(--hi-cyan); --control-hover-border-color: var(--hi-encre); --control-hover-icon-color: var(--hi-encre);
+  --control-active-bg-color: var(--hi-jaune); --control-active-border-color: var(--hi-encre); --control-active-icon-color: var(--hi-encre);
+  --control-button-border-color: var(--hi-encre); --control-button-hover-bg-color: var(--hi-jaune); --control-button-hover-border-color: var(--hi-encre);
+  --toggle-bg-color: var(--hi-papier); --toggle-border-color: var(--hi-encre);
+  --toggle-active-bg-color: var(--hi-magenta); --toggle-active-border-color: var(--hi-encre);
+}
+body.hq-interface .ui-control:disabled {
+  --control-hover-bg-color: var(--control-bg-color); --control-hover-border-color: var(--control-border-color); --control-hover-icon-color: var(--control-icon-color);
+}
+body.hq-interface .ui-control { border-radius: 0; border-width: 2px; box-shadow: 2px 2px 0 var(--hi-encre); }
+body.hq-interface .ui-control:is(.active, [aria-pressed="true"]) { box-shadow: 3px 3px 0 var(--hi-encre); }
+/* Une bascule allumée : fond magenta, pictogramme blanc. */
+body.hq-interface .ui-control.toggle[aria-pressed="true"] {
+  --control-active-bg-color: var(--hi-magenta); --control-icon-color: var(--hi-blanc); --control-active-icon-color: var(--hi-blanc); color: var(--hi-blanc);
+}
+body.hq-interface #scene-navigation .ui-control:not(.icon, [class*="fa-"]) { font: 700 13px var(--hi-etiquette); letter-spacing: .06em; text-transform: uppercase; }
+
+/* ---------- 5. La barre latérale et ses répertoires ---------- */
+body.hq-interface #sidebar-content { color: var(--hi-encre); }
+/* Le tchat n'a pas de panneau : ses messages flottent sur la scène. Les autres onglets sont une page de papier. */
+body.hq-interface .sidebar-tab:not(.chat-sidebar) {
+  background: var(--hi-papier) var(--hi-trame) 0 0 / 8px 8px; color: var(--hi-encre); border-left: 4px solid var(--hi-encre);
+}
+body.hq-interface .sidebar-popout .sidebar-tab { background: none; border-left: 0; }
+body.hq-interface #sidebar :where(h2, h3, h4):not(.divider) { font-family: var(--hi-etiquette); font-weight: 700; letter-spacing: .03em; }
+body.hq-interface .settings-sidebar .info .title { font: 400 27px/1.05 var(--hi-titre); letter-spacing: .03em; color: var(--hi-encre); text-shadow: 2px 2px 0 var(--hi-jaune); }
+body.hq-interface .settings-sidebar section h4.divider { font-size: 21px; }
+body.hq-interface .directory li.folder > .folder-header { color: var(--hi-jaune); text-shadow: none; }
+body.hq-interface .directory li.folder > .folder-header :where(h3, .folder-name) {
+  font: 700 15px var(--hi-etiquette); letter-spacing: .08em; text-transform: uppercase; color: var(--hi-jaune);
+}
+body.hq-interface .directory .directory-item .entry-name { font-family: var(--hi-texte); font-weight: 600; color: var(--hi-encre); }
+body.hq-interface .directory .directory-item.entry img { border: 2px solid var(--hi-encre); background: var(--hi-blanc); }
+body.hq-interface .compendium-directory { --header-border: 2px solid var(--hi-encre); }
+body.hq-interface .combat-tracker { --entry-hover-bg: rgba(255, 210, 31, .4); --entry-active-bg: rgba(255, 210, 31, .8); }
+
+/* ---------- 6. Le tchat : la saisie et les messages, des cases de bande dessinée ---------- */
+body.hq-interface .chat-sidebar { --chat-message-spacing: 6px; }
+body.hq-interface #chat-message {
+  --text-color: var(--hi-encre); --placeholder-color: var(--hi-gris); --background-color: var(--hi-blanc); --border-color: var(--hi-encre);
+  border-radius: 0; font-family: var(--hi-texte);
+}
+body.hq-interface .chat-message {
+  --chat-message-background: var(--hi-papier); --chat-message-border-color: var(--hi-encre);
+  --color-whisper-background: #E3F5FC; --color-whisper-border: var(--hi-encre);
+  --color-blind-background: #FBE1F0; --color-blind-border: var(--hi-encre);
+  --color-emote-background: #FFF3BF; --color-emote-border: var(--hi-encre);
+  color: var(--hi-encre); border-width: 3px; border-radius: 0; box-shadow: 4px 4px 0 var(--hi-encre); font-family: var(--hi-texte);
+}
+body.hq-interface .chat-message.whisper { border-style: dashed; }
+body.hq-interface .chat-message .message-sender { font: 700 14px var(--hi-etiquette); letter-spacing: .06em; text-transform: uppercase; color: var(--hi-encre); }
+body.hq-interface .chat-message .message-metadata { color: var(--hi-gris); }
+body.hq-interface .chat-message .dice-roll .dice-total { font: 400 24px/1.3 var(--hi-titre); background: var(--hi-jaune); color: var(--hi-encre); border: 2px solid var(--hi-encre); border-radius: 0; box-shadow: none; }
+body.hq-interface .chat-message .dice-roll .dice-formula { background: var(--hi-blanc); color: var(--hi-encre); border: 2px solid var(--hi-encre); border-radius: 0; box-shadow: none; }
+/* Une carte du jeu est déjà une case : Foundry ne lui ajoute plus son cadre, seulement un bandeau d'encre avec l'auteur et l'heure. */
+body.hq-interface .chat-message:has(.hq-carte, .hq-bandeau) { background: none; border: 0; box-shadow: none; padding: 0; }
+body.hq-interface .chat-message:has(.hq-carte, .hq-bandeau) .message-header { background: var(--hi-encre); padding: 2px 8px; margin: 0 4px 0 0; }
+body.hq-interface .chat-message:has(.hq-carte, .hq-bandeau) .message-sender { color: var(--hi-jaune); }
+body.hq-interface .chat-message:has(.hq-carte, .hq-bandeau) .message-metadata, body.hq-interface .chat-message:has(.hq-carte, .hq-bandeau) .message-metadata a { color: var(--hi-blanc); }
+
+/* ---------- 7. Barre de macros, joueurs, navigation entre les scènes ---------- */
+body.hq-interface #hotbar {
+  --slot-color: rgba(255, 253, 246, .95); --key-bg-color-empty: var(--hi-encre); --key-bg-color-full: var(--hi-magenta);
+  --key-text-color: var(--hi-blanc); --page-control-color: var(--hi-blanc);
+}
+body.hq-interface #hotbar #action-bar .slot { border-radius: 0; border: 2px solid var(--hi-encre); box-shadow: 2px 2px 0 var(--hi-encre); }
+body.hq-interface #hotbar #action-bar .slot:hover { background: var(--hi-jaune); }
+body.hq-interface #hotbar #action-bar .slot .key { border-radius: 0; font: 700 12px/20px var(--hi-etiquette); }
+body.hq-interface #hotbar #action-bar .slot .slot-icon { border-radius: 0; }
+body.hq-interface #players {
+  --background-color: var(--hi-papier); --border-color: var(--hi-encre); --text-color: var(--hi-encre);
+  --player-name-color: var(--hi-encre); --player-name-idle-color: #8d887c; --player-name-self-color: var(--hi-magenta);
+  font-family: var(--hi-texte); font-weight: 600;
+}
+body.hq-interface #players :where(#players-active, #players-inactive) { border-radius: 0; border-width: 3px; box-shadow: 3px 3px 0 var(--hi-encre); }
+body.hq-interface #scene-navigation .scene-navigation-menu .scene {
+  background: var(--hi-papier); color: var(--hi-encre); border: 2px solid var(--hi-encre);
+  font: 700 13px var(--hi-etiquette); letter-spacing: .06em; text-transform: uppercase;
+}
+body.hq-interface #scene-navigation .scene-navigation-menu .scene:hover { background: var(--hi-cyan); }
+body.hq-interface #scene-navigation .scene-navigation-menu .scene.view { background: var(--hi-jaune); }
+
+/* ---------- 8. Menus contextuels, bulles d'aide, avis ---------- */
+body.hq-interface #context-menu {
+  --background-color: var(--hi-papier); --border-color: var(--hi-encre); --text-color: var(--hi-encre);
+  --hover-text-color: var(--hi-encre); --group-separator: var(--hi-filet); --hover-entry-border: var(--hi-encre);
+  --hover-entry-background: var(--hi-jaune);
+  font-family: var(--hi-texte); font-weight: 600; border-width: 3px; border-radius: 0; box-shadow: 5px 5px 0 var(--hi-encre);
+}
+body.hq-interface #autocomplete { --background-color: var(--hi-papier); --border-color: var(--hi-encre); --active-background-color: var(--hi-jaune); --active-color: var(--hi-encre); }
+body.hq-interface :is(#tooltip, .locked-tooltip) {
+  font: 600 13px/1.35 var(--hi-texte); background: var(--hi-encre); color: var(--hi-blanc);
+  border: 2px solid var(--hi-jaune); border-radius: 0; box-shadow: 3px 3px 0 rgba(0, 0, 0, .45);
+}
+body.hq-interface #notifications .notification {
+  --border-color: var(--hi-encre); color: var(--hi-encre); font: 600 15px/1.35 var(--hi-texte);
+  border-width: 3px; border-radius: 0; box-shadow: 4px 4px 0 var(--hi-encre);
+}
+body.hq-interface #notifications .notification.error { color: var(--hi-blanc); }
+body.hq-interface #camera-views { --av-background-color: var(--hi-papier); --av-border-color: var(--hi-encre); }
+
+/* ---------- 9. Liens de contenu et jets cliquables dans un texte : une étiquette jaune cernée d'encre ---------- */
+body.hq-interface :is(a.content-link, a.inline-roll):not(:is(.hq-fiche, .hq-fenetre, .hq-carte, .hq-bandeau) *) {
+  background: var(--hi-jaune); color: var(--hi-encre); border: 1px solid var(--hi-encre); border-radius: 0;
+}
+body.hq-interface :is(a.content-link, a.inline-roll):not(:is(.hq-fiche, .hq-fenetre, .hq-carte, .hq-bandeau) *) > i { color: var(--hi-magenta); }
+
+/* ---------- 10. L'interface au repos ----------
+   Foundry estompe ses outils tant que la souris n'y est pas (40 % par défaut) : du papier estompé sur une scène sombre devient gris.
+   Dans les mondes du jeu, l'interface reste presque pleine ; au survol, elle l'est tout à fait. */
+body.hq-interface .faded-ui { opacity: .94; }
+body.hq-interface .faded-ui:hover { opacity: 1; }

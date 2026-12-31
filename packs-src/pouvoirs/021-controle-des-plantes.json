@@ -1,0 +1,61 @@
+{
+ "_id": "CX5KOw6kGE8tU8mK",
+ "_key": "!items!CX5KOw6kGE8tU8mK",
+ "name": "Contrôle des plantes",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Les plantes vous obéissent. Herbes, ronces, racines et branches se tordent et s'enroulent à votre volonté pour saisir, frapper ou faire barrage aux attaques. Avec l'expérience, vous les faites aussi pousser en quelques instants, et une cour bétonnée devient une jungle. Votre pouvoir dépend de ce qui pousse autour de vous : dans un désert de béton, il n'a presque rien à saisir.",
+  "niveaux": {
+   "n1": "Les herbes et les ronces d'un jardin.",
+   "n2": "Des branches qui saisissent un homme.",
+   "n3": "Une haie surgit du sol en un instant.",
+   "n4": "Des arbres entiers se lèvent pour vous.",
+   "n5": "Une forêt surgit et engloutit la rue."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Physiques",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Saisir",
+    "sorte": "etat",
+    "etat": "Agrippé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 2
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

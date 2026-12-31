@@ -1,0 +1,20 @@
+{
+ "_id": "5bzUylVvsPSfGqXr",
+ "_key": "!items!5bzUylVvsPSfGqXr",
+ "name": "Code moral rigide",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 3,
+  "declencheur": "Dès que vous tentez de tromper ou de manipuler.",
+  "domaine": "Tromperie, mensonge, chantage, manipulation psychologique.",
+  "description": "Table 2D6 : 10. Menottes éthiques : des principes absolus vous interdisent toute compromission."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

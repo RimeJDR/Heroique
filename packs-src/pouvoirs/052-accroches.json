@@ -1,0 +1,48 @@
+{
+ "_id": "1a9XcSsatIY3MhvD",
+ "_key": "!items!1a9XcSsatIY3MhvD",
+ "name": "Accroches",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous vous déplacez sur les murs et les plafonds aussi naturellement que sur le sol. Vous grimpez une façade sans prise, traversez un plafond la tête en bas et attendez, collé au-dessus d'une porte, que l'ennemi passe sous vous. Les surfaces glissantes ou visqueuses restent un défi, d'autant plus rude qu'elles sont lisses.",
+  "niveaux": {
+   "n1": "La brique et le bois, à quatre pattes.",
+   "n2": "Les murs lisses, en marchant.",
+   "n3": "Le verre et le métal poli.",
+   "n4": "Une surface mouillée ou huilée.",
+   "n5": "Rien ne vous fait lâcher prise."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

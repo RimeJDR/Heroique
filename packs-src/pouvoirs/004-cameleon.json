@@ -1,0 +1,48 @@
+{
+ "_id": "4F59KDNrHwzrXr5o",
+ "_key": "!items!4F59KDNrHwzrXr5o",
+ "name": "Caméléon",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre peau, vos vêtements et ce que vous portez prennent la couleur et la texture du décor. Immobile contre un mur, dans un feuillage ou une foule, vous devenez presque impossible à remarquer. C'est moins parfait que l'invisibilité : un regard attentif peut encore deviner votre silhouette, et plus votre pouvoir grandit, plus il faut d'attention pour vous repérer.",
+  "niveaux": {
+   "n1": "Un camouflage grossier, dans l'ombre.",
+   "n2": "Vous vous fondez dans un mur ou un feuillage.",
+   "n3": "Même en bougeant lentement, on vous perd.",
+   "n4": "Seul un œil exercé devine votre silhouette.",
+   "n5": "Un mirage parfait, même en pleine lumière."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

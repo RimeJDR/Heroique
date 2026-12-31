@@ -1,0 +1,20 @@
+{
+ "_id": "z6rkUSg68Jcy0RCu",
+ "_key": "!items!z6rkUSg68Jcy0RCu",
+ "name": "Némésis civile",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 1,
+  "declencheur": "Dès que vous sollicitez votre entourage.",
+  "domaine": "Alliés, services officiels, réseau de contacts.",
+  "description": "Table 2D6 : 7. Le Caillou dans la chaussure : une personne influente s'acharne à détruire votre réputation."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

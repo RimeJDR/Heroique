@@ -1,0 +1,17 @@
+{
+ "_id": "rPYCw2pgbnm206HM",
+ "_key": "!items!rPYCw2pgbnm206HM",
+ "name": "Cible spécifique",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 6. La Carte est sans effet sur une catégorie courante de cibles ou de matière (métal, plastique, machines...), choisie avec le MJ."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

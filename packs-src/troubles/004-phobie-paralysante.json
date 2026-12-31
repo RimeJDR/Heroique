@@ -1,0 +1,20 @@
+{
+ "_id": "bRHS2FBwvfC91415",
+ "_key": "!items!bRHS2FBwvfC91415",
+ "name": "Phobie paralysante",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 3,
+  "declencheur": "L'élément est présent.",
+  "domaine": "Toutes les actions, jusqu'à ce que vous soyez en sécurité.",
+  "description": "Table 2D6 : 6. Terreur irrationnelle : une peur panique face à un élément précis (feu, vide, foule)."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

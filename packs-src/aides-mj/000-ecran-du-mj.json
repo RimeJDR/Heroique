@@ -1,0 +1,109 @@
+{
+ "_id": "d08rGWPHjJdGInK7",
+ "_key": "!journal!d08rGWPHjJdGInK7",
+ "name": "Écran du MJ",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "aadjgNgVWNTsg8I2",
+   "_key": "!journal.pages!d08rGWPHjJdGInK7.aadjgNgVWNTsg8I2",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "I · Tests et Ressources",
+   "type": "image",
+   "src": "systems/heroique/images/aides/ecran-mj-1.jpg"
+  },
+  {
+   "_id": "dCDB0Eu3tIUFfhJP",
+   "_key": "!journal.pages!d08rGWPHjJdGInK7.dCDB0Eu3tIUFfhJP",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "II · Le Tour de Combat",
+   "type": "image",
+   "src": "systems/heroique/images/aides/ecran-mj-2.jpg"
+  },
+  {
+   "_id": "CLszC1bGkLp347tN",
+   "_key": "!journal.pages!d08rGWPHjJdGInK7.CLszC1bGkLp347tN",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "III · Attaques, Blessures et États",
+   "type": "image",
+   "src": "systems/heroique/images/aides/ecran-mj-3.jpg"
+  },
+  {
+   "_id": "wdCAVmsWv5U72te6",
+   "_key": "!journal.pages!d08rGWPHjJdGInK7.wdCAVmsWv5U72te6",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {
+    "caption": ""
+   },
+   "text": {
+    "format": 1
+   },
+   "system": {},
+   "name": "IV · Pouvoirs et Adversaires",
+   "type": "image",
+   "src": "systems/heroique/images/aides/ecran-mj-4.jpg"
+  }
+ ]
+}

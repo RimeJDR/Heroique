@@ -1,0 +1,48 @@
+{
+ "_id": "ZRCaYiSjRl3Fw0pM",
+ "_key": "!items!ZRCaYiSjRl3Fw0pM",
+ "name": "Bonds",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous sautez sur des distances prodigieuses. D'une seule poussée, vous franchissez une rue, puis un quartier, et finalement plusieurs kilomètres en une enjambée. Vous retombez sans dommage là où d'autres se briseraient les jambes, et vous pouvez fondre sur un adversaire du haut de votre saut. Chaque bond est un spectacle qu'on remarque de loin.",
+  "niveaux": {
+   "n1": "Par-dessus une ruelle ou un mur.",
+   "n2": "Une rue entière, d'un seul bond.",
+   "n3": "Un quartier entier, d'une seule poussée.",
+   "n4": "Tout ce que porte le regard.",
+   "n5": "Plusieurs kilomètres en une enjambée."
+  },
+  "portee": "Moyenne, Lointaine au niveau 3",
+  "cibles": "Soi-même",
+  "duree": "",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

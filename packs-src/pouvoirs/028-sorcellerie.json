@@ -1,0 +1,52 @@
+{
+ "_id": "oXQFA0zuDpBtan4j",
+ "_key": "!items!oXQFA0zuDpBtan4j",
+ "name": "Sorcellerie",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": true,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre art reproduit les autres pouvoirs. Au début de chaque Scène, choisissez deux Cartes de Pouvoir, plus une par niveau au-delà du premier : vous pouvez en produire les effets, au niveau de cette Carte, mais un seul à la fois. Choisissez aussi la source de votre art, cosmique, technologique ou magique : elle vous donne une faiblesse, que vos ennemis sauront trouver.",
+  "niveaux": {
+   "n1": "Deux pouvoirs par Scène.",
+   "n2": "Trois pouvoirs par Scène.",
+   "n3": "Quatre pouvoirs : un vrai arsenal.",
+   "n4": "Cinq pouvoirs, dignes des grands mages.",
+   "n5": "Six pouvoirs : la magie vous obéit."
+  },
+  "portee": "Selon le pouvoir reproduit",
+  "cibles": "",
+  "duree": "",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "sorcellerie"
+  }
+ },
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

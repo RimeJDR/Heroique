@@ -1,0 +1,18 @@
+{
+ "_id": "8BCDNdRhGgGue88Y",
+ "_key": "!items!8BCDNdRhGgGue88Y",
+ "name": "Sas de Déploiement Rapide",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Lors d'une intervention préparée depuis le QG, chaque héros effectue gratuitement un Déplacement standard avant le premier Tour de Groupe, sans Énergie ni Action. Sans effet si le groupe subit une Surprise adverse.",
+  "description": "Table 2D6 : 9. Tubes pneumatiques, rampes, véhicules ou téléporteurs de proximité."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

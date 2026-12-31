@@ -1,0 +1,16 @@
+{
+ "_id": "8hZj4Z5GphpKJpju",
+ "_key": "!macros!8hZj4Z5GphpKJpju",
+ "name": "Image et jeton",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/mystery-man.svg",
+ "command": "game.heroique.macros.imageEtJeton();",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 6000,
+ "folder": null
+}

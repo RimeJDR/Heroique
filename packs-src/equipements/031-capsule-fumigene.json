@@ -1,0 +1,69 @@
+{
+ "_id": "Gbn8xxbK0VTXB6hd",
+ "_key": "!items!Gbn8xxbK0VTXB6hd",
+ "name": "Capsule fumigène",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "consommable",
+  "niveau": 1,
+  "porte": true,
+  "usages": 1,
+  "passif": "Vous voyez à travers votre propre fumée. +1D6 pour rompre le contact et disparaître.",
+  "niveaux": {
+   "n1": "Écran. Action Tierce : La fumée protège des tirs qui la traversent sur une zone Proche, Tour (Niveau).",
+   "n2": "Formule traçante. Au choix : La fumée marque ceux de la zone et vous suivez leur trace.",
+   "n3": "Formule lacrymogène. Au choix : Ceux de la zone sont Aveuglés tant qu'ils y restent ou Tour (1).",
+   "n4": "Formule soporifique. Au choix : Ceux de la zone sont Étourdis tant qu'ils y restent ou Tour (1).",
+   "n5": "Formule brouillard. Au choix : La fumée couvre tout un bâtiment jusqu'à la fin de la Scène."
+  },
+  "base": "Moyenne · Précision + Sens · usages : Niveau",
+  "effet": "",
+  "description": "Une bille de verre fumé. Elle éclate au moindre choc.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour rompre le contact et disparaître",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Formule lacrymogène",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Formule soporifique",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 4
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NhAGgnYeQCMrA6ZY"
+}

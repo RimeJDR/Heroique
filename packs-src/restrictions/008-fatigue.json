@@ -1,0 +1,17 @@
+{
+ "_id": "xePDuvcIJqLzkTAk",
+ "_key": "!items!xePDuvcIJqLzkTAk",
+ "name": "Fatigue",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 10. Chaque utilisation de la Carte coûte 1 Énergie de plus , sans D6. Elle compte dans le Plafond d'Audace."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

@@ -1,0 +1,97 @@
+{
+ "_id": "lpTQZ47vKHGBYZVL",
+ "_key": "!items!lpTQZ47vKHGBYZVL",
+ "name": "Contrôle des émotions",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous éveillez une émotion chez une personne en vue : doute, peur, haine, amour, plaisir, respect ou tristesse. Elle agit sous son emprise tant que vous la maintenez, mais peut s'en libérer si l'émotion la pousse contre ses convictions. Choisissez une émotion favorite, qui vous donne +1D6 et dont on se libère moins bien, et une émotion difficile, jouée un niveau plus bas, dont on s'échappe plus facilement.",
+  "niveaux": {
+   "n1": "Un léger trouble, vite oublié.",
+   "n2": "Une émotion franche, qui guide un geste.",
+   "n3": "Une passion qui dicte toute une Scène.",
+   "n4": "Une emprise qui balaie la raison.",
+   "n5": "Une foule entière bascule d'un regard."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Tant que vous la tenez",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Amour ou respect",
+    "sorte": "etat",
+    "etat": "Charmé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Peur",
+    "sorte": "etat",
+    "etat": "Terrorisé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Émotion favorite",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "avec votre émotion favorite",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Émotion difficile",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": -1,
+    "parNiveau": false,
+    "quand": "avec votre émotion difficile",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

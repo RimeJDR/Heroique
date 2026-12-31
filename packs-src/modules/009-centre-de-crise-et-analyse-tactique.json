@@ -1,0 +1,18 @@
+{
+ "_id": "0JP6JWa6F3R572b7",
+ "_key": "!items!0JP6JWa6F3R572b7",
+ "name": "Centre de Crise et Analyse Tactique",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Lors d'une intervention préparée depuis ce centre, une fois par combat , au début d'un Tour de Groupe en Confrontation directe, l'équipe peut faire agir un héros supplémentaire dans son premier bloc. Le second bloc compte alors un héros de moins. Chaque héros n'agit toujours qu'une fois par Tour de Groupe. Sans effet avec l'Initiative Transmise.",
+  "description": "Table 2D6 : 11. Table holographique interconnectée."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 9000,
+ "folder": null
+}

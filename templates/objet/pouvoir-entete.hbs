@@ -1,0 +1,6 @@
+<header class="hq-entete-objet" style="--c:{{couleur}}">
+  <input class="hq-nom-objet" type="text" name="name" value="{{objet.name}}" placeholder="Nom du pouvoir" aria-label="Nom du pouvoir">
+  <div class="hq-types"><span class="hq-label clair">Type</span>
+    {{#each types}}<button type="button" class="hq-type {{#if choisi}}choisi{{/if}}" style="background:{{couleur}};color:{{encre}}" data-action="type" data-champ="system.type" data-valeur="{{cle}}">{{nom}}</button>{{/each}}
+  </div>
+{{#if patron}}<p class="hq-patron"><b>Pour créer le vôtre :</b> dupliquez ce patron, renommez la copie et remplissez-la. Le patron reste intact.</p>{{/if}}</header>

@@ -1,0 +1,20 @@
+{
+ "_id": "F1OplOSq07ElOkR1",
+ "_key": "!items!F1OplOSq07ElOkR1",
+ "name": "Amnésie partielle",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 3,
+  "declencheur": "Quand il s'agit de votre vie d'avant.",
+  "domaine": "Érudition, rappel de faits, histoire locale, reconnaissance de figures liées à votre passé. Mettre le Trouble en scène. Le MJ et le joueur le jouent activement. Si le Trouble crée de réelles complications dans un scénario, le joueur reçoit 1 XP (« Le Poids du Masque », voir V.A).",
+  "description": "Table 2D6 : 12. Brouillard mental : un pan entier de votre vie a été effacé."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 10000,
+ "folder": null
+}

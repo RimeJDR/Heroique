@@ -1,0 +1,48 @@
+{
+ "_id": "VPwfMAEstpGKhPdj",
+ "_key": "!items!VPwfMAEstpGKhPdj",
+ "name": "Contrôle du temps",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": true,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous agissez sur l'écoulement du temps. Quand vous déclenchez ce pouvoir, vous gagnez une action de plus par niveau de cette Carte, trois au plus ; elles coûtent leur Énergie et n'ajoutent aucun dé. Dès le niveau 3, vous pouvez plutôt remonter le temps pour y placer un élément logique et faisable, comme s'il avait toujours été là ; l'Énergie dépensée passe alors en Blessures.",
+  "niveaux": {
+   "n1": "Une action de plus.",
+   "n2": "Deux actions de plus.",
+   "n3": "Trois actions, ou un retour en arrière.",
+   "n4": "Des retouches à quelques heures de distance.",
+   "n5": "Des retouches à des jours de distance."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

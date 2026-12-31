@@ -1,0 +1,17 @@
+{
+ "_id": "cpDkRmxWmNntioEa",
+ "_key": "!items!cpDkRmxWmNntioEa",
+ "name": "Intensité persistante",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 8. Pour tout effet de la Carte à durée Tour (X), y compris un État qu'elle inflige , X est doublé : un État à Tour (1) dure Tour (2). Le tour gagné avec Prolonger la durée s'ajoute après le doublement. Sans effet sur Scène ou Séance."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 6000,
+ "folder": null
+}

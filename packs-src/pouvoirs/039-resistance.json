@@ -1,0 +1,85 @@
+{
+ "_id": "0JYxq2ytfuNenT0K",
+ "_key": "!items!0JYxq2ytfuNenT0K",
+ "name": "Résistance",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "defense",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous êtes particulièrement endurci face à un type d'effet, choisi quand vous acquérez ce pouvoir : poisons et maladies, entraves, aveuglement, froid, acides, électricité, chaleur, magie, attaques mentales ou radiations. Contre vous, ces effets perdent autant de réussites que le niveau de cette Carte ; quand c'est à vous de leur résister, vous en gagnez autant. D'autres résistances existent, avec l'accord du MJ.",
+  "niveaux": {
+   "n1": "Vous supportez ce qui incommode les autres.",
+   "n2": "Ce qui blesse un homme vous effleure.",
+   "n3": "Ce qui tue un homme vous blesse à peine.",
+   "n4": "Seuls les pouvoirs puissants vous atteignent.",
+   "n5": "Presque plus rien de ce type ne vous touche."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "contre le type d'effet choisi",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.dissipation",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "contre le type d'effet choisi",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.resolution",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "contre le type d'effet choisi",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "7krunhhYU8Dc53tZ"
+}

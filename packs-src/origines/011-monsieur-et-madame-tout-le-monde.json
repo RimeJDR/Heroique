@@ -1,0 +1,18 @@
+{
+ "_id": "U5YCriZqIaVYSntQ",
+ "_key": "!items!U5YCriZqIaVYSntQ",
+ "name": "Monsieur et Madame Tout-le-Monde",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Infiltration du quotidien",
+  "description": "Rien ne vous destinait à devenir un héros. Tant que vous n'arborez ni costume ni pouvoirs, vous vous fondez dans la masse : accès sans soupçon à la plupart des lieux publics ou semi-privés, invisibilité devant les systèmes de surveillance, sympathie immédiate des civils. (Choix libre, jamais tiré.)"
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 11000,
+ "folder": null
+}

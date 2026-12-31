@@ -1,0 +1,48 @@
+{
+ "_id": "oCbF81PDDO1HrkfG",
+ "_key": "!items!oCbF81PDDO1HrkfG",
+ "name": "Diminution",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous rapetissez à volonté, jusqu'à une taille minuscule, sans rien perdre de votre force. Plus vous êtes petit, plus vous êtes difficile à repérer et à toucher pour des adversaires de taille normale. Vous vous glissez sous une porte, dans une serrure ou un conduit d'aération, et frappez là où personne ne vous attend. Vous reprenez votre taille quand vous le voulez.",
+  "niveaux": {
+   "n1": "La taille d'un enfant : 1,20 m.",
+   "n2": "La taille d'un chien : 60 cm.",
+   "n3": "La taille d'un chat : 30 cm.",
+   "n4": "La taille d'une souris : 10 cm.",
+   "n5": "La taille d'un insecte : 2 cm."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

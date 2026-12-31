@@ -1,0 +1,61 @@
+{
+ "_id": "W4YmskDIAq8pO6jQ",
+ "_key": "!items!W4YmskDIAq8pO6jQ",
+ "name": "Décharge mentale",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous frappez l'esprit d'une personne en vue, d'une décharge de force mentale. Elle ne laisse aucune trace sur le corps, mais elle blesse, sonne ou étourdit, et une volonté forte en amortit le choc. Contrairement à une attaque physique, votre décharge ne projette personne : la cible s'effondre là où elle se tient, la tête en feu.",
+  "niveaux": {
+   "n1": "Une migraine fulgurante.",
+   "n2": "De quoi assommer un homme.",
+   "n3": "De quoi mettre à genoux un soldat entraîné.",
+   "n4": "De quoi briser une volonté de fer.",
+   "n5": "Un cri mental qui terrasse un super-vilain."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Psychiques",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Sonner",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 2
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

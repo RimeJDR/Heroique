@@ -1,0 +1,18 @@
+{
+ "_id": "3sBQGyTef8vyrCjs",
+ "_key": "!items!3sBQGyTef8vyrCjs",
+ "name": "Infirmerie de Pointe",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "Entre deux scénarios, elle permet de soigner une Balafre physique d'origine ordinaire (coups, chutes, armes) par héros (voir III.D).",
+  "description": "Table 2D6 : 2. Scanners, matériel chirurgical, cuves régénératrices."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

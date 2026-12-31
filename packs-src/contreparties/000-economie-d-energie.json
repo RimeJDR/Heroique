@@ -1,0 +1,17 @@
+{
+ "_id": "ETfJe1fdCO6p4DxL",
+ "_key": "!items!ETfJe1fdCO6p4DxL",
+ "name": "Économie d'énergie",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 2. Une fois par tour actif, une utilisation de la Carte s'effectue sans payer son point obligatoire. Ce point gratuit ne compte pas dans le Plafond d'Audace. L'Énergie investie en plus fonctionne normalement (+1D6 chacune)."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

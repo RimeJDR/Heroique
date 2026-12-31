@@ -1,0 +1,22 @@
+{
+ "_id": "Al02IK5BF7LWybEX",
+ "_key": "!items!Al02IK5BF7LWybEX",
+ "name": "Patron · Origine",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 4000,
+ "folder": null
+}

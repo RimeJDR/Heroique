@@ -1,0 +1,52 @@
+{
+ "_id": "AppHf5cupQ8qfHUR",
+ "_key": "!actors!AppHf5cupQ8qfHUR",
+ "name": "Sous-chef",
+ "type": "adversaire",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "rang": "souschef",
+  "energie": {
+   "max": 3,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "reserve": 5,
+  "depenseMax": 2,
+  "pointsPouvoir": 3,
+  "actions": {
+   "max": 0,
+   "value": 0
+  },
+  "fort": "",
+  "faible": "",
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "description": "Il encadre les Sbires et tient seul face à un héros pendant un ou deux tours.",
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Sous-chef",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

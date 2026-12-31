@@ -1,0 +1,9 @@
+<section class="tab hq-onglet {{tabs.coup.cssClass}}" data-group="fiche" data-tab="coup" style="--c:{{couleur}}">
+  <div class="hq-panneau-corps plein">
+    <span class="hq-label">Le Coup spécial</span>
+    <p class="hq-aide">Un geste signature, accessible à partir du niveau 3. Les réussites sont doublées jusqu'au niveau de la Carte. Un seul par Séance et par héros.</p>
+    <label class="hq-champ"><span class="hq-label">Nom</span><input type="text" name="system.coupSpecial.nom" value="{{source.coupSpecial.nom}}" placeholder="Mur du son, Chute libre…"></label>
+    <label class="hq-champ"><span class="hq-label">La phrase qui l'accompagne</span><textarea class="hq-texte" name="system.coupSpecial.texte" rows="3" placeholder="Ce que dit ou fait le héros quand il le déclenche.">{{source.coupSpecial.texte}}</textarea></label>
+    <div class="hq-cases"><label class="hq-case"><input type="checkbox" name="system.coupSpecial.utilise" {{#if source.coupSpecial.utilise}}checked{{/if}}> Déjà utilisé pendant cette Séance</label></div>
+  </div>
+</section>

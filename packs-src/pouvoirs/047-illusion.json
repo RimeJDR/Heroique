@@ -1,0 +1,48 @@
+{
+ "_id": "L40oQtcPOaXCLEjQ",
+ "_key": "!items!L40oQtcPOaXCLEjQ",
+ "name": "Illusion",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous projetez dans l'esprit des gens des sensations fausses, d'un réalisme parfait. Ceux qui y croient réagissent comme si c'était vrai, et souffrent même des coups illusoires, sans en mourir. Une cible qui a de bonnes raisons de douter peut voir au travers. Vos illusions trompent les esprits, pas les machines ni le monde : un faux plancher ne porte rien, un faux feu ne brûle rien.",
+  "niveaux": {
+   "n1": "Une image ou un son, immobile.",
+   "n2": "Une scène qui bouge et qui parle.",
+   "n3": "Tous les sens trompés à la fois.",
+   "n4": "Une foule entière partage le mirage.",
+   "n5": "Un monde factice, plus vrai que le vrai."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une cible",
+  "duree": "Scène",
+  "degats": "Psychiques",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

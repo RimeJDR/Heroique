@@ -1,0 +1,61 @@
+{
+ "_id": "8IrUStfywoof5f6i",
+ "_key": "!items!8IrUStfywoof5f6i",
+ "name": "Voyage dimensionnel",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "mouvement",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous passez d'une dimension à l'autre à volonté. Les mondes que vous connaissez déjà s'ouvrent librement devant vous ; atteindre une dimension inconnue est bien plus risqué : vous pouvez n'arriver nulle part, ou arriver sonné, incapable d'agir un moment. Avec le temps, ces passages deviennent sûrs, même vers des mondes que vous n'avez jamais vus.",
+  "niveaux": {
+   "n1": "Un monde voisin, presque semblable au nôtre.",
+   "n2": "Quelques dimensions familières.",
+   "n3": "Des mondes étranges, mais connus.",
+   "n4": "Des dimensions lointaines et hostiles.",
+   "n5": "N'importe quel monde."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Instantanée",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Passage raté",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "5zqeFD4u3Dk7FHLX"
+}

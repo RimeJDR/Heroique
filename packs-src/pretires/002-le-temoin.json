@@ -1,0 +1,233 @@
+{
+ "_id": "9OVEg6dN49FZ7VDR",
+ "_key": "!actors!9OVEg6dN49FZ7VDR",
+ "name": "Le Témoin",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/le-temoin.jpg",
+ "system": {
+  "identite": "Harriet Lindqvist, 34 ans, experte en sinistres",
+  "accroche": "Esprit, enquêtrice",
+  "concept": "Experte en sinistres surhumains : elle lit les lieux et les menteurs, et ne sait pas mentir.",
+  "regard": "Invisible pour le public, appréciée de la police, redoutée des agences.",
+  "caracteristiques": {
+   "coordination": 1,
+   "constitution": 1,
+   "sens": 3,
+   "savoir": 3,
+   "presence": 2
+  },
+  "competences": {
+   "bagarre": 0,
+   "athletisme": 1,
+   "endurance": 1,
+   "precision": 1,
+   "survie": 0,
+   "vigilance": 3,
+   "investigation": 3,
+   "technologie": 1,
+   "erudition": 2,
+   "tactique": 1,
+   "persuasion": 1,
+   "psychologie": 3,
+   "bluff": 0,
+   "discretion": 2,
+   "prestance": 1
+  },
+  "energie": {
+   "max": 6,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 3,
+   "value": 3
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "La vérité telle qu'elle s'est passée, pas telle qu'elle arrange",
+    "score": 3,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Je ne lis jamais un coéquipier sans son accord",
+    "score": 1,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "Les victimes sont indemnisées avant les actionnaires",
+    "score": 2,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "0F0AXCwGgI2ZC8Y5",
+   "_key": "!actors.items!9OVEg6dN49FZ7VDR.0F0AXCwGgI2ZC8Y5",
+   "name": "Monsieur et Madame Tout-le-Monde",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Infiltration du quotidien",
+    "description": "Sans costume ni pouvoir, elle passe partout, échappe à la surveillance et inspire confiance aux civils."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 11000,
+   "folder": null
+  },
+  {
+   "_id": "SCCx4WHWuhSE0o9M",
+   "_key": "!actors.items!9OVEg6dN49FZ7VDR.SCCx4WHWuhSE0o9M",
+   "name": "Code moral rigide",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 3,
+    "declencheur": "Dès qu'elle tente de tromper.",
+    "domaine": "Mensonge, chantage, manipulation.",
+    "description": "Table 2D6 : 10. Menottes éthiques : des principes absolus vous interdisent toute compromission."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 8000,
+   "folder": null
+  },
+  {
+   "_id": "3W2jV2DcVYzh9VkL",
+   "_key": "!actors.items!9OVEg6dN49FZ7VDR.3W2jV2DcVYzh9VkL",
+   "name": "Télépathie",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "esprit",
+    "double": false,
+    "niveau": 2,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous lisez dans l'esprit des gens et leur transmettez vos pensées. Les esprits plus faibles que le vôtre s'ouvrent sans résistance ; les volontés plus fortes vous restent fermées, sauf si vous forcez le passage. Vous sentez aussitôt quand quelqu'un tente de lire vos pensées, et pouvez lui barrer la route : entre deux télépathes, le plus fort l'emporte.",
+    "niveaux": {
+     "n1": "Les émotions et les pensées de surface.",
+     "n2": "Une conversation silencieuse, à distance.",
+     "n3": "Les souvenirs que la cible veut cacher.",
+     "n4": "Un esprit relié à des dizaines de kilomètres.",
+     "n5": "Les pensées de n'importe qui dans la région."
+    },
+    "portee": "Moyenne",
+    "cibles": "Une cible",
+    "duree": "Instantanée",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "byrPOx7gmuqujjIW",
+   "_key": "!actors.items!9OVEg6dN49FZ7VDR.byrPOx7gmuqujjIW",
+   "name": "Postcognition",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "perception",
+    "double": false,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous percevez le passé d'un objet ou d'un lieu en le touchant ou en vous y tenant. Vous ressentez d'abord des impressions fortes et les émotions de l'instant ; avec un vrai succès, vous assistez à la scène comme si vous y étiez. Plus le passé est lointain, plus il est difficile à atteindre. Parfois, une vision vous saisit sans prévenir.",
+    "niveaux": {
+     "n1": "La journée qui vient de s'écouler.",
+     "n2": "Une semaine en arrière.",
+     "n3": "Quelques mois en arrière.",
+     "n4": "Une année ou plus.",
+     "n5": "Des siècles, comme si c'était hier."
+    },
+    "portee": "Contact",
+    "cibles": "Un objet ou un lieu",
+    "duree": "Instantanée",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Le Témoin",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/le-temoin.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

@@ -1,0 +1,73 @@
+{
+ "_id": "WOkmqNpUvB3T074n",
+ "_key": "!items!WOkmqNpUvB3T074n",
+ "name": "Augmentation de capacité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous puisez dans vos réserves pour pousser une Caractéristique au-delà de ses limites : force colossale, réflexes fulgurants ou esprit éclatant. Choisissez-la une fois pour toutes. Elle gagne +1 par niveau de cette Carte, et le garde pendant autant d'actions qui s'en servent. Puis l'effort se paie : ce bonus devient un malus, sans descendre sous 1, pendant autant de tours, ou jusqu'à la fin de la Scène si elle vient avant.",
+  "niveaux": {
+   "n1": "Un léger mieux, à peine au-dessus de vous.",
+   "n2": "Le niveau d'un athlète ou d'un expert.",
+   "n3": "Le meilleur dont un humain soit capable.",
+   "n4": "Nettement au-delà de l'humain.",
+   "n5": "Un niveau hors norme, le temps d'un exploit."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Quelques actions",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "caracteristiques.*",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Contrecoup",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "caracteristiques.*",
+    "valeur": -1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "Tour (niveau)",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

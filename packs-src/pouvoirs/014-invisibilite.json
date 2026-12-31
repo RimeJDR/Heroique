@@ -1,0 +1,61 @@
+{
+ "_id": "Y8RFVJafNuUCd6Qh",
+ "_key": "!items!Y8RFVJafNuUCd6Qh",
+ "name": "Invisibilité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous disparaissez aux yeux des autres quand vous le voulez. On peut encore vous repérer autrement que par la vue : un bruit de pas, une odeur, la pluie qui ruisselle sur vos épaules. En touchant une personne ou un objet, vous pouvez aussi le rendre invisible, tant que vous gardez le contact. Plus votre pouvoir grandit, plus ce que vous cachez peut être grand.",
+  "niveaux": {
+   "n1": "Vous et ce que vous portez.",
+   "n2": "Une personne ou un objet que vous touchez.",
+   "n3": "Une voiture, ou un petit groupe.",
+   "n4": "Un camion, ou toute une équipe.",
+   "n5": "Un bâtiment entier disparaît des regards."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "etat",
+    "etat": "Invisible",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

@@ -1,0 +1,18 @@
+{
+ "_id": "zHcnhBQfPGzZFpXn",
+ "_key": "!items!zHcnhBQfPGzZFpXn",
+ "name": "Réaction de légende",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "Quand il est visé",
+  "description": "Il réagit sans payer d'Énergie, même s'il n'en a plus de Disponible. Comme tout point obligatoire, le point économisé ne fournit aucun D6."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 1000,
+ "folder": null
+}

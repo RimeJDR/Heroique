@@ -1,0 +1,61 @@
+{
+ "_id": "CGBmNdQ2afndm7QQ",
+ "_key": "!items!CGBmNdQ2afndm7QQ",
+ "name": "Immortalité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "defense",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous ne vieillissez pas, et la mort ne vous garde pas. Quand vous devriez tomber hors de combat, vous vous relevez, autant de fois par Scène que le niveau de cette Carte ; la fois suivante, vous tombez pour de bon. Chaque retour se paie : placez en Blessures autant d'Énergie que de retours faits dans la Scène, celui-ci compris, et tout le reste en Énergie Utilisée.",
+  "niveaux": {
+   "n1": "Vous ne vieillissez plus.",
+   "n2": "Vous survivez à des blessures mortelles.",
+   "n3": "Vous vous relevez encore et encore.",
+   "n4": "Vos membres perdus repoussent.",
+   "n5": "Vous revenez de tout, même des cendres."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Retours",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "retours",
+    "valeur": 1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "7krunhhYU8Dc53tZ"
+}

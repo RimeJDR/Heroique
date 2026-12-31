@@ -1,0 +1,48 @@
+{
+ "_id": "6wmjpwJdRldpAmiu",
+ "_key": "!items!6wmjpwJdRldpAmiu",
+ "name": "Immatérialité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous perdez votre substance et passez hors du monde physique. Les coups et les balles vous traversent sans vous blesser, et vous passez à travers les murs ; seul un champ d'énergie peut encore vous arrêter. En échange, vous ne pouvez plus rien toucher ni déplacer tant que vous êtes immatériel. Les pouvoirs de l'esprit, eux, vous atteignent toujours, et restent à votre portée.",
+  "niveaux": {
+   "n1": "Vous traversez une porte, une cloison.",
+   "n2": "Murs et planchers ne vous arrêtent plus.",
+   "n3": "Vous traversez un mur de béton armé.",
+   "n4": "Les champs d'énergie faibles cèdent aussi.",
+   "n5": "Aucune barrière ne vous retient."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous le voulez",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

@@ -1,0 +1,98 @@
+{
+  "TYPES": {
+    "Actor": {
+      "heros": "Héros",
+      "adversaire": "Adversaire",
+      "qg": "Quartier Général"
+    },
+    "Item": {
+      "pouvoir": "Carte de Pouvoir",
+      "equipement": "Équipement",
+      "origine": "Origine",
+      "trouble": "Trouble",
+      "restriction": "Restriction",
+      "contrepartie": "Contrepartie",
+      "module": "Module de QG",
+      "action": "Action spéciale",
+      "balafre": "Balafre"
+    }
+  },
+  "HEROIQUE": {
+    "Fiches": {
+      "heros": "Fiche de héros",
+      "adversaire": "Fiche d'adversaire",
+      "pouvoir": "Carte de Pouvoir",
+      "equipement": "Fiche d'Équipement",
+      "origine": "Fiche d'Origine",
+      "trouble": "Fiche de Trouble",
+      "qg": "Fiche du Quartier Général",
+      "restriction": "Fiche de Restriction",
+      "contrepartie": "Fiche de Contrepartie",
+      "module": "Fiche de Module",
+      "action": "Fiche d'Action spéciale",
+      "balafre": "Fiche de Balafre"
+    },
+    "Reglages": {
+      "sceneAction": {
+        "nom": "Scène d'action en cours",
+        "aide": "En scène d'action, toute action ou Réaction coûte au moins 1 Énergie. Hors scène d'action, rien ne se dépense."
+      },
+      "tourDeGroupe": {
+        "nom": "Tour de Groupe en cours"
+      },
+      "jetsCaches": {
+        "nom": "Jets des PNJ cachés aux joueurs"
+      },
+      "relais": {
+        "nom": "Relais de la scène d'action : qui joue, qui a joué"
+      }
+    }
+  },
+  "MENU": {
+    "Reload": "Recharger l’application",
+    "Logout": "Se déconnecter",
+    "Players": "Gestion des utilisateurs"
+  },
+  "GAME": {
+    "ReturnSetup": "Retour à la configuration"
+  },
+  "NUE": {
+    "FirstLaunchHeader": "Pour bien démarrer",
+    "FirstLaunchBody": "Ce monde est tout neuf. Pour commencer, ajoutez d’abord les joueurs dont vous avez besoin dans la <a class=\"nue-tab\" data-tab=\"settings\">Gestion des utilisateurs</a>. Vous pourrez ensuite leur créer des <a class=\"nue-tab\" data-tab=\"actors\">Acteurs</a>, ainsi que tous les autres personnages importants de votre partie. Les cartes et les décors se préparent dans les <a class=\"nue-tab\" data-tab=\"scenes\">Scènes</a>, et les aides de jeu, les notes et le reste des informations se rangent dans les <a class=\"nue-tab\" data-tab=\"journal\">Journaux</a>.",
+    "FirstLaunchKB": "Prenez le temps d’explorer tous les onglets de cette barre latérale. Pour aller plus loin, la série du <a href=\"https://foundryvtt.com/article/tutorial/\" target=\"_blank\">Tutoriel du maître du jeu</a> vous attend dans la <a href=\"https://foundryvtt.com/kb/\" target=\"_blank\">Base de connaissances</a> de Foundry, en anglais.",
+    "FirstLaunchHint": "<i class=\"fas fa-info-circle\"></i> Un clic droit sur cette carte la détache dans sa propre fenêtre. Un clic droit sur l’icône de bulle, tout en haut, détache l’onglet de discussion entier, et il en va de même pour les autres onglets de la barre latérale.",
+    "FirstLaunchInvite": "Inviter vos joueurs",
+    "FirstLaunchInviteBody": "Quand tout est prêt et que vous voulez inviter vos joueurs, envoyez-leur le lien de votre monde, que vous trouverez dans les <a class=\"nue-action\" data-action=\"invite\">Liens d’invitation</a>.",
+    "FirstLaunchTroubleshooting": "Si la fenêtre des liens d’invitation indique que votre connexion est fermée, il faut sans doute rediriger un port sur votre box. Le <a href=\"https://foundryvtt.com/article/port-forwarding/\" target=\"_blank\">guide de redirection de port</a> explique comment faire, en anglais. S’il vous faut encore de l’aide, le Discord de Foundry vous accueille : Le salon <a href=\"https://discord.com/channels/170995199584108546/689889940590690323\" target=\"_blank\">#install-and-connection</a> pour les soucis d’invitation, <a href=\"https://discord.com/channels/170995199584108546/486930822465716249\" target=\"_blank\">#troubleshooting</a> pour les problèmes du logiciel en général, et <a href=\"https://discord.com/channels/170995199584108546/713259405667205193\" target=\"_blank\">#core-how-to</a> pour apprendre à faire quelque chose dans Foundry VTT."
+  },
+  "CHAT": {
+    "To": "À",
+    "FlushWarning": "Tous les messages du tchat seront supprimés pour de bon."
+  },
+  "TIME": {
+    "Now": "À l’instant",
+    "Since": "Il y a {since}"
+  },
+  "COMMON": {
+    "Yes": "Oui",
+    "No": "Non",
+    "Confirm": "Confirmer",
+    "Cancel": "Annuler",
+    "Delete": "Supprimer",
+    "AreYouSure": "Voulez-vous continuer ?"
+  },
+  "DOCUMENT": {
+    "Delete": "Suppression"
+  },
+  "SIDEBAR": {
+    "DeleteWarning": "La suppression est définitive, sans retour possible.",
+    "DeleteManyWarning": "La suppression de ces {count} éléments est définitive, sans retour possible."
+  },
+  "FOLDER": {
+    "DeleteWarning": "Ce dossier et tout son contenu seront supprimés pour de bon, sans retour possible.",
+    "RemoveWarning": "Ce dossier sera supprimé pour de bon, et son contenu remontera dans le dossier parent."
+  },
+  "TOKEN": {
+    "DeleteCombatantWarning": "Ce jeton est dans un combat : Sa place dans le suivi de combat sera supprimée avec lui."
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "_id": "Mxzwrcez1oQTgwQg",
+ "_key": "!items!Mxzwrcez1oQTgwQg",
+ "name": "Repli",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "À la fin du tour d'un héros",
+  "description": "Un Déplacement standard gratuit."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

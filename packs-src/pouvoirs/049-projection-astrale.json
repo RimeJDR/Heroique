@@ -1,0 +1,48 @@
+{
+ "_id": "80JItgCMpJjCh3Hu",
+ "_key": "!items!80JItgCMpJjCh3Hu",
+ "name": "Projection astrale",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "esprit",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Votre esprit quitte votre corps et voyage sous forme astrale. Invisible et intangible, il traverse les murs et vole où bon lui semble ; seuls les télépathes et les êtres de l'astral le perçoivent. Mais il ne peut rien toucher dans le monde physique, et vos pouvoirs mentaux y perdent de leur force. Pendant ce temps, votre corps dort, sans défense : vous sentez tout ce qu'il subit, et s'il meurt, vous restez prisonnier de l'astral.",
+  "niveaux": {
+   "n1": "Quelques secondes, à une pièce du corps.",
+   "n2": "Quelques minutes dans un immeuble.",
+   "n3": "Une heure dans un pâté de maisons.",
+   "n4": "Une demi-journée dans un quartier entier.",
+   "n5": "Une journée entière, à travers toute une ville."
+  },
+  "portee": "Moyenne",
+  "cibles": "Soi-même",
+  "duree": "Selon le niveau",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "dNRP5Gz4Q8t5x6Fz"
+}

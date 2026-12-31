@@ -1,0 +1,12 @@
+<section class="tab hq-onglet {{tabs.notes.cssClass}}" data-group="fiche" data-tab="notes">
+  <div class="hq-panneau" style="--c:#19B5E8">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-user-secret"></i><h3>Qui est-ce ?</h3></div>
+    <div class="hq-panneau-corps">{{#if apercu}}<p class="hq-paragraphe">{{#if source.description}}{{source.description}}{{else}}Rien de connu pour l'instant.{{/if}}</p>{{else}}<textarea class="hq-texte" name="system.description" rows="6" placeholder="{{#if mj}}Son allure, ce qu'il veut, comment il se bat. Les joueurs à qui vous montrez la fiche lisent ce texte, et rien d'autre.{{else}}Son allure, ce qu'il veut, comment il se bat.{{/if}}">{{source.description}}</textarea>{{/if}}</div>
+  </div>
+  {{#if mj}}
+  <div class="hq-panneau" style="--c:#8E44AD">
+    <div class="hq-panneau-tete"><i class="fa-solid fa-eye-slash"></i><h3>Notes du MJ</h3><span class="hq-note">MJ seulement</span></div>
+    <div class="hq-panneau-corps"><textarea class="hq-texte" name="system.notes" rows="10" placeholder="Ce que les joueurs ne doivent pas lire.">{{source.notes}}</textarea></div>
+  </div>
+  {{/if}}
+</section>

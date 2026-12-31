@@ -1,0 +1,18 @@
+{
+ "_id": "oFUhsjYjAHGfupWp",
+ "_key": "!items!oFUhsjYjAHGfupWp",
+ "name": "Rescapé du bitume et des pistes",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Instinct de survie",
+  "description": "Table 2D6 : 8. Nomades, casse-cou de la route, aventuriers des grands espaces. Vous réparez, pilotez ou improvisez un moyen de transport avec n'importe quelle ferraille. En milieu hostile, vous trouvez toujours de quoi nourrir et abriter votre groupe, et la météo ne vous prend jamais au dépourvu."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 6000,
+ "folder": null
+}

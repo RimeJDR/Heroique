@@ -1,0 +1,57 @@
+{
+ "_id": "OYLuR181QR7vXcxl",
+ "_key": "!items!OYLuR181QR7vXcxl",
+ "name": "Canon à impulsion",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "armement",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Ses tirs assomment sans tuer. +1D6 pour briser une vitre, une serrure ou une chaîne.",
+  "niveaux": {
+   "n1": "Tir de recul. Action Physique : La cible touchée recule d'un cran.",
+   "n2": "Saut de recul. Crosse renforcée. Action Tierce : Tiré vers le sol, il vous projette jusqu'à portée Moyenne.",
+   "n3": "Mur d'air. Condensateur. Action Physique : Un mur d'air protège la zone visée des projectiles, Tour (1).",
+   "n4": "Souffle. Canon évasé. Action Physique : Ceux d'une zone Proche sont À terre.",
+   "n5": "Tir perforant. Compresseur. Action Physique : Le tir traverse un mur ordinaire et frappe la cible derrière."
+  },
+  "base": "Moyenne · Précision + Sens · illimité",
+  "effet": "",
+  "description": "Un fusil trapu sans munitions : il comprime l'air et le relâche d'un coup.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour briser une vitre, une serrure ou une chaîne",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Souffle",
+    "sorte": "etat",
+    "etat": "À terre",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 4
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "izcvGVicVg6wGrfS"
+}

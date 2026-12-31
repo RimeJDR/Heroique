@@ -1,0 +1,22 @@
+{
+ "_id": "Bd2q3zHFqko87YMZ",
+ "_key": "!items!Bd2q3zHFqko87YMZ",
+ "name": "Patron · Balafre",
+ "type": "balafre",
+ "img": "icons/svg/blood.svg",
+ "system": {
+  "caracteristique": "",
+  "description": ""
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 10000,
+ "folder": null
+}

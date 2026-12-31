@@ -1,0 +1,17 @@
+{
+ "_id": "rxyO4TprtPL7J5mF",
+ "_key": "!items!rxyO4TprtPL7J5mF",
+ "name": "Déclenchement réflexe",
+ "type": "contrepartie",
+ "img": "icons/svg/upgrade.svg",
+ "system": {
+  "description": "Table 2D6 : 6. Une fois par Scène, vous utilisez la Carte en Réaction sans payer son coût minimal, même sans Énergie Disponible. Comme tout point obligatoire, le point économisé ne fournit aucun D6. Aucun supplément n'est possible."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

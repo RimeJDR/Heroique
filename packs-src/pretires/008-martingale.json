@@ -1,0 +1,246 @@
+{
+ "_id": "EwafIw2THZ5PJ6CQ",
+ "_key": "!actors!EwafIw2THZ5PJ6CQ",
+ "name": "Martingale",
+ "type": "heros",
+ "img": "systems/heroique/images/pretires/martingale.jpg",
+ "system": {
+  "identite": "Stavros « Stan » Petrakis, 22 ans, joueur de poker en streaming",
+  "accroche": "Stratège",
+  "concept": "Parieur banni des plateformes, qui fait pencher la chance et lit la table avant tout le monde.",
+  "regard": "Un petit malin trop chanceux pour ses abonnés, un casier pour la police.",
+  "caracteristiques": {
+   "coordination": 1,
+   "constitution": 1,
+   "sens": 2,
+   "savoir": 3,
+   "presence": 3
+  },
+  "competences": {
+   "bagarre": 0,
+   "athletisme": 1,
+   "endurance": 1,
+   "precision": 1,
+   "survie": 0,
+   "vigilance": 2,
+   "investigation": 2,
+   "technologie": 1,
+   "erudition": 2,
+   "tactique": 3,
+   "persuasion": 1,
+   "psychologie": 2,
+   "bluff": 3,
+   "discretion": 0,
+   "prestance": 1
+  },
+  "energie": {
+   "max": 5,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "audace": {
+   "max": 4,
+   "value": 4
+  },
+  "depense": 0,
+  "motivations": {
+   "personnelle": {
+    "texte": "Je ne triche plus que pour les bonnes raisons",
+    "score": 2,
+    "invoquee": false
+   },
+   "groupe": {
+    "texte": "Je mise sur mes partenaires, jamais contre eux",
+    "score": 3,
+    "invoquee": false
+   },
+   "societale": {
+    "texte": "La maison ne doit pas toujours gagner",
+    "score": 1,
+    "invoquee": false
+   }
+  },
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "apparence": "",
+  "histoire": "",
+  "notes": "",
+  "xp": {
+   "disponible": 0,
+   "total": 0,
+   "journal": ""
+  }
+ },
+ "items": [
+  {
+   "_id": "4DxLZz9kyKjbFIff",
+   "_key": "!actors.items!EwafIw2THZ5PJ6CQ.4DxLZz9kyKjbFIff",
+   "name": "Venant de la rue",
+   "type": "origine",
+   "img": "icons/svg/house.svg",
+   "system": {
+    "avantage": "Système D",
+    "description": "+2D6 aux tests sociaux ou d'enquête dans les bas-fonds. 1 fois par Séance : un indicateur fournit abri, rumeur ou matériel."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "Hx4RMwq4GNqBgTOL",
+   "_key": "!actors.items!EwafIw2THZ5PJ6CQ.Hx4RMwq4GNqBgTOL",
+   "name": "Responsabilité familiale",
+   "type": "trouble",
+   "img": "icons/svg/hazard.svg",
+   "system": {
+    "malus": 2,
+    "declencheur": "1 fois par Scène, au choix du MJ.",
+    "domaine": "Tests de temps ou de patience.",
+    "description": "Table 2D6 : 3. Double vie épuisante : un proche, un enfant ou un conjoint dépend entièrement de vous."
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 1000,
+   "folder": null
+  },
+  {
+   "_id": "wjeE1ZQ4HTSOpvCN",
+   "_key": "!actors.items!EwafIw2THZ5PJ6CQ.wjeE1ZQ4HTSOpvCN",
+   "name": "Contrôle des probabilités",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "controle",
+    "double": true,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "",
+    "description": "Vous tordez la chance. Juste avant qu'un allié ou un ennemi lance les dés, vous ajoutez ou retirez des réussites à son jet : le coup de feu manque sa cible, la porte cède du premier coup. Chaque niveau ajoute un palier : vous pesez une fois de toute votre force, deux fois d'un cran de moins, et ainsi de suite jusqu'aux petits coups de pouce. Tout se recharge à chaque Scène.",
+    "niveaux": {
+     "n1": "1 × 1 réussite.",
+     "n2": "1 × 2 réussites et 2 × 1 réussite.",
+     "n3": "1 × 3, 2 × 2 et 3 × 1 réussite.",
+     "n4": "1 × 4, 2 × 3, 3 × 2 et 4 × 1 réussite.",
+     "n5": "1 × 5, 2 × 4, 3 × 3, 4 × 2 et 5 × 1 réussite."
+    },
+    "portee": "Moyenne",
+    "cibles": "Un jet",
+    "duree": "Instantanée",
+    "degats": "",
+    "skin": false,
+    "effets": [],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "_id": "0AHhLaNbGum34e5c",
+   "_key": "!actors.items!EwafIw2THZ5PJ6CQ.0AHhLaNbGum34e5c",
+   "name": "Bouclier mental",
+   "type": "pouvoir",
+   "img": "icons/svg/lightning.svg",
+   "system": {
+    "type": "esprit",
+    "double": false,
+    "niveau": 1,
+    "competence": "",
+    "manifestation": "",
+    "description": "Votre esprit est une forteresse. Tout pouvoir mental dirigé contre vous perd de sa force en heurtant votre bouclier : télépathie, domination, illusions ou décharges mentales. Les attaques les plus faibles s'y brisent sans effet ; les plus fortes passent encore, mais affaiblies. Vous sentez aussi quand un esprit étranger cherche à forcer vos défenses.",
+    "niveaux": {
+     "n1": "Les suggestions et les tours d'esprit.",
+     "n2": "La lecture de pensées ordinaire.",
+     "n3": "Les dominations et les illusions.",
+     "n4": "Les assauts des télépathes puissants.",
+     "n5": "Un esprit imprenable."
+    },
+    "portee": "Contact",
+    "cibles": "Soi-même",
+    "duree": "Permanent",
+    "degats": "",
+    "skin": false,
+    "effets": [
+     {
+      "nom": "",
+      "sorte": "alteration",
+      "etat": "Aveuglé",
+      "cible": "resistances.resolution",
+      "valeur": 1,
+      "parNiveau": true,
+      "quand": "contre un pouvoir mental",
+      "duree": "",
+      "passif": true,
+      "niveau": 1
+     }
+    ],
+    "coupSpecial": {
+     "nom": "",
+     "texte": "",
+     "utilise": false
+    },
+    "restriction": {
+     "nom": "",
+     "texte": ""
+    },
+    "contrepartie": {
+     "nom": "",
+     "texte": ""
+    }
+   },
+   "effects": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Martingale",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "systems/heroique/images/pretires/martingale.jpg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

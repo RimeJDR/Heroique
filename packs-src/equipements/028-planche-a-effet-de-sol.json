@@ -1,0 +1,69 @@
+{
+ "_id": "HGuIwSl7xdZWPU7F",
+ "_key": "!items!HGuIwSl7xdZWPU7F",
+ "name": "Planche à effet de sol",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "propulseur",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous glissez sur tout terrain et sur l'eau sans test. +1D6 dans une poursuite.",
+  "niveaux": {
+   "n1": "Rampe. Action Physique : Vous franchissez d'un trait un vide ou un obstacle à portée Moyenne.",
+   "n2": "Remorque. Câble. Action Tierce : Vous vous accrochez à un véhicule ou tractez un allié.",
+   "n3": "Sillage. Souffle. Action Physique : Ceux qui sont à votre Contact à la fin de votre tour sont À terre.",
+   "n4": "Mur d'eau. Action Physique : Votre passage soulève un écran. Ceux d'une zone Proche gagnent Protection 1, Tour (1).",
+   "n5": "Surf aérien. Coussin élargi. Action Tierce : La planche vole à hauteur d'immeuble, toute la Scène."
+  },
+  "base": "Moyenne · Athlétisme + Coordination · illimité",
+  "effet": "",
+  "description": "Une planche sans roues qui flotte à une main du sol.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "dans une poursuite",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Sillage",
+    "sorte": "etat",
+    "etat": "À terre",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 3
+   },
+   {
+    "nom": "Mur d'eau",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "resistances.protection",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 4
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "63fh1pU1ANxqgnhB"
+}

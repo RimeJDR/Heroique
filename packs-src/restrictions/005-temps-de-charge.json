@@ -1,0 +1,17 @@
+{
+ "_id": "zXlgseBj8dlnBcs9",
+ "_key": "!items!zXlgseBj8dlnBcs9",
+ "name": "Temps de charge",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 7. Avant d'utiliser la Carte, vous consacrez l'Action de Pouvoir et l'Action Physique d'un même tour à la préparer, puis l'utilisez au tour actif suivant. Une Blessure subie entre-temps annule la charge."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null
+}

@@ -1,0 +1,69 @@
+{
+ "_id": "GQxwcu4sN81Gaqqy",
+ "_key": "!items!GQxwcu4sN81Gaqqy",
+ "name": "Arc modulaire",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "armement",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vos tirs sont silencieux. +1D6 pour toucher un objet inerte : corde, lampe, bouton.",
+  "niveaux": {
+   "n1": "Flèche câble. Action Physique : Elle plante un filin porteur jusqu'au point touché.",
+   "n2": "Flèche fumigène. Nouvelle tête. Action Physique : Ceux d'une zone Proche sont Aveuglés, Tour (1).",
+   "n3": "Flèche filet. Action Physique : La cible touchée est Entravée.",
+   "n4": "Flèche relais. Tête à puce. Action Physique : Elle peut viser une cible que vous ne voyez pas.",
+   "n5": "Volée. Carquois automatique. Action Physique : Vous tirez une flèche de votre choix sur trois cibles."
+  },
+  "base": "Lointaine · Précision + Sens · illimité",
+  "effet": "",
+  "description": "Un arc pliant à poulies et son carquois de têtes interchangeables.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour toucher un objet inerte : corde, lampe, bouton",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Flèche fumigène",
+    "sorte": "etat",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 2
+   },
+   {
+    "nom": "Flèche filet",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 3
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "izcvGVicVg6wGrfS"
+}

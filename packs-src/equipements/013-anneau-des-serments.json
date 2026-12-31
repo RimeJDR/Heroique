@@ -1,0 +1,69 @@
+{
+ "_id": "BjP7pqX47NnQVDpT",
+ "_key": "!items!BjP7pqX47NnQVDpT",
+ "name": "Anneau des serments",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "relique",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous savez si une promesse faite devant l'anneau a été rompue. +1D6 pour conclure un accord.",
+  "niveaux": {
+   "n1": "Parole donnée. Action Tierce : Celui qui rompt ce serment devient Vulnérable (Psychiques).",
+   "n2": "Rite du témoin. Action de Pouvoir : Vous savez où se trouve une personne liée à vous par serment.",
+   "n3": "Rite du partage. Réaction : Vous prenez sur vous l'État qui frappe un allié lié par serment.",
+   "n4": "Rite du relais. Action Tierce, une fois par Scène : Un allié lié par serment agit aussitôt à votre place.",
+   "n5": "Rite du châtiment. Action de Pouvoir : Celui qui a rompu un serment fait devant l'anneau est Dominé, Tour (1)."
+  },
+  "base": "Proche · Persuasion + Présence · illimité",
+  "effet": "",
+  "description": "Un anneau de fer noirci, gravé de noms que personne n'a écrits.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour conclure un accord",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Parole donnée",
+    "sorte": "etat",
+    "etat": "Vulnérable",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Rite du châtiment",
+    "sorte": "etat",
+    "etat": "Dominé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "nCzNPhphVHsNz8Yk"
+}

@@ -1,0 +1,8 @@
+<header class="hq-entete vert">
+  <div class="hq-entete-identite">
+    <input class="hq-nom" type="text" name="name" value="{{acteur.name}}" placeholder="Nom du Quartier Général" aria-label="Nom du Quartier Général">
+    <div class="hq-entete-puces"><input class="hq-puce-noire" type="text" name="system.lieu" value="{{source.lieu}}" placeholder="Où se trouve-t-il ?" aria-label="Lieu"></div>
+  </div>
+  <div class="hq-entete-vitaux"><span class="hq-vital"><span class="hq-vital-nom">Réserve commune</span><span class="hq-vital-valeur">{{s.reserve}} XP</span></span></div>
+  <button type="button" class="hq-portrait" data-action="portrait" data-tooltip="Image et jeton : cliquer pour les choisir, ou glisser une image ici" aria-label="Changer l'image de la fiche et celle du jeton"><img src="{{acteur.img}}" alt=""></button>
+</header>

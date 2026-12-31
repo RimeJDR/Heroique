@@ -1,0 +1,52 @@
+{
+ "_id": "ljCPxs7jxsGeZJi4",
+ "_key": "!items!ljCPxs7jxsGeZJi4",
+ "name": "Immunité",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "defense",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Un effet précis n'a aucune prise sur vous. Choisissez-le quand vous acquérez ce pouvoir : poisons et maladies, entraves, aveuglement, froid, acides, électricité, chaleur, magie, attaques mentales ou radiations. Vous activez votre immunité autant de fois par Scène que le niveau de cette Carte ; elle dure jusqu'à la fin de votre tour suivant. Un Point d'Audace ou une Blessure la recharge entièrement.",
+  "niveaux": {
+   "n1": "Une fois par Scène.",
+   "n2": "Deux fois par Scène.",
+   "n3": "Trois fois par Scène.",
+   "n4": "Quatre fois par Scène.",
+   "n5": "Cinq fois par Scène."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tour (1)",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "immunite"
+  }
+ },
+ "sort": 0,
+ "folder": "7krunhhYU8Dc53tZ"
+}

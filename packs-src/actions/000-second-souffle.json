@@ -1,0 +1,18 @@
+{
+ "_id": "0OINkbFBxf5CmKJh",
+ "_key": "!items!0OINkbFBxf5CmKJh",
+ "name": "Second souffle",
+ "type": "action",
+ "img": "icons/svg/explosion.svg",
+ "system": {
+  "moment": "Après avoir subi une Blessure",
+  "description": "Il déplace 2 Énergies Utilisées vers Disponibles."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

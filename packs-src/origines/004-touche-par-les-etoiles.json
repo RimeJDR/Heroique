@@ -1,0 +1,18 @@
+{
+ "_id": "SPCquIM4NTqpQ6TO",
+ "_key": "!items!SPCquIM4NTqpQ6TO",
+ "name": "Touché par les étoiles",
+ "type": "origine",
+ "img": "icons/svg/house.svg",
+ "system": {
+  "avantage": "Savoir cosmique",
+  "description": "Table 2D6 : 6. Ceux dont le destin a basculé au contact du cosmos ou d'une énergie extraterrestre. Vous comprenez toute langue inconnue, tout cryptage alien et toute technologie hors norme. Pendant une enquête, vous posez une question directe au MJ sur un phénomène étrange ou un artefact : il répond franchement."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

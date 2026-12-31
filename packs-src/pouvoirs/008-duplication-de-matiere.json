@@ -1,0 +1,48 @@
+{
+ "_id": "eQAl7dDeJezIFHqz",
+ "_key": "!items!eQAl7dDeJezIFHqz",
+ "name": "Duplication de matière",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "alteration",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "En touchant une matière ou une énergie, vous en prenez les propriétés : vous devenez acier, pierre, eau ou flamme. Si vous ne faites rien d'autre que vous adapter à une attaque qui vous frappe, vous prenez sa forme et elle ne vous blesse pas : face au lance-flammes, vous devenez feu. Seules les attaques sans matière ni énergie, qui visent l'esprit ou la vie, vous échappent.",
+  "niveaux": {
+   "n1": "Des matières simples : bois, pierre, eau.",
+   "n2": "Les métaux et les liquides denses.",
+   "n3": "Le feu, l'électricité, la glace.",
+   "n4": "Les énergies rares : lumière, radiations.",
+   "n5": "N'importe quelle matière ou énergie touchée."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Tant que vous gardez la forme",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "jD8jqTIFPoz34uem"
+}

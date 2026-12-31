@@ -1,0 +1,45 @@
+{
+ "_id": "3ydHZsiS39nB6RDl",
+ "_key": "!items!3ydHZsiS39nB6RDl",
+ "name": "Visière d'analyse",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "gadget",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous voyez dans le noir complet. +1D6 pour suivre une trace.",
+  "niveaux": {
+   "n1": "Scan. Action Tierce : Le MJ vous dit la matière et le point faible d'un objet en vue.",
+   "n2": "Rejeu. Mémoire tampon. Action Tierce : Vous revoyez image par image vos dix dernières minutes.",
+   "n3": "Marquage. Traceur. Action Tierce : Une cible vue cette Scène reste visible à travers murs et fumée.",
+   "n4": "Diagnostic. Action Tierce : Le MJ vous dit l'État, les Blessures et une faiblesse de la cible.",
+   "n5": "Anticipation. Processeur. Réaction : Vous voyez le coup venir et pouvez l'esquiver plus aisément."
+  },
+  "base": "Moyenne · Investigation + Sens · illimité",
+  "effet": "",
+  "description": "Une visière fine comme une paire de lunettes, saturée de capteurs.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour suivre une trace",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "58RjIyCKvPuUUFao"
+}

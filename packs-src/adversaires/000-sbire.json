@@ -1,0 +1,52 @@
+{
+ "_id": "B5t6WyeFaKQHiHfl",
+ "_key": "!actors!B5t6WyeFaKQHiHfl",
+ "name": "Sbire",
+ "type": "adversaire",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "rang": "sbire",
+  "energie": {
+   "max": 1,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "reserve": 3,
+  "depenseMax": 1,
+  "pointsPouvoir": 1,
+  "actions": {
+   "max": 0,
+   "value": 0
+  },
+  "fort": "",
+  "faible": "",
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "description": "Il est mis hors de combat dès sa première Blessure. Son point de pouvoir peut être remplacé par un gadget, un Équipement de niveau 1. Pour une bande, montez le nombre de Sbires : un seul test, +1D6 par Sbire en plus, +3D6 au plus.",
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Sbire",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

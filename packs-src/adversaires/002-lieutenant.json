@@ -1,0 +1,52 @@
+{
+ "_id": "dToA5alKlwXFfFQ5",
+ "_key": "!actors!dToA5alKlwXFfFQ5",
+ "name": "Lieutenant",
+ "type": "adversaire",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "rang": "lieutenant",
+  "energie": {
+   "max": 5,
+   "utilisee": 0,
+   "blessures": 0
+  },
+  "reserve": 7,
+  "depenseMax": 3,
+  "pointsPouvoir": 5,
+  "actions": {
+   "max": 1,
+   "value": 1
+  },
+  "fort": "",
+  "faible": "",
+  "resistances": {
+   "protection": 0,
+   "dissipation": 0,
+   "resolution": 0
+  },
+  "etats": [],
+  "description": "Il peut aussi porter un Équipement. Une Action spéciale par Scène.",
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Lieutenant",
+  "actorLink": false,
+  "disposition": -1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "energie"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

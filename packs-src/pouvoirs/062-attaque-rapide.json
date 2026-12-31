@@ -1,0 +1,52 @@
+{
+ "_id": "VZbCvj0wZ1U0K49q",
+ "_key": "!items!VZbCvj0wZ1U0K49q",
+ "name": "Attaque rapide",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "attaque",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous frappez à une vitesse prodigieuse : vous portez un coup de plus par niveau de cette Carte, là où les autres n'en portent qu'un. Chaque coup se résout séparément et coûte une Énergie : un enchaînement de poings, une rafale de lames, une volée de projectiles. À haut niveau, c'est une tempête de coups impossible à suivre des yeux.",
+  "niveaux": {
+   "n1": "Un double coup, sec et précis.",
+   "n2": "Une rafale de trois frappes.",
+   "n3": "Un enchaînement trop rapide pour l'œil.",
+   "n4": "Cinq coups en un battement de cœur.",
+   "n5": "Une tempête de coups sans aucune faille."
+  },
+  "portee": "Contact",
+  "cibles": "Une cible",
+  "duree": "Instantanée",
+  "degats": "Selon l'arme",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "mecanisme": "rapide"
+  }
+ },
+ "sort": 0,
+ "folder": "fuNZYgo0oVh19kjH"
+}

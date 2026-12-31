@@ -1,0 +1,20 @@
+{
+ "_id": "OPWsLB9q5q2EmP6Q",
+ "_key": "!items!OPWsLB9q5q2EmP6Q",
+ "name": "Dette criminelle",
+ "type": "trouble",
+ "img": "icons/svg/hazard.svg",
+ "system": {
+  "malus": 1,
+  "declencheur": "Toujours.",
+  "domaine": "Achat d'Équipement, corruption, négociation marchande. Vous ne pouvez pas réunir de grandes sommes sans alerter vos créanciers.",
+  "description": "Table 2D6 : 2. La Corde au cou : vous devez une somme colossale à des gens dangereux."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

@@ -1,0 +1,17 @@
+{
+ "_id": "C6w9MqwU4iDiDIwB",
+ "_key": "!items!C6w9MqwU4iDiDIwB",
+ "name": "Contact obligatoire",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 11. Aucun effet de la Carte ne se projette à distance : il faut toucher la cible ou l'objet affecté. Aucune option ne peut y déroger (Étendre la portée est impossible)."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 9000,
+ "folder": null
+}

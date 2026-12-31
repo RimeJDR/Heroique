@@ -1,0 +1,37 @@
+{
+ "_id": "QPvtNpFQMEullfW1",
+ "_key": "!actors!QPvtNpFQMEullfW1",
+ "name": "Patron · Quartier Général",
+ "type": "qg",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "lieu": "",
+  "description": "",
+  "reserve": 0,
+  "notes": ""
+ },
+ "items": [],
+ "effects": [],
+ "prototypeToken": {
+  "name": "Patron · Quartier Général",
+  "actorLink": true,
+  "disposition": 1,
+  "texture": {
+   "src": "icons/svg/mystery-man.svg"
+  },
+  "displayBars": 20,
+  "bar1": {
+   "attribute": null
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "heroique": {
+   "patron": true
+  }
+ },
+ "sort": 5000,
+ "folder": null
+}

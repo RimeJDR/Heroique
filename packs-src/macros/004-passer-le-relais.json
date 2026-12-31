@@ -1,0 +1,16 @@
+{
+ "_id": "t2rk5AYsXKlAPnlo",
+ "_key": "!macros!t2rk5AYsXKlAPnlo",
+ "name": "Passer le relais",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/target.svg",
+ "command": "game.heroique.macros.passerLeRelais();",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null
+}

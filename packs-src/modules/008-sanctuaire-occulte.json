@@ -1,0 +1,18 @@
+{
+ "_id": "WRoks9InBuhrQwcr",
+ "_key": "!items!WRoks9InBuhrQwcr",
+ "name": "Sanctuaire Occulte",
+ "type": "module",
+ "img": "icons/svg/tower.svg",
+ "system": {
+  "effet": "+1D6 aux tests d'étude, de détection ou d'analyse de phénomènes surnaturels depuis le QG. Il permet de traiter les malédictions ou corruptions qui touchent un héros ou un Équipement. Entre deux scénarios, il soigne une Balafre physique d'origine surnaturelle , causée par un pouvoir ou par la magie, par héros (voir III.D).",
+  "description": "Table 2D6 : 10. Espace purifié ou imprégné d'énergies mystiques."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

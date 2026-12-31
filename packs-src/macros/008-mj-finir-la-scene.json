@@ -1,0 +1,16 @@
+{
+ "_id": "vaPvM7ScNM0jTyMb",
+ "_key": "!macros!vaPvM7ScNM0jTyMb",
+ "name": "MJ · Finir la Scène",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/sun.svg",
+ "command": "game.heroique.macros.finir();",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 8000,
+ "folder": null
+}

@@ -1,0 +1,61 @@
+{
+ "_id": "ChXwfMZMpOyWDbG3",
+ "_key": "!items!ChXwfMZMpOyWDbG3",
+ "name": "Némésis",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "controle",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous annulez les pouvoirs des autres. D'un regard, vous visez une personne : pendant un tour, ses pouvoirs de niveau égal ou inférieur à celui de cette Carte s'éteignent, et les plus forts perdent autant de niveaux. Une seule cible à la fois, toujours : aucune option ne permet d'en viser plus. Et si votre tentative échoue, le contrecoup vous frappe.",
+  "niveaux": {
+   "n1": "Vous troublez un pouvoir naissant.",
+   "n2": "Vous affaiblissez le don d'un mutant.",
+   "n3": "Un pouvoir confirmé s'éteint d'un regard.",
+   "n4": "Les super-vilains sentent leur force fuir.",
+   "n5": "Aucun pouvoir ne résiste à votre regard."
+  },
+  "portee": "Moyenne",
+  "cibles": "Une seule cible",
+  "duree": "Un tour",
+  "degats": "",
+  "skin": false,
+  "effets": [
+   {
+    "nom": "Pouvoirs éteints",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "pouvoirs",
+    "valeur": -1,
+    "parNiveau": true,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 1
+   }
+  ],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "DwDlAoOPllVgNnwn"
+}

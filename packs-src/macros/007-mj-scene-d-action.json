@@ -1,0 +1,16 @@
+{
+ "_id": "9Sq6c61RY7vOPJyU",
+ "_key": "!macros!9Sq6c61RY7vOPJyU",
+ "name": "MJ · Scène d'action",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/combat.svg",
+ "command": "game.heroique.macros.sceneAction();",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 7000,
+ "folder": null
+}

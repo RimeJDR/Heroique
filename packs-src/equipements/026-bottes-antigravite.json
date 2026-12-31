@@ -1,0 +1,57 @@
+{
+ "_id": "hNdMg0vTtjXpbtu7",
+ "_key": "!items!hNdMg0vTtjXpbtu7",
+ "name": "Bottes antigravité",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "propulseur",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "Vous marchez sur les murs et les plafonds comme au sol. +1D6 pour garder l'équilibre.",
+  "niveaux": {
+   "n1": "Chute choisie. Action Physique : Vous « tombez » vers une surface à portée Moyenne.",
+   "n2": "Ancrage. Inverseur. Réaction : Vous résistez à ce qui vous déplace ou vous met À terre, Tour (1).",
+   "n3": "Champ porteur. Émetteur. Action Tierce : Un allié ou un objet Proche ne pèse presque plus rien, Tour (1).",
+   "n4": "Plafond. Action Physique : Une cible au Contact « tombe » vers le haut, Tour (1).",
+   "n5": "Zone zéro. Action Physique : Ceux d'une zone Proche flottent et sont Entravés, Tour (1)."
+  },
+  "base": "Moyenne · Athlétisme + Coordination · illimité",
+  "effet": "",
+  "description": "Des bottes lourdes à semelles lumineuses, qui génèrent un champ gravitationnel personnel.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour garder l'équilibre",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Zone zéro",
+    "sorte": "etat",
+    "etat": "Entravé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "63fh1pU1ANxqgnhB"
+}

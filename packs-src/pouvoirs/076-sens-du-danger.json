@@ -1,0 +1,48 @@
+{
+ "_id": "51vP4xtdwpZfAbWs",
+ "_key": "!items!51vP4xtdwpZfAbWs",
+ "name": "Sens du danger",
+ "type": "pouvoir",
+ "img": "icons/svg/lightning.svg",
+ "system": {
+  "type": "perception",
+  "double": false,
+  "niveau": 1,
+  "competence": "",
+  "manifestation": "",
+  "description": "Vous sentez le danger un instant avant qu'il ne frappe. Un frisson vous avertit de l'embuscade, du tireur sur le toit, du piège sous vos pieds. En combat, cet instinct guide vos esquives : il devient très difficile de vous toucher, car vous êtes déjà ailleurs quand le coup arrive. On ne vous prend presque jamais par surprise.",
+  "niveaux": {
+   "n1": "Un malaise vague, juste avant le coup.",
+   "n2": "Vous sentez d'où vient la menace.",
+   "n3": "Les embuscades ne vous surprennent plus.",
+   "n4": "Vous esquivez les balles avant le tir.",
+   "n5": "Le danger ne vous prend jamais de court."
+  },
+  "portee": "Contact",
+  "cibles": "Soi-même",
+  "duree": "Permanent",
+  "degats": "",
+  "skin": false,
+  "effets": [],
+  "coupSpecial": {
+   "nom": "",
+   "texte": "",
+   "utilise": false
+  },
+  "restriction": {
+   "nom": "",
+   "texte": ""
+  },
+  "contrepartie": {
+   "nom": "",
+   "texte": ""
+  }
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NzIE060cX2eg8T9J"
+}

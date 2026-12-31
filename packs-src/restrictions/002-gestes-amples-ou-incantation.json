@@ -1,0 +1,17 @@
+{
+ "_id": "ZbdsH2css5n67OlA",
+ "_key": "!items!ZbdsH2css5n67OlA",
+ "name": "Gestes amples ou incantation",
+ "type": "restriction",
+ "img": "icons/svg/padlock.svg",
+ "system": {
+  "description": "Table 2D6 : 4. Chaque utilisation de la Carte révèle le héros : son, lumière ou odeur annulent toute discrétion pour cette action. Elle est impossible si vous êtes ligoté ou bâillonné."
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null
+}

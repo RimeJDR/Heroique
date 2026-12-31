@@ -1,0 +1,16 @@
+{
+ "_id": "00zocVNgbmCAgEPD",
+ "_key": "!macros!00zocVNgbmCAgEPD",
+ "name": "Jet de Compétence",
+ "type": "script",
+ "scope": "global",
+ "author": "BOXC8Ee02WXtgNru",
+ "img": "icons/svg/d20-black.svg",
+ "command": "game.heroique.macros.competence();",
+ "ownership": {
+  "default": 2
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": null
+}

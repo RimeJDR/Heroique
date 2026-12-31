@@ -1,0 +1,81 @@
+{
+ "_id": "Lr1PsTN9QaaC72fi",
+ "_key": "!items!Lr1PsTN9QaaC72fi",
+ "name": "Sérum de la dernière chance",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "consommable",
+  "niveau": 1,
+  "porte": true,
+  "usages": 1,
+  "passif": "Il résiste aux chocs et ne s'évente pas. +1D6 pour stabiliser un blessé.",
+  "niveaux": {
+   "n1": "Antidouleur. Action Tierce : La cible remet 1 Blessure en Énergie Utilisée.",
+   "n2": "Formule antidote. Au choix : La dose met fin aux États Empoisonné, Malade et Paralysé de la cible.",
+   "n3": "Second souffle. Au choix : Une cible hors de combat se relève avec 1 Énergie Disponible.",
+   "n4": "Formule adrénaline. Au choix : La cible agit deux fois à son prochain tour, puis elle est Étourdie.",
+   "n5": "Formule phénix. Au choix, une fois par scénario : La cible guérit de toutes ses Blessures."
+  },
+  "base": "Proche · Érudition + Savoir · usages : Niveau",
+  "effet": "",
+  "description": "Un injecteur chromé, chargé d'un liquide ambré.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour stabiliser un blessé",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Formule adrénaline",
+    "sorte": "etat",
+    "etat": "Étourdi",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tour (1)",
+    "passif": false,
+    "niveau": 4
+   },
+   {
+    "nom": "Antidouleur",
+    "sorte": "soin",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": false,
+    "niveau": 1
+   },
+   {
+    "nom": "Formule phénix",
+    "sorte": "soin",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 99,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "",
+    "passif": false,
+    "niveau": 5
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "NhAGgnYeQCMrA6ZY"
+}

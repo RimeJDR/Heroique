@@ -1,0 +1,57 @@
+{
+ "_id": "OeTbSTFWMPxyxpnh",
+ "_key": "!items!OeTbSTFWMPxyxpnh",
+ "name": "Masque de cendre",
+ "type": "equipement",
+ "img": "icons/svg/item-bag.svg",
+ "system": {
+  "categorie": "relique",
+  "niveau": 1,
+  "porte": true,
+  "usages": 0,
+  "passif": "On se rappelle mal vos traits. +1D6 pour vous fondre dans une foule.",
+  "niveaux": {
+   "n1": "Visage emprunté. Action de Pouvoir : Vous portez le visage de la dernière personne touchée.",
+   "n2": "Rite d'oubli. Action de Pouvoir : Une cible Proche oublie la minute qui vient de s'écouler.",
+   "n3": "Rite du miroir. Réaction, une fois par Scène : Vous tentez de renvoyer à son auteur un État mental qui vous vise.",
+   "n4": "Rite du sans-visage. Action de Pouvoir : Vous êtes Invisible tant que vous n'attaquez pas.",
+   "n5": "Rite d'effacement. Action de Pouvoir, une fois par Séance : Toute une foule oublie vous avoir vu."
+  },
+  "base": "Proche · Bluff + Présence · illimité",
+  "effet": "",
+  "description": "Un masque gris et lisse, tiède au toucher, sans yeux ni bouche.",
+  "effets": [
+   {
+    "nom": "",
+    "sorte": "alteration",
+    "etat": "Aveuglé",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "pour vous fondre dans une foule",
+    "duree": "",
+    "passif": true,
+    "niveau": 1
+   },
+   {
+    "nom": "Rite du sans-visage",
+    "sorte": "etat",
+    "etat": "Invisible",
+    "cible": "des",
+    "valeur": 1,
+    "parNiveau": false,
+    "quand": "",
+    "duree": "Tant que la cause dure",
+    "passif": false,
+    "niveau": 4
+   }
+  ]
+ },
+ "effects": [],
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 0,
+ "folder": "nCzNPhphVHsNz8Yk"
+}

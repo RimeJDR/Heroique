@@ -5,7 +5,7 @@
   "version": "0.14.4",
   "url": "https://github.com/RimeJDR/H-ro-que",
   "manifest": "https://raw.githubusercontent.com/RimeJDR/H-ro-que/main/system.json",
-  "download": "https://github.com/RimeJDR/H-ro-que/releases/download/v0.14.4/heroique-0.14.4.zip",
+  "download": "https://github.com/RimeJDR/H-ro-que/archive/refs/tags/v0.14.4.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"

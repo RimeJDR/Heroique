@@ -1,0 +1,9 @@
+packs/** -text
+*.woff2 binary
+*.webp binary
+*.png binary
+*.jpg binary
+packs-src export-ignore
+README.md export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore

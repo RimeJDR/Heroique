@@ -1,18 +1,18 @@
 {
   "id": "heroique",
   "title": "Héroïque",
-  "description": "Super-Héroïque (Héroïque V7), le jeu de rôle de super-héros de Rémi L. : fiches en onglets, jets en un clic, dés qui explosent, combat enchaîné, plateau d'Énergie permanent, tableau des PNJ pour le MJ et compendiums complets.",
+  "description": "Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime : fiches en onglets, jets en un clic, dés qui explosent, combat enchaîné, plateau d'Énergie permanent, tableau des PNJ pour le MJ et compendiums complets.",
   "version": "0.14.4",
-  "url": "https://github.com/RimeJDR/H-ro-que",
-  "manifest": "https://raw.githubusercontent.com/RimeJDR/H-ro-que/main/system.json",
-  "download": "https://github.com/RimeJDR/H-ro-que/archive/refs/heads/main.zip",
+  "url": "https://github.com/RimeJDR/Heroique",
+  "manifest": "https://raw.githubusercontent.com/RimeJDR/Heroique/main/system.json",
+  "download": "https://github.com/RimeJDR/Heroique/archive/refs/heads/main.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
   },
   "authors": [
     {
-      "name": "Rémi L."
+      "name": "Rime"
     }
   ],
   "esmodules": [

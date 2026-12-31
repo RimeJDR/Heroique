@@ -7,7 +7,7 @@ Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est
 Dans Foundry VTT, onglet « Systèmes de jeu » → « Installer un système », coller cette adresse dans « URL du manifeste » :
 
 ```
-https://raw.githubusercontent.com/RimeJDR/H-ro-que/main/system.json
+https://raw.githubusercontent.com/RimeJDR/Heroique/main/system.json
 ```
 
 Foundry VTT version 14 est nécessaire (vérifié sur la 14.371).

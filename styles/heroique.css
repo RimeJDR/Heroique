@@ -538,3 +538,18 @@
 .hq-fiche .hq-encart.hq-mecanisme { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; border-style: dashed; }
 .hq-fiche .hq-encart.alerte { border-color: #E4202D; background: rgba(228, 32, 45, .1); }
 .hq-fiche .hq-carte-pouvoir-tete .hq-etiquette[data-action] { cursor: pointer; }
+
+/* ---------- Livre de règles (compendium « regles ») : les codes du livre, mots-clés bleus, exemples orangés, encadrés ---------- */
+.journal-page-content .hq-cle, .hq-regle-encadre .hq-cle { color: #1F4FA3; font-weight: 700; }
+.journal-page-content aside.hq-regle-exemple { margin: 10px 0; padding: 8px 12px; border-left: 5px solid #C7641C; background: rgba(199, 100, 28, .1); color: #7A3A0E; }
+.journal-page-content aside.hq-regle-encadre { margin: 12px 0; padding: 9px 13px; border: 2.5px solid #1F4FA3; background: #F1EEE6; color: #111111; box-shadow: 4px 4px 0 #111111; }
+.journal-page-content aside:is(.hq-regle-exemple, .hq-regle-encadre) > p { margin: 0 0 6px; }
+.journal-page-content aside:is(.hq-regle-exemple, .hq-regle-encadre) > p:last-child { margin-bottom: 0; }
+.journal-page-content aside.hq-regle-exemple strong { color: #7A3A0E; }
+.journal-page-content table.hq-regle-table { width: 100%; margin: 10px 0 14px; border-collapse: collapse; border: 2.5px solid #111111; background: #ffffff; color: #111111; }
+.journal-page-content table.hq-regle-table :is(th, td) { padding: 5px 8px; border: 1px solid #777777; text-align: left; vertical-align: top; }
+.journal-page-content table.hq-regle-table thead th { background: #111111; color: #FFD21F; border-color: #111111; font-family: var(--etiquette, "Barlow Condensed", sans-serif); letter-spacing: .06em; text-transform: uppercase; }
+.journal-page-content table.hq-regle-table tbody th { background: #E7E4DC; font-weight: 600; }
+.journal-page-content .hq-regle-intertitre { margin: 14px 0 6px; text-align: center; font-weight: 700; border: 0; }
+.journal-page-content .hq-regle-centre { text-align: center; }
+.journal-page-content img.hq-regle-image { display: block; max-width: min(100%, 560px); height: auto; margin: 8px auto; border: 0; }

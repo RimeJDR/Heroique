@@ -1,0 +1,79 @@
+{
+ "_id": "8pYVZLLmS1PVNdwT",
+ "_key": "!journal!8pYVZLLmS1PVNdwT",
+ "name": "V - L'Expérience et l'Évolution",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 4000,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "JpcjFfo5Kj4uajis",
+   "_key": "!journal.pages!8pYVZLLmS1PVNdwT.JpcjFfo5Kj4uajis",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Au fil de ses interventions, le héros apprend et repousse ses limites. L'<strong class=\"hq-cle\">expérience (XP)</strong> mesure cet apprentissage. Elle est distribuée à la fin d'un <strong class=\"hq-cle\">scénario</strong> complet (3 à 4 Séances), et non à chaque Séance.</p>"
+   },
+   "system": {},
+   "name": "Présentation",
+   "type": "text"
+  },
+  {
+   "_id": "hLmrzFiVqbma4Ai5",
+   "_key": "!journal.pages!8pYVZLLmS1PVNdwT.hLmrzFiVqbma4Ai5",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>À la fin du scénario, le MJ anime un débriefing. Chaque joueur reçoit des XP selon quatre critères :</p><ul><li><strong class=\"hq-cle\">Résolution de l'intrigue</strong> (3 à 4 XP) : <strong class=\"hq-cle\">3</strong> quand le groupe mène le scénario à son terme. <strong class=\"hq-cle\">+1</strong> si les objectifs sont atteints de façon éclatante (tous les civils sauvés, le méchant capturé sans destruction majeure).</li><li><strong class=\"hq-cle\">La Boussole morale</strong> (1 à 2 XP) : le joueur a fait vivre activement les Motivations de son héros (défendre ses convictions, souder le groupe, protéger la société à ses dépens).</li><li><strong class=\"hq-cle\">Le Poids du Masque</strong> (0 à 1 XP) : le Trouble a été mis en scène de façon significative, avec de réelles complications pour le héros ou le groupe.</li><li><strong class=\"hq-cle\">Moment de bravoure ou d'ingéniosité</strong> (0 à 1 XP) : une action d'éclat mémorable (usage créatif d'un pouvoir, synergie d'équipe, scène de rôle marquante).</li></ul><p>Le total va de <strong class=\"hq-cle\">4 à 8 XP</strong> par scénario, soit environ 6 en moyenne.</p>"
+   },
+   "system": {},
+   "name": "A. Gain d'expérience",
+   "type": "text"
+  },
+  {
+   "_id": "wMFcPoEWIonHOmjk",
+   "_key": "!journal.pages!8pYVZLLmS1PVNdwT.wMFcPoEWIonHOmjk",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>Les XP se dépensent <strong class=\"hq-cle\">entre deux scénarios</strong>, pendant une ellipse narrative : repos, entraînement, recherche, préparation au QG. Le joueur peut dépenser dès qu'il a le montant ou économiser.</p><h2>1_ Investissement personnel</h2><ul><li><strong class=\"hq-cle\">Compétence</strong> : <strong class=\"hq-cle\">2 × le niveau visé</strong>. Passer de 2 à 3 coûte 6 XP.</li><li><strong class=\"hq-cle\">Caractéristique</strong> : <strong class=\"hq-cle\">3 × le niveau visé</strong>. Passer de 1 à 2 coûte 6 XP. N'accorde <strong class=\"hq-cle\">aucun</strong> point de Compétence.</li><li><strong class=\"hq-cle\">Énergie maximale +1</strong> : <strong class=\"hq-cle\">10 XP</strong>.</li><li><strong class=\"hq-cle\">Audace maximale +1</strong> : <strong class=\"hq-cle\">8 XP</strong>. Le stock de Points d'Audace gagne aussitôt 1 point.</li><li><strong class=\"hq-cle\">Nouvel Équipement</strong> (Niveau 1) : <strong class=\"hq-cle\">6 XP</strong>, cohérent avec l'évolution du héros et validé par le MJ.</li><li><strong class=\"hq-cle\">Niveau d'un Équipement</strong> : un niveau à la fois, jusqu'au Niveau <strong class=\"hq-cle\">5</strong>. Niveau 2 : <strong class=\"hq-cle\">1 XP</strong>. Niveau 3 : <strong class=\"hq-cle\">3 XP</strong>. Niveau 4 : <strong class=\"hq-cle\">5 XP</strong>. Niveau 5 : <strong class=\"hq-cle\">7 XP</strong>. Du Niveau 1 au Niveau 5 : <strong class=\"hq-cle\">16 XP</strong>.</li><li><strong class=\"hq-cle\">Niveau d'une Carte de Pouvoir</strong> : <strong class=\"hq-cle\">2 × le niveau visé</strong>, un niveau à la fois, jusqu'au niveau <strong class=\"hq-cle\">5</strong>. Niveau 2 : <strong class=\"hq-cle\">4 XP</strong>. Niveau 3 : <strong class=\"hq-cle\">6 XP</strong>. Niveau 4 : <strong class=\"hq-cle\">8 XP</strong>. Niveau 5 : <strong class=\"hq-cle\">10 XP</strong>. Du niveau 1 au niveau 5 : <strong class=\"hq-cle\">28 XP</strong>.</li><li><strong class=\"hq-cle\">Niveau d'une Carte double</strong> : <strong class=\"hq-cle\">4 × le niveau visé</strong>, un niveau à la fois, jusqu'au niveau <strong class=\"hq-cle\">5</strong>. Niveau 2 : <strong class=\"hq-cle\">8 XP</strong>. Niveau 3 : <strong class=\"hq-cle\">12 XP</strong>. Niveau 4 : <strong class=\"hq-cle\">16 XP</strong>. Niveau 5 : <strong class=\"hq-cle\">20 XP</strong>. Du niveau 1 au niveau 5 : <strong class=\"hq-cle\">56 XP</strong> (voir II.B.1.g).</li><li><strong class=\"hq-cle\">Coup spécial</strong> : <strong class=\"hq-cle\">5 XP</strong>, pour une Carte de niveau 3 ou plus (offert pour une Carte de niveau 3 choisie à la création). Une Carte n'en a <strong class=\"hq-cle\">qu'un seul</strong>. Il double les réussites du test, à concurrence du niveau de la Carte. Un héros peut en avoir un par Carte, mais n'en utilise qu'un par Séance (voir II.B.1.e).</li><li><strong class=\"hq-cle\">Nouvelle Carte de Pouvoir</strong> : <strong class=\"hq-cle\">8 XP</strong>. Elle arrive au <strong class=\"hq-cle\">niveau 1</strong> et doit être justifiée par l'évolution du héros. Elle peut recevoir la Restriction et la Contrepartie du héros, s'il n'en a pas déjà (voir II.B.3). <strong class=\"hq-cle\">3 Cartes au maximum</strong>, un pouvoir double comptant pour deux, jamais deux du même Type.</li><li><strong class=\"hq-cle\">Nouvelle Carte double</strong> : <strong class=\"hq-cle\">16 XP</strong>. Elle arrive au <strong class=\"hq-cle\">niveau 1</strong>, comme une nouvelle Carte ordinaire, et compte pour <strong class=\"hq-cle\">deux Cartes</strong> dans le maximum de 3. Son Coup spécial coûte le prix normal, 5 XP.</li><li><strong class=\"hq-cle\">Réécrire ou réordonner ses Motivations</strong> : <strong class=\"hq-cle\">gratuit</strong>, à la fin d'un scénario, avec l'accord du MJ.</li><li><strong class=\"hq-cle\">Changer de pouvoir Skin</strong> : <strong class=\"hq-cle\">gratuit</strong>, quand le scénario le justifie (voir II.B.2).</li></ul><p>Un Équipement de plus ne change pas la limite de <strong class=\"hq-cle\">2 portés</strong> par intervention. Les Équipements ne comptent pas dans le maximum de 3 Cartes : un héros peut avoir <strong class=\"hq-cle\">3 Cartes de Pouvoir et 2 Équipements portés</strong>. Chaque Équipement conserve les bénéfices de ses niveaux précédents.</p><p><strong class=\"hq-cle\">Plafonds.</strong> Caractéristique <strong class=\"hq-cle\">6</strong>, Compétence <strong class=\"hq-cle\">5</strong>, niveau d'une Carte de Pouvoir ou d'un Équipement <strong class=\"hq-cle\">5</strong>. L'Audace et l'Énergie n'ont pas de plafond. À la création, Caractéristiques et Compétences restent limitées à <strong class=\"hq-cle\">3</strong>.</p><p><strong class=\"hq-cle\">Balafres et XP.</strong> Une Balafre se note <strong class=\"hq-cle\">à part</strong> : niveau effectif de la Caractéristique = niveau de base − Balafres. Les XP font monter le <strong class=\"hq-cle\">niveau de base</strong>, et le coût se calcule dessus. Acheter un niveau ne soigne donc jamais une Balafre. Seule la guérison (voir III.D) la retire.</p><h2>2_ Investissement collectif</h2><p>Un joueur peut verser tout ou partie de ses XP dans la <strong class=\"hq-cle\">réserve commune</strong> du QG.</p><ul><li><strong class=\"hq-cle\">10 XP</strong> achètent un <strong class=\"hq-cle\">Module d'Aménagement</strong> (voir II.D). Le groupe choisit un Module de la liste ou en propose un sur mesure, validé par le MJ.</li><li>Les XP versés <strong class=\"hq-cle\">appartiennent définitivement au groupe</strong>. Ils ne peuvent plus financer une évolution personnelle.</li></ul><h2>3_ XP cumulés et héros de remplacement</h2><p>La fiche note les <strong class=\"hq-cle\">XP cumulés</strong> : tous ceux que le héros a gagnés depuis sa création, qu'ils soient dépensés, en réserve ou versés au QG. Quand un héros est retiré du scénario (voir III.D), son remplaçant est créé normalement (chapitre IV), puis dépense <strong class=\"hq-cle\">autant d'XP que le héros le moins avancé du groupe</strong> a cumulés, selon les coûts ci-dessus.</p><h2>4_ Ordres de grandeur</h2><p>Pour environ 6 XP par scénario :</p><table class=\"hq-regle-table\"><thead><tr><th>Achat</th><th>XP</th></tr></thead><tbody><tr><th scope=\"row\">Équipement, niveau 2</th><td>1</td></tr><tr><th scope=\"row\">Carte de Pouvoir, niveau 2</th><td>4</td></tr><tr><th scope=\"row\">Coup spécial</th><td>5</td></tr><tr><th scope=\"row\">Compétence 2 → 3, ou Carte niveau 3</th><td>6</td></tr><tr><th scope=\"row\">Audace +1, Carte niveau 4 ou nouvelle Carte</th><td>8</td></tr><tr><th scope=\"row\">Énergie +1, ou Carte niveau 5</th><td>10</td></tr><tr><th scope=\"row\">Caractéristique 3 → 4</th><td>12</td></tr><tr><th scope=\"row\">Nouvelle Carte double</th><td>16</td></tr><tr><th scope=\"row\">Équipement complet (niveau 5)</th><td>22</td></tr><tr><th scope=\"row\">Carte complète (niveau 5, Coup spécial)</th><td>41</td></tr><tr><th scope=\"row\">Carte double complète (niveau 5, Coup spécial)</th><td>77</td></tr></tbody></table><p>Une Carte complète = nouvelle Carte (8) + niveaux 2 à 5 (4 + 6 + 8 + 10) + Coup spécial (5). Une Carte double complète = nouvelle Carte double (16) + niveaux 2 à 5 (8 + 12 + 16 + 20) + Coup spécial (5). Un Équipement complet = nouvel Équipement (6) + niveaux 2 à 5 (1 + 3 + 5 + 7).</p><aside class=\"hq-regle-encadre\"><p><strong class=\"hq-cle\">En résumé.</strong> 4 à 8 XP par scénario. On dépense entre deux scénarios. Compétence : 2 × niveau. Caractéristique : 3 × niveau. Carte de Pouvoir : 2 × niveau visé, jusqu'à 5. Carte double : 16 XP, puis 4 × niveau visé. Coup spécial : 5 XP. Les XP versés au QG sont perdus pour le héros mais comptent dans ses XP cumulés. Une Balafre n'est jamais effacée par l'XP.</p></aside><aside class=\"hq-regle-exemple\"><p><strong>Exemple.</strong> À la fin de l'affaire Gravitas, Jimmy reçoit <strong>3 + 1</strong> (intrigue menée à terme, vilain livré à la police et tous les civils sauvés), <strong>1</strong> (Boussole morale : il a protégé les victimes de l'effondrement), <strong>1</strong> (Poids du Masque : l'appel de la baby-sitter), <strong>1</strong> (bravoure : son bond par-dessus l'avenue éventrée), soit <strong>7 XP</strong>. Il dépense <strong>6 XP</strong> pour le <strong>Grappin Tactique</strong> et garde 1 XP. Au scénario suivant, il en gagne 6 et dispose de <strong>7 XP</strong> : il en dépense <strong>4</strong> pour faire passer <strong>Bonds</strong> du niveau 1 au niveau 2, et en garde 3. Plus tard, il verse 2 XP dans la réserve du QG avec ses alliés.</p></aside>"
+   },
+   "system": {},
+   "name": "B. Dépenser l'expérience",
+   "type": "text"
+  }
+ ]
+}

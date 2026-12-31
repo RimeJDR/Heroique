@@ -1,0 +1,101 @@
+{
+ "_id": "1oLcasGbEatpDB7Z",
+ "_key": "!journal!1oLcasGbEatpDB7Z",
+ "name": "IV - Créer un héros",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 3000,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "E4kCZ0pUMAc18C2d",
+   "_key": "!journal.pages!1oLcasGbEatpDB7Z.E4kCZ0pUMAc18C2d",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<p>La création assemble tout ce qui précède. Elle va <strong class=\"hq-cle\">du récit vers les chiffres</strong> : d'abord qui est le héros, ensuite ce qu'il sait faire. Chaque étape renvoie à la règle qui la détaille.</p><aside class=\"hq-regle-encadre\"><p><strong class=\"hq-cle\">En résumé.</strong> Dix étapes : Concept, Motivations, Origine, Trouble, Caractéristiques, Compétences, Ressources, Pouvoirs, Équipement, Finitions.</p></aside>"
+   },
+   "system": {},
+   "name": "Présentation",
+   "type": "text"
+  },
+  {
+   "_id": "qwzgfNK4CkASmLgv",
+   "_key": "!journal.pages!1oLcasGbEatpDB7Z.qwzgfNK4CkASmLgv",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<h2>Étape 1. Concept et Archétype</h2><p>Avant tout chiffre, le joueur fixe l'<strong class=\"hq-cle\">identité</strong> de son héros :</p><ul><li><strong class=\"hq-cle\">Nom de héros</strong> et <strong class=\"hq-cle\">identité civile</strong>.</li><li><strong class=\"hq-cle\">Archétype</strong> : sa place à la table (frappeur, protecteur, stratège, infiltré, esprit, soutien...).</li><li><strong class=\"hq-cle\">Regard du monde</strong> : comment le perçoivent le public, la police, ses proches.</li></ul><p>Le Concept est le fil conducteur : les choix suivants doivent le servir.</p><h2>Étape 2. Motivations</h2><p>Le joueur formule <strong class=\"hq-cle\">trois Motivations</strong> (Personnelle, de Groupe, Sociétale) et les classe par importance : scores <strong class=\"hq-cle\">3, 2 et 1</strong> (voir II.E).</p><h2>Étape 3. Origine</h2><p>Le joueur <strong class=\"hq-cle\">choisit</strong> son Origine ou la <strong class=\"hq-cle\">tire</strong> avec 2D6. La <strong class=\"hq-cle\">13</strong> (Monsieur et Madame Tout-le-Monde) est le choix libre. Il note l'<strong class=\"hq-cle\">Avantage</strong> (voir II.A.1).</p><h2>Étape 4. Trouble</h2><p>Le joueur <strong class=\"hq-cle\">choisit</strong> son Trouble ou le <strong class=\"hq-cle\">tire</strong> avec 2D6. Il note le <strong class=\"hq-cle\">Déclencheur</strong>, le <strong class=\"hq-cle\">Domaine</strong> et le <strong class=\"hq-cle\">Malus</strong> (voir II.A.2).</p><h2>Étape 5. Caractéristiques</h2><p>Les <strong class=\"hq-cle\">cinq</strong> Caractéristiques (Coordination, Constitution, Sens, Savoir et Présence) débutent à <strong class=\"hq-cle\">1</strong>. Le joueur répartit <strong class=\"hq-cle\">5 points</strong> entre elles, avec un plafond de <strong class=\"hq-cle\">3</strong> par Caractéristique, point de base compris.</p><h2>Étape 6. Compétences</h2><p>Chaque point d'une Caractéristique donne <strong class=\"hq-cle\">1 point de Compétence dans chacune de ses deux branches voisines</strong>.</p><aside class=\"hq-regle-encadre\"><p><strong class=\"hq-cle\">Points d'une branche</strong> = somme des niveaux de ses deux Caractéristiques voisines. Le joueur les répartit <strong class=\"hq-cle\">librement</strong> entre les trois Compétences de la branche, avec un plafond de <strong class=\"hq-cle\">3</strong> par Compétence.</p></aside><ul><li><strong class=\"hq-cle\">Puissance et mouvement</strong> (Coordination + Constitution) : Bagarre, Athlétisme, Endurance.</li><li><strong class=\"hq-cle\">Instinct et précision</strong> (Constitution + Sens) : Précision, Survie, Vigilance.</li><li><strong class=\"hq-cle\">Analyse et déduction</strong> (Sens + Savoir) : Investigation, Technologie, Érudition.</li><li><strong class=\"hq-cle\">Mental et social</strong> (Savoir + Présence) : Tactique, Persuasion, Psychologie.</li><li><strong class=\"hq-cle\">Finesse et projection</strong> (Présence + Coordination) : Bluff, Discrétion, Prestance.</li></ul><p>Un héros dispose donc toujours de <strong class=\"hq-cle\">20 points de Compétence</strong> : le double du total de ses Caractéristiques.</p><h2>Étape 7. Ressources</h2><ul><li><strong class=\"hq-cle\">Énergie</strong> : <strong class=\"hq-cle\">5</strong> au départ (voir I.A.3).</li><li><strong class=\"hq-cle\">Audace</strong> : <strong class=\"hq-cle\">2</strong> au départ. C'est à la fois le Plafond d'Énergie du tour actif et le stock de Points d'Audace, qui <strong class=\"hq-cle\">démarre plein</strong> (voir I.A.4).</li></ul><p>Le joueur distribue <strong class=\"hq-cle\">2 Points de Ressource</strong> entre l'Énergie et l'Audace : chaque point ajoute 1 à la ressource choisie.</p><h2>Étape 8. Pouvoirs</h2><p>Le joueur <strong class=\"hq-cle\">choisit</strong> ses Cartes dans la liste des pouvoirs : il n'y a pas de tirage. Il dispose de <strong class=\"hq-cle\">trois choix de Pouvoir</strong> et les répartit. Chaque choix vaut <strong class=\"hq-cle\">1 niveau</strong> de Carte :</p><ul><li><strong class=\"hq-cle\">1 Carte</strong> au <strong class=\"hq-cle\">niveau 3</strong>, avec son <strong class=\"hq-cle\">Coup spécial</strong> offert (nom et brève description à noter sur la fiche, voir II.B.1.e).</li><li><strong class=\"hq-cle\">2 Cartes</strong> : l'une au <strong class=\"hq-cle\">niveau 2</strong>, l'autre au <strong class=\"hq-cle\">niveau 1</strong>.</li><li><strong class=\"hq-cle\">3 Cartes</strong> : chacune au <strong class=\"hq-cle\">niveau 1</strong>.</li><li><strong class=\"hq-cle\">1 pouvoir double</strong> au <strong class=\"hq-cle\">niveau 1</strong>, qui prend deux choix, <strong class=\"hq-cle\">+ 1 Carte</strong> au <strong class=\"hq-cle\">niveau 1</strong> (voir II.B.1.g).</li></ul><p>Un héros ne possède jamais plus de <strong class=\"hq-cle\">3 Cartes</strong>, un pouvoir double comptant pour deux, ni <strong class=\"hq-cle\">deux Cartes du même Type</strong> (voir II.B). Il peut imposer <strong class=\"hq-cle\">une Restriction</strong> à l'une d'elles et recevoir une <strong class=\"hq-cle\">Contrepartie</strong> : un malus et un bonus <strong class=\"hq-cle\">permanents</strong>, à ne pas confondre avec les options de pouvoir, ponctuelles et payées en Énergie (voir II.B.3 et II.F). Il n'a qu'une seule paire, choisie à l'acquisition d'une Carte. La <strong class=\"hq-cle\">première Carte choisie</strong> est son <strong class=\"hq-cle\">pouvoir Skin</strong> : elle donne leur apparence à tous ses pouvoirs (voir II.B.2). Certaines Cartes demandent un <strong class=\"hq-cle\">choix</strong> à l'acquisition (un élément, un sens, une arme) : il se note sur la fiche. Hors le cas de la Carte de niveau 3, le Coup spécial s'achète avec de l'XP (voir V.B).</p><h2>Étape 9. Équipement (optionnel)</h2><p>Le joueur peut <strong class=\"hq-cle\">renoncer à 1 niveau de Carte</strong> (un de ses trois choix de Pouvoir) pour obtenir à la place <strong class=\"hq-cle\">un Équipement de Niveau 1</strong>, validé par le MJ. Une Carte de niveau 3 passe au niveau 2 et perd son Coup spécial offert ; une Carte de niveau 1 disparaît. Un pouvoir double ne peut pas céder ainsi la moitié de son prix : dans la répartition « un pouvoir double et une Carte », c'est la Carte ordinaire qui disparaît. Un héros ne porte que <strong class=\"hq-cle\">2 Équipements</strong> par intervention (voir II.C).</p><h2>Étape 10. Finitions</h2><p>Le joueur vérifie que son héros respecte le Concept, note son <strong class=\"hq-cle\">pouvoir Skin</strong> et dessine ou décrit son apparence.</p><p>Le <strong class=\"hq-cle\">Quartier Général</strong> n'existe pas à la création : le groupe le mérite en jouant (voir II.D).</p>"
+   },
+   "system": {},
+   "name": "A. Les dix étapes",
+   "type": "text"
+  },
+  {
+   "_id": "l67xovN3xuQCyviY",
+   "_key": "!journal.pages!1oLcasGbEatpDB7Z.l67xovN3xuQCyviY",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<ul><li><strong class=\"hq-cle\">Identité</strong> : nom de héros, identité civile, Concept, Archétype.</li><li><strong class=\"hq-cle\">Motivations</strong> : trois lignes avec leur score et une case « invoquée cette Scène ».</li><li><strong class=\"hq-cle\">Origine et Trouble</strong> : intitulés, Avantage, Déclencheur, Domaine, Malus.</li><li><strong class=\"hq-cle\">Attributs</strong> : le pentagone des 5 Caractéristiques avec les 15 Compétences.</li><li><strong class=\"hq-cle\">Ressources</strong> : Énergie (zones Disponible, Utilisée, Blessures), Audace maximale, Points d'Audace.</li><li><strong class=\"hq-cle\">Pouvoirs</strong> : les Cartes et leur niveau (1 à 5), et pour chacune la ligne Skin (case cochée pour le pouvoir Skin, précision éventuelle), le choix fait à l'acquisition et l'emplacement de son Coup spécial éventuel (nom et brève description).</li><li><strong class=\"hq-cle\">Restriction et Contrepartie</strong> : leurs noms et la Carte qui les porte.</li><li><strong class=\"hq-cle\">Équipements</strong> : 2 portés, les autres rangés, avec leur niveau.</li><li><strong class=\"hq-cle\">Balafres</strong> : une ligne par Balafre, avec sa nature et la Caractéristique touchée.</li><li><strong class=\"hq-cle\">Expérience</strong> : XP disponibles et XP cumulés.</li></ul><p>Le QG se suit sur une <strong class=\"hq-cle\">fiche de groupe</strong> : Modules, réserve commune et XP versés par chacun.</p>"
+   },
+   "system": {},
+   "name": "B. La fiche de personnage",
+   "type": "text"
+  },
+  {
+   "_id": "bDCluOazlAmQLFwZ",
+   "_key": "!journal.pages!1oLcasGbEatpDB7Z.bDCluOazlAmQLFwZ",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<ul><li><strong class=\"hq-cle\">Concept</strong> : ancien cobaye en fuite, qui élève seul son petit frère. Archétype : frappeur mobile.</li><li><strong class=\"hq-cle\">Motivations</strong> : <strong class=\"hq-cle\">Sociétale 3</strong> (protéger les innocents), <strong class=\"hq-cle\">Personnelle 2</strong> (protéger son frère), <strong class=\"hq-cle\">de Groupe 1</strong> (ne laisser personne derrière).</li><li><strong class=\"hq-cle\">Origine</strong> : Issu d'un laboratoire. Immunité aux toxines et perception des signatures chimiques.</li><li><strong class=\"hq-cle\">Trouble</strong> : Responsabilité familiale (−2D6 aux tests qui demandent du temps ou de la patience, une fois par Scène à l'initiative du MJ).</li><li><strong class=\"hq-cle\">Caractéristiques</strong> : Coordination 2, <strong class=\"hq-cle\">Constitution 3</strong>, Sens 2, Savoir 2, Présence 1 (10 points : 5 de base et 5 répartis).</li><li><strong class=\"hq-cle\">Compétences</strong> : <em>Puissance et mouvement (5)</em> : Bagarre 1, Athlétisme 1, Endurance 3. <em>Instinct et précision (5)</em> : Précision 2, Survie 1, Vigilance 2. <em>Analyse et déduction (4)</em> : Investigation 2, Technologie 2, Érudition 0. <em>Mental et social (3)</em> : Tactique 1, Persuasion 1, Psychologie 1. <em>Finesse et projection (3)</em> : Bluff 1, Discrétion 1, Prestance 1.</li><li><strong class=\"hq-cle\">Ressources</strong> : Énergie 5 + 1 = <strong class=\"hq-cle\">6</strong>, Audace 2 + 1 = <strong class=\"hq-cle\">3</strong>.</li><li><strong class=\"hq-cle\">Pouvoirs</strong> : <strong class=\"hq-cle\">Contrôle élémentaire</strong> (niveau 2 ; choix : le feu, avec les usages attaquer, créer et défendre) et <strong class=\"hq-cle\">Bonds</strong> (niveau 1). Pouvoir Skin : Contrôle élémentaire (ses bonds sont des propulsions de flammes). Restriction <strong class=\"hq-cle\">Dégâts collatéraux</strong> et Contrepartie <strong class=\"hq-cle\">Puissance brute</strong>, sur Contrôle élémentaire.</li><li><strong class=\"hq-cle\">Équipement</strong> : aucun à la création. Le Grappin Tactique viendra avec l'expérience.</li></ul><p>Avec cette fiche, les exemples de ce livre sont cohérents : Bagarre 1 + Constitution 3 = <strong class=\"hq-cle\">4 dés</strong> pour la porte de sécurité, Athlétisme 1 + Constitution 3 = <strong class=\"hq-cle\">4 dés</strong> pour la poutre, Investigation 2 + Sens 2 = <strong class=\"hq-cle\">4 dés</strong> pour les rapports de police, une boule de feu se lance avec <strong class=\"hq-cle\">Précision 2 + Sens 2 + niveau 2 de Contrôle élémentaire = 6 dés</strong>, et un bond avec <strong class=\"hq-cle\">Athlétisme 1 + Constitution 3 + niveau 1 de Bonds = 5 dés</strong>.</p><p><strong class=\"hq-cle\">Ses alliés</strong>, créés avec les mêmes règles (les Compétences non citées sont à 1) :</p><ul><li><strong class=\"hq-cle\">Nova</strong>, la protectrice. Coordination <strong class=\"hq-cle\">3</strong>, Constitution 2, Sens 2, Savoir 1, Présence 2. Athlétisme 2, Endurance 2, Vigilance 2, Discrétion 2, Prestance 2. Énergie 6, Audace 3. <strong class=\"hq-cle\">Champ de force</strong> (niveau 2) et <strong class=\"hq-cle\">Vol</strong> (niveau 1).</li><li><strong class=\"hq-cle\">Bastien</strong>, le stratège. Coordination 1, Constitution 2, Sens 2, Savoir <strong class=\"hq-cle\">3</strong>, Présence 2. Tactique 3, Précision 2, Investigation 2, Technologie 2. Énergie 7, Audace 2. <strong class=\"hq-cle\">Télékinésie</strong> (niveau 3), avec son Coup spécial offert, <strong class=\"hq-cle\">Poigne du Titan</strong>.</li><li><strong class=\"hq-cle\">Iris</strong>, la sorcière. Coordination 2, Constitution 1, Sens <strong class=\"hq-cle\">3</strong>, Savoir 2, Présence 2. Vigilance 2, Investigation 2, Érudition 2, Psychologie 2, Discrétion 2. Énergie 6, Audace 3. <strong class=\"hq-cle\">Sorcellerie</strong> (pouvoir double, niveau 1) et <strong class=\"hq-cle\">Super-sens</strong> (niveau 1 ; choix : la vision thermique).</li></ul>"
+   },
+   "system": {},
+   "name": "C. Exemple : la fiche de Jimmy",
+   "type": "text"
+  }
+ ]
+}

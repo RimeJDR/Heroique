@@ -12,6 +12,10 @@ https://raw.githubusercontent.com/RimeJDR/Heroique/main/system.json
 
 Foundry VTT version 14 est nécessaire (vérifié sur la 14.371).
 
+## Ce qu'il contient
+
+Les fiches, les jets, le combat en Initiative Transmise, le plateau d'Énergie, les compendiums (pouvoirs, équipements, origines, troubles, prétirés…) et **le livre de règles complet**, lisible en jeu dans le compendium « Livre de règles ».
+
 ## Contenu du dépôt
 
 - La racine du dépôt est le dossier du système (`system.json`, `module/`, `templates/`, `styles/`, `lang/`, `packs/`…).

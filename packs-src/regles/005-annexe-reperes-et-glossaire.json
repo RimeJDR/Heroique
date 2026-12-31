@@ -1,0 +1,101 @@
+{
+ "_id": "ioxWGnWneglR1IYj",
+ "_key": "!journal!ioxWGnWneglR1IYj",
+ "name": "Annexe - Repères et Glossaire",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 5000,
+ "folder": null,
+ "pages": [
+  {
+   "_id": "0BS9teO6bthSa5BP",
+   "_key": "!journal.pages!ioxWGnWneglR1IYj.0BS9teO6bthSa5BP",
+   "sort": 1000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<ul><li><strong class=\"hq-cle\">Séance</strong> : une session de jeu autour de la table.</li><li><strong class=\"hq-cle\">Scénario</strong> : une histoire complète, répartie sur 3 à 4 Séances. L'expérience se distribue à sa fin.</li><li><strong class=\"hq-cle\">Scène</strong> : un moment continu de l'histoire (un combat, une infiltration, une négociation). L'Énergie revient à sa fin.</li><li><strong class=\"hq-cle\">Intervention</strong> : une sortie du groupe, lancée depuis le QG, au sein d'un scénario.</li><li><strong class=\"hq-cle\">Tour de Groupe</strong> : un cycle complet où chaque camp a agi (voir III.A).</li><li><strong class=\"hq-cle\">Tour actif</strong> : le moment où un personnage agit.</li></ul>"
+   },
+   "system": {},
+   "name": "A. Le temps de jeu",
+   "type": "text"
+  },
+  {
+   "_id": "H5ED5rVpw6g9snxj",
+   "_key": "!journal.pages!ioxWGnWneglR1IYj.H5ED5rVpw6g9snxj",
+   "sort": 2000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<ul><li><strong class=\"hq-cle\">PJ / héros</strong> : un personnage créé et joué par un joueur.</li><li><strong class=\"hq-cle\">MJ</strong> : le Meneur de Jeu, qui anime le monde, les PNJ et les adversaires.</li><li><strong class=\"hq-cle\">PNJ</strong> : un personnage joué par le MJ. Un héros retiré du scénario le devient (voir III.D).</li><li><strong class=\"hq-cle\">Adversaire</strong> : un PNJ opposé aux héros (Sbire, Sous-chef, Lieutenant, Super-vilain, voir III.E).</li></ul>"
+   },
+   "system": {},
+   "name": "B. Les personnages",
+   "type": "text"
+  },
+  {
+   "_id": "tFCTH0V1dsYCAhFQ",
+   "_key": "!journal.pages!ioxWGnWneglR1IYj.tFCTH0V1dsYCAhFQ",
+   "sort": 3000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<ul><li><strong class=\"hq-cle\">XD6</strong> : lancer X dés à six faces. <strong class=\"hq-cle\">+XD6 / −XD6</strong> : bonus ou malus de dés sur une réserve.</li><li><strong class=\"hq-cle\">Réussite</strong> : un dé de 4, 5 ou 6. Un 6 explose (voir I.B.1).</li><li><strong class=\"hq-cle\">(X)</strong> : valeur d'une durée ou d'un paramètre, par exemple Tour (1) ou Chute (Moyenne). Une Résistance s'écrit sans parenthèses : Protection 2.</li><li><strong class=\"hq-cle\">Majuscule</strong> : un terme défini par le livre (État, Balafre, Carte, Scène, Tour de Groupe...).</li><li><strong class=\"hq-cle\">Niveau</strong> : le niveau de puissance d'une Carte de Pouvoir, de 1 à 5. Chaque niveau ajoute +1D6 à la réserve ordinaire quand le héros utilise la Carte (voir II.B.1).</li><li><strong class=\"hq-cle\">Coup spécial</strong> : le geste signature d'une Carte de niveau 3 ou plus, avec un nom et une brève description : il double les réussites du test, à concurrence du niveau de la Carte, une seule fois par Séance et par héros (voir II.B.1.e).</li><li><strong class=\"hq-cle\">Pouvoir double</strong> : une Carte qui vaut deux Cartes ordinaires (Alter-ego, Contrôle des probabilités, Contrôle du temps, Sorcellerie). Elle coûte deux choix de Pouvoir à la création, puis le double en XP, et compte pour deux Cartes dans la limite de 3 (voir II.B.1.g).</li><li><strong class=\"hq-cle\">Conditions de base</strong> : la portée, les cibles, la durée et la famille de dégâts d'une Carte, sans option, écrites sur sa ligne « Base » (voir II.B.1.d).</li><li><strong class=\"hq-cle\">Option de pouvoir</strong> : un effet en plus, ponctuel et facultatif, réservé aux héros, payé en Énergie sans D6 (1 en général) et annoncé avant le jet (voir II.F).</li><li><strong class=\"hq-cle\">Restriction / Contrepartie</strong> : un malus et un bonus <strong class=\"hq-cle\">permanents</strong> d'une Carte, choisis une fois pour toutes et sans coût en Énergie. Ils ne se confondent pas avec les options de pouvoir (voir II.B.3).</li><li><strong class=\"hq-cle\">Durée</strong> : le temps que dure un effet (voir II.F.3).</li><li><strong class=\"hq-cle\">Dépenser / Investir</strong> : <em>dépenser</em> de l'Énergie, c'est la payer, quelle qu'en soit la raison (le Plafond d'Audace limite l'Énergie dépensée) ; <em>investir</em>, c'est la dépenser pour gagner un D6. Le point obligatoire d'une action ou d'une Réaction est dépensé, jamais investi : il ne donne aucun D6 (voir I.A.3).</li></ul>"
+   },
+   "system": {},
+   "name": "C. Notations",
+   "type": "text"
+  },
+  {
+   "_id": "G2OQjYyGvPrvBLnP",
+   "_key": "!journal.pages!ioxWGnWneglR1IYj.G2OQjYyGvPrvBLnP",
+   "sort": 4000,
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "video": {},
+   "image": {},
+   "text": {
+    "format": 1,
+    "content": "<aside class=\"hq-regle-encadre\"><p><strong class=\"hq-cle\">Début du tour</strong> : récupérer l'Énergie Utilisée, puis agir.</p><p><strong class=\"hq-cle\">Actions</strong> : Pouvoir, Physique, Tierce. Un Déplacement standard. Une Parole.</p><p><strong class=\"hq-cle\">Coût</strong> : au moins 1 Énergie par action (le point obligatoire, sans D6), +1D6 par Énergie investie en plus, et 1 Énergie sans D6 par option de pouvoir (davantage pour certaines). Énergie dépensée dans le tour limitée par l'Audace maximale.</p><p><strong class=\"hq-cle\">Pouvoir</strong> : réserve ordinaire + niveau de la Carte (+1D6 par niveau).</p><p><strong class=\"hq-cle\">Cumul offensif</strong> : pas d'attaque physique et d'attaque de pouvoir dans le même tour.</p><p><strong class=\"hq-cle\">Réaction</strong> : coût minimal en Énergie Disponible, sans D6, sans Plafond ni option, une par événement.</p><p><strong class=\"hq-cle\">Attaque</strong> : réussites nettes = Blessures potentielles. Moins la Résistance = Blessures subies.</p><p><strong class=\"hq-cle\">Blessures</strong> : d'abord l'Énergie Utilisée, puis la Disponible. Tout revient en fin de Scène, sauf la Balafre.</p><p><strong class=\"hq-cle\">Permanent ou ponctuel</strong> : Restriction et Contrepartie = permanentes, sans coût. Options de pouvoir = au choix, à chaque utilisation, payées en Énergie.</p><p><strong class=\"hq-cle\">Coup spécial</strong> : Carte de niveau 3 minimum, annoncé avant le jet, en action ou en Réaction. Les réussites sont doublées jusqu'au niveau de la Carte. Un seul par Séance et par héros.</p></aside><p class=\"hq-regle-centre\">FIN</p><p class=\"hq-regle-centre\">Enfin pour le moment…</p>"
+   },
+   "system": {},
+   "name": "D. Un tour en un coup d'œil",
+   "type": "text"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Héroïque : système pour Foundry VTT (V14)
 
-Super-Héroïque (Héroïque V7), le jeu de rôle de super-héros de Rémi L. Tout est en français.
+Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est en français.
 
 ## Installer
 

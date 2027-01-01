@@ -2,7 +2,7 @@
   "id": "heroique",
   "title": "Héroïque",
   "description": "Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime : fiches en onglets, jets en un clic, dés qui explosent, combat enchaîné, plateau d'Énergie permanent, tableau des PNJ pour le MJ et compendiums complets.",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "url": "https://github.com/RimeJDR/Heroique",
   "manifest": "https://raw.githubusercontent.com/RimeJDR/Heroique/main/system.json",
   "download": "https://github.com/RimeJDR/Heroique/archive/refs/heads/main.zip",
@@ -222,6 +222,16 @@
       }
     },
     {
+      "name": "scenes",
+      "label": "Cartes en scènes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "patrons-objets",
       "label": "Patrons à copier · objets",
       "path": "packs/patrons-objets",
@@ -270,6 +280,7 @@
             "adversaires",
             "actions",
             "aides-mj",
+            "scenes",
             "patrons-objets",
             "patrons-acteurs"
           ]

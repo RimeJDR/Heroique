@@ -1,0 +1,80 @@
+{
+ "_id": "CWCe3A50wzoihsGo",
+ "_key": "!scenes!CWCe3A50wzoihsGo",
+ "name": "Havre-Neuf, grand port d'Eurasia",
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "sort": 2000,
+ "folder": null,
+ "active": false,
+ "navigation": false,
+ "navOrder": 0,
+ "navName": "",
+ "thumb": "systems/heroique/images/univers/vignettes/havre-neuf.webp",
+ "width": 1512,
+ "height": 1040,
+ "padding": 0,
+ "shiftX": 0,
+ "shiftY": 0,
+ "initial": {
+  "x": null,
+  "y": null,
+  "scale": null
+ },
+ "initialLevel": "defaultLevel0000",
+ "grid": {
+  "type": 0,
+  "size": 50,
+  "style": "solidLines",
+  "thickness": 1,
+  "color": "#111111",
+  "alpha": 0,
+  "distance": 1.36,
+  "units": "km"
+ },
+ "tokenVision": false,
+ "environment": {
+  "darknessLevel": 0,
+  "globalLight": {
+   "enabled": true
+  }
+ },
+ "levels": [
+  {
+   "_id": "defaultLevel0000",
+   "_key": "!scenes.levels!CWCe3A50wzoihsGo.defaultLevel0000",
+   "name": "Carte",
+   "elevation": {
+    "bottom": 0,
+    "top": 4
+   },
+   "background": {
+    "color": "#111111",
+    "src": "systems/heroique/images/univers/havre-neuf.webp"
+   },
+   "sort": 0,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "heroique",
+    "systemVersion": "0.17.0"
+   }
+  }
+ ],
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "heroique",
+  "systemVersion": "0.17.0"
+ },
+ "drawings": [],
+ "tokens": [],
+ "lights": [],
+ "notes": [],
+ "sounds": [],
+ "regions": [],
+ "tiles": [],
+ "walls": [],
+ "templates": []
+}

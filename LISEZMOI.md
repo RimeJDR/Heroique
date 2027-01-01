@@ -2,6 +2,14 @@
 
 Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est en français.
 
+## Version 0.17.0
+
+**Les neuf cartes en scènes.** Nouveau compendium « Cartes en scènes », rangé dans « Réservé au MJ » : Planète Terre, Concordia, Havre-Neuf, Stalgorod, Port Liberty, Pindroma, Euphorialis, Koush et Remnant.
+
+- Pour s'en servir : glisser une carte du compendium dans l'onglet « Scènes », puis l'activer. On peut y poser des jetons et des notes.
+- Chaque scène est **à l'échelle de sa carte** : l'outil de mesure donne des kilomètres (des mètres à Remnant), à peu près, comme la barre « Environ » dessinée sur la carte.
+- Pas de grille ni de brouillard : toute la table voit la carte entière.
+
 ## Version 0.16.0
 
 **L'univers est dans le système.** Nouveau compendium « Univers », ouvert aux joueurs comme au MJ, avec trois journaux :

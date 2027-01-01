@@ -5,7 +5,7 @@
  "type": "restriction",
  "img": "icons/svg/padlock.svg",
  "system": {
-  "description": "Table 2D6 : 12. L'usage de la Carte déforme le corps. Tout déguisement est annulé et vous subissez − 2D6 aux interactions sociales avec les civils tant que la transformation dure."
+  "description": "Table 2D6 : 12. L'usage de la Carte déforme le corps. Tout déguisement est annulé et vous subissez −2D6 aux interactions sociales avec les civils tant que la transformation dure."
  },
  "effects": [],
  "ownership": {

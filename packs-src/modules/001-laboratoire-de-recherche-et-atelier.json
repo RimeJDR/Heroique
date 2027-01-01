@@ -5,7 +5,7 @@
  "type": "module",
  "img": "icons/svg/tower.svg",
  "system": {
-  "effet": "+1D6 aux tests d'Investigation, de Technologie ou d'Érudition réalisés depuis la base pour étudier des preuves, rétro- concevoir une technologie ou élaborer des contre-mesures.",
+  "effet": "+1D6 aux tests d'Investigation, de Technologie ou d'Érudition réalisés depuis la base pour étudier des preuves, rétro-concevoir une technologie ou élaborer des contre-mesures.",
   "description": "Table 2D6 : 3. "
  },
  "effects": [],

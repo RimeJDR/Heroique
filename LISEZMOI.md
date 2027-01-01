@@ -2,6 +2,13 @@
 
 Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est en français.
 
+## Version 0.17.1
+
+Mise au pas des livres, suite : deux endroits du système suivaient encore l'ancien ordre d'action par blocs.
+
+- **Écran du MJ** (compendium) : les quatre volets sont ceux de l'écran à jour. « Ordre d'action » décrit l'Initiative Transmise, le tableau des blocs a disparu, et Désorienté comme les consommables disent la même chose que le livre.
+- **Centre de Crise et Analyse Tactique** (module de QG) : il a l'effet du livre. Une fois par combat, au début d'un Tour de Groupe, l'équipe choisit elle-même le héros qui agit en premier.
+
 ## Version 0.17.0
 
 **Les neuf cartes en scènes.** Nouveau compendium « Cartes en scènes », rangé dans « Réservé au MJ » : Planète Terre, Concordia, Havre-Neuf, Stalgorod, Port Liberty, Pindroma, Euphorialis, Koush et Remnant.

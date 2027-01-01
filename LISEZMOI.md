@@ -2,6 +2,14 @@
 
 Super-Héroïque (Héroïque), le jeu de rôle de super-héros de Rime. Tout est en français.
 
+## Version 0.17.2
+
+Trois textes illisibles corrigés dans l'interface, trouvés en passant en revue les onglets, les réglages et les fiches :
+
+- **Onglet « Scènes »** : les noms des scènes, noirs sur fond sombre, sont maintenant blancs cernés de noir.
+- **Tchat** : « À : … » sur les messages chuchotés se lit sur l'en-tête noir.
+- **Gestion des modules** : les étiquettes de version jaunes sont écrites à l'encre.
+
 ## Version 0.17.1
 
 Mise au pas des livres, suite : deux endroits du système suivaient encore l'ancien ordre d'action par blocs.

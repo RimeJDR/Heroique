@@ -225,3 +225,12 @@ body.hq-interface :is(a.content-link, a.inline-roll):not(:is(.hq-fiche, .hq-fene
    Dans les mondes du jeu, l'interface reste presque pleine ; au survol, elle l'est tout à fait. */
 body.hq-interface .faded-ui { opacity: .94; }
 body.hq-interface .faded-ui:hover { opacity: 1; }
+
+/* ---------- 11. Textes que Foundry prévoit pour un fond inverse du nôtre ---------- */
+/* onglet « Scènes » : le nom est posé sur la vignette de la scène, ou sur un fond sombre quand elle n'en a pas */
+body.hq-interface .scenes-sidebar .scene:not(.flexrow) .entry-name { color: #ffffff; font-weight: 700; text-shadow: -1.5px -1.5px 0 #111111, 1.5px -1.5px 0 #111111, -1.5px 1.5px 0 #111111, 1.5px 1.5px 0 #111111, 0 0 6px #111111, 0 2px 8px #111111; }
+body.hq-interface .scenes-sidebar .scene:not(.flexrow) .entry-name:hover { color: var(--hi-jaune); }
+/* tchat : « À : … » des messages chuchotés, sur l'en-tête noir */
+body.hq-interface .chat-message .message-header .whisper-to { color: #FFFDF6; opacity: .85; }
+/* étiquettes jaunes (version d'un module à surveiller) */
+body.hq-interface .tag.badge.warning { color: var(--hi-encre); }
